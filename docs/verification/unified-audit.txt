@@ -1,0 +1,32 @@
+CompressionLevelCtrl [0] 无 | 不压缩会增加需要传输的数据量，通常会降低性能。
+CompressionLevelCtrl [1] 适合去重设备 | 适用于某些去重存储设备和外部广域网加速器的推荐压缩级别。
+CompressionLevelCtrl [2] 最优（推荐） | 在压缩率与性能之间取得最佳平衡，备份代理 CPU 占用最低，还原速度最快。
+CompressionLevelCtrl [3] 高 | 相比“最优”，数据体积最多可再减少 60%，但 CPU 占用和还原耗时约为其两倍。
+CompressionLevelCtrl [4] 极限 | 相比“高”，数据体积最多可再减少 33%，但 CPU 占用约为其五倍。
+CompressionLevelCtrl [0] 自动（推荐） | 保留现有的压缩级别。
+CompressionLevelCtrl [1] 无 | 不压缩会增加需要传输的数据量，通常会降低性能。
+CompressionLevelCtrl [2] 适合去重设备 | 适用于某些去重存储设备和外部广域网加速器的推荐压缩级别。
+CompressionLevelCtrl [3] 最优 | 在压缩率与性能之间取得最佳平衡，备份代理 CPU 占用最低，还原速度最快。
+CompressionLevelCtrl [4] 高 | 相比“最优”，数据体积最多可再减少 60%，但 CPU 占用和还原耗时约为其两倍。
+CompressionLevelCtrl [5] 极限 | 相比“高”，数据体积最多可再减少 33%，但 CPU 占用约为其五倍。
+StgBlockSizeCtrl [0] 4MB | 备份磁盘大于 100 TB 的计算机时需要使用此设置。它会降低去重率，并增大增量备份的体积。
+StgBlockSizeCtrl [1] 1 MB（推荐） | 在备份速度、局部还原性能和备份存储空间占用之间取得最佳平衡。
+StgBlockSizeCtrl [2] 512KB | 去重率更高，增量备份更小，但性能略有降低。不建议用于对象存储。
+StgBlockSizeCtrl [3] 256KB | 去重率最高，增量备份最小，但性能有所降低。不建议用于对象存储。
+StgBlockSizeCtrl [0] 8 MB（不推荐） | 用于兼容某些对象存储。相比 1 MB，备份存储空间占用会增加数倍。
+StgBlockSizeCtrl [1] 4MB | 备份磁盘大于 100 TB 的计算机时需要使用此设置。它会降低去重率，并增大增量备份的体积。
+StgBlockSizeCtrl [2] 1 MB（推荐） | 在备份速度、局部还原性能和备份存储空间占用之间取得最佳平衡。
+StgBlockSizeCtrl [3] 512KB | 去重率更高，增量备份更小，但性能略有降低。不建议用于对象存储。
+StgBlockSizeCtrl [4] 256KB | 去重率最高，增量备份最小，但性能有所降低。不建议用于对象存储。
+StgBlockSizeCtrl [0] 自动 | 保留源备份文件现有的数据块大小。
+StgBlockSizeCtrl [1] 4MB | 备份磁盘大于 100 TB 的计算机时需要使用此设置。它会降低去重率，并增大增量备份的体积。
+StgBlockSizeCtrl [2] 1 MB（推荐） | 在备份速度、局部还原性能和备份存储空间占用之间取得最佳平衡。
+StgBlockSizeCtrl [3] 512KB | 去重率更高，增量备份更小，但性能略有降低。不建议用于对象存储。
+StgBlockSizeCtrl [4] 256KB | 去重率最高，增量备份最小，但性能有所降低。不建议用于对象存储。
+StgBlockSizeCtrl [0] 自动 | 保留源备份文件现有的数据块大小。
+StgBlockSizeCtrl [1] 8 MB（不推荐） | 用于兼容某些对象存储。相比 1 MB，备份存储空间占用会增加数倍。
+StgBlockSizeCtrl [2] 4MB | 备份磁盘大于 100 TB 的计算机时需要使用此设置。它会降低去重率，并增大增量备份的体积。
+StgBlockSizeCtrl [3] 1 MB（推荐） | 在备份速度、局部还原性能和备份存储空间占用之间取得最佳平衡。
+StgBlockSizeCtrl [4] 512KB | 去重率更高，增量备份更小，但性能略有降低。不建议用于对象存储。
+StgBlockSizeCtrl [5] 256KB | 去重率最高，增量备份最小，但性能有所降低。不建议用于对象存储。
+CONTROL_SCENARIOS=43 DISPLAY_STRINGS=473 OPTIONS=145 MISSING=0 ERRORS=0

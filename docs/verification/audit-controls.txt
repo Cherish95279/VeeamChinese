@@ -1,0 +1,39 @@
+Veeam.Backup.UI.BackupMaintenanceOptionsCtrl | add_DataChanged,UpdateControlsStates
+Veeam.EndPoint.Backup.UI.BackupCtrl | 
+Veeam.EndPoint.Backup.UI.CompressionLevelCtrl | 
+Veeam.EndPoint.Backup.UI.ScheduledActionCtrl | add_DataChanged
+Veeam.EndPoint.Backup.UI.StgBlockSizeCtrl | 
+Veeam.EndPoint.Backup.UI.StorageCtrl | 
+Veeam.EndPoint.Backup.UI.SyntheticFullBackupCtrl | 
+Veeam.EndPoint.Backup.UI.DesktopEventsScheduleCtrl | set_ToolTipIcon,set_ToolTipTitle,SetToolTip,UpdateControlsStates
+Veeam.EndPoint.Backup.UI.DesktopPeriodicallyScheduleCtrl | GetAvailableCompModes,Init,UpdateControlsStates,add_DataChanged
+Veeam.EndPoint.Backup.UI.GfsOptionsCtrl | SetToolTip
+Veeam.EndPoint.Backup.UI.GuestScriptFilesCtrl | 
+Veeam.EndPoint.Backup.UI.GuestScriptOptionsCtrl | set_ScriptingMode,Format,set_FilesFilter,UpdateControlsStates
+Veeam.EndPoint.Backup.UI.LogsBackupRetentionCtrl | 
+Veeam.EndPoint.Backup.UI.SharePointBackupOptionsCtrl | 
+Veeam.EndPoint.Backup.UI.SqlBackupOptionsCtrl | 
+Veeam.EndPoint.Backup.UI.OracleBackupOptionsCtrl | add_CredentialsChanged,get_Items,Clear,GetAll,AddRange,set_SelectedIndex
+Veeam.EndPoint.Backup.UI.VssSnapshotOptionsCtrl | 
+Veeam.EndPoint.Backup.UI.BackupMasksCtrl | UpdateControlsStates
+Veeam.EndPoint.Backup.UI.ResumeMissedBackupCtrl | get_Items,Add
+Veeam.EndPoint.Backup.UI.LocalDrivesCtrl | GetTypeFromHandle,SetColumnComparerType,set_ListViewItemSorter
+Veeam.EndPoint.Backup.UI.LocalFolderCtrl | GetTargetLocalPathMaxLengthSafe,set_MaxLength,set_Visible
+Veeam.EndPoint.Backup.UI.TimeUnitCtrl | 
+Veeam.EndPoint.Backup.UI.VbrRepositoryCtrl | Init,UpdateStats,set_Visible
+Veeam.EndPoint.Backup.UI.StorageStatsCtrl | Reset
+Veeam.EndPoint.Backup.UI.BackupCacheCtrl | get_DesignMode,UpdateControlsStates
+Veeam.EndPoint.Backup.UI.BackupOptionsCtrl | 
+Veeam.EndPoint.Backup.UI.BackupSourceCtrl | UpdateControlsStates
+Veeam.EndPoint.Backup.UI.CloudRepCtrl | GetTypeFromHandle,SetColumnComparerType,set_ListViewItemSorter,add_DataChanged
+Veeam.EndPoint.Backup.UI.GuestProcessingOptionsCtrl | UpdateControlsStates
+Veeam.EndPoint.Backup.UI.StorageEncryptionCtrl | UpdateControlsStates
+Veeam.EndPoint.Backup.UI.LocalDestinationCtrl | add_DataChanged
+Veeam.EndPoint.Backup.UI.ServerScheduleOptionsCtrl | 
+Veeam.EndPoint.Backup.UI.ShareDestinationCtrl | add_DataChanged
+Veeam.EndPoint.Backup.UI.PublicCloudDestCtrl | add_DataChanged
+Veeam.EndPoint.Backup.UI.VbrDestCtrl | add_RefreshRepositories,add_DataChanged
+Veeam.EndPoint.Backup.UI.BackupModeCtrl | UpdateControlsStates
+Veeam.EndPoint.Backup.UI.DestinationTypeCtrl | Add,set_DestType
+Veeam.EndPoint.Backup.UI.DesktopScheduleOptionsCtrl | 
+Veeam.EndPoint.Backup.UI.EpSourceItemsTreeCtrl | set_ShowNodeToolTips,set_TreeViewNodeSorter
