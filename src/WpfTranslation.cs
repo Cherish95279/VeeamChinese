@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.Windows;
 using System.Windows.Data;
 using System.Globalization;
@@ -76,8 +76,14 @@ internal static class WpfTranslation
         if(multi!=null&&multi.Converter is MultiTextConverter)return true;
         PriorityBinding priority=original as PriorityBinding;
         if(priority!=null&&Localized(priority))return true;
+
+        // A translated target value must never flow back into a Veeam model.
+        // Editable/two-way bindings are left completely untouched.
+        if(!CanTranslate(original,target,property))return true;
         BindingBase localized=Clone(original);
-        if(localized==null)return false;
+        // Unknown BindingBase implementations are safer left untouched than
+        // replaced with a partial clone or overwritten through SetCurrentValue.
+        if(localized==null)return true;
         BindingOperations.SetBinding(target,property,localized);
         return true;
     }
@@ -93,16 +99,48 @@ internal static class WpfTranslation
         to.TargetNullValue=Text(from.TargetNullValue);
         to.StringFormat=from.StringFormat==null?null:StartupHook.TranslateDisplay(from.StringFormat);
     }
+    static bool CanTranslate(BindingBase binding,DependencyObject target,DependencyProperty property)
+    {
+        BindingMode mode=BindingMode.Default;
+        Binding simple=binding as Binding;
+        MultiBinding multi=binding as MultiBinding;
+        PriorityBinding priority=binding as PriorityBinding;
+        if(simple!=null)mode=simple.Mode;
+        else if(multi!=null)
+        {
+            mode=multi.Mode;
+            foreach(var child in multi.Bindings)
+            {
+                Binding childBinding=child as Binding;
+                if(childBinding==null||childBinding.Mode==BindingMode.TwoWay||childBinding.Mode==BindingMode.OneWayToSource)return false;
+            }
+        }
+        else if(priority!=null)
+        {
+            foreach(var child in priority.Bindings)
+                if(!CanTranslate(child,target,property))return false;
+            return true;
+        }
+        else return false;
+
+        if(mode==BindingMode.TwoWay||mode==BindingMode.OneWayToSource)return false;
+        if(mode==BindingMode.Default)
+        {
+            var metadata=property.GetMetadata(target.GetType()) as FrameworkPropertyMetadata;
+            if(metadata!=null&&metadata.BindsTwoWayByDefault)return false;
+        }
+        return true;
+    }
     static BindingBase Clone(BindingBase original)
     {
         Binding b=original as Binding;
         if(b!=null)
         {
-            if(b.Converter is TextConverter)return b;
+            bool alreadyWrapped=b.Converter is TextConverter;
             var n=new Binding();Base(b,n);
             n.Path=b.Path;n.XPath=b.XPath;n.Mode=b.Mode;n.UpdateSourceTrigger=b.UpdateSourceTrigger;
             n.IsAsync=b.IsAsync;n.AsyncState=b.AsyncState;n.BindsDirectlyToSource=b.BindsDirectlyToSource;
-            n.Converter=new TextConverter(b.Converter);n.ConverterCulture=b.ConverterCulture;n.ConverterParameter=b.ConverterParameter;
+            n.Converter=alreadyWrapped?b.Converter:(IValueConverter)new TextConverter(b.Converter);n.ConverterCulture=b.ConverterCulture;n.ConverterParameter=b.ConverterParameter;
             n.NotifyOnSourceUpdated=b.NotifyOnSourceUpdated;n.NotifyOnTargetUpdated=b.NotifyOnTargetUpdated;n.NotifyOnValidationError=b.NotifyOnValidationError;
             n.ValidatesOnDataErrors=b.ValidatesOnDataErrors;n.ValidatesOnExceptions=b.ValidatesOnExceptions;n.ValidatesOnNotifyDataErrors=b.ValidatesOnNotifyDataErrors;
             n.UpdateSourceExceptionFilter=b.UpdateSourceExceptionFilter;
@@ -115,14 +153,20 @@ internal static class WpfTranslation
         MultiBinding m=original as MultiBinding;
         if(m!=null)
         {
-            if(m.Converter is MultiTextConverter)return m;
+            bool alreadyWrapped=m.Converter is MultiTextConverter;
             var n=new MultiBinding();Base(m,n);
             n.Mode=m.Mode;n.UpdateSourceTrigger=m.UpdateSourceTrigger;
-            n.Converter=new MultiTextConverter(m.Converter);n.ConverterCulture=m.ConverterCulture;n.ConverterParameter=m.ConverterParameter;
+            n.Converter=alreadyWrapped?m.Converter:(IMultiValueConverter)new MultiTextConverter(m.Converter);n.ConverterCulture=m.ConverterCulture;n.ConverterParameter=m.ConverterParameter;
             n.NotifyOnSourceUpdated=m.NotifyOnSourceUpdated;n.NotifyOnTargetUpdated=m.NotifyOnTargetUpdated;n.NotifyOnValidationError=m.NotifyOnValidationError;
             n.ValidatesOnDataErrors=m.ValidatesOnDataErrors;n.ValidatesOnExceptions=m.ValidatesOnExceptions;
+            n.ValidatesOnNotifyDataErrors=m.ValidatesOnNotifyDataErrors;
             n.UpdateSourceExceptionFilter=m.UpdateSourceExceptionFilter;
-            foreach(var child in m.Bindings)n.Bindings.Add(child);
+            foreach(var child in m.Bindings)
+            {
+                BindingBase cloned=Clone(child);
+                if(cloned==null)return null;
+                n.Bindings.Add(cloned);
+            }
             foreach(var rule in m.ValidationRules)n.ValidationRules.Add(rule);
             return n;
         }
@@ -130,7 +174,12 @@ internal static class WpfTranslation
         if(p!=null)
         {
             var n=new PriorityBinding();Base(p,n);
-            foreach(var child in p.Bindings)n.Bindings.Add(Clone(child)??child);
+            foreach(var child in p.Bindings)
+            {
+                BindingBase cloned=Clone(child);
+                if(cloned==null)return null;
+                n.Bindings.Add(cloned);
+            }
             return n;
         }
         return null;
@@ -157,7 +206,11 @@ internal static class WpfTranslation
         readonly IMultiValueConverter original;
         internal MultiTextConverter(IMultiValueConverter original){this.original=original;}
         public object Convert(object[] values,Type targetType,object parameter,CultureInfo culture)
-        {return original==null?DependencyProperty.UnsetValue:Text(original.Convert(values,targetType,parameter,culture));}
+        {
+            // Preserve the platform's unconverted MultiBinding value semantics.
+            if(original!=null)return Text(original.Convert(values,targetType,parameter,culture));
+            return values!=null&&values.Length==1?Text(values[0]):DependencyProperty.UnsetValue;
+        }
         public object[] ConvertBack(object value,Type[] targetTypes,object parameter,CultureInfo culture)
         {return original==null?null:original.ConvertBack(value,targetTypes,parameter,culture);}
     }

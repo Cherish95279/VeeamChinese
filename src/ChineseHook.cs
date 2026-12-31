@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.Collections;
 using System.Collections.Generic;
 using System.IO;
@@ -18,7 +18,7 @@ public static class StartupHook
     private static readonly HashSet<string> translatedValues = new HashSet<string>(StringComparer.Ordinal);
     private static readonly List<Tuple<Regex,string,int[]>> patterns = new List<Tuple<Regex,string,int[]>>();
     private static readonly Regex relativeTimeRegex = new Regex(@"^(?<num>\d+)[ \t]+(?<unit>seconds?|secs?|minutes?|mins?|hours?|hrs?|days?|weeks?|months?|years?)(?<ago>[ \t]+ago)?$",RegexOptions.IgnoreCase|RegexOptions.CultureInvariant);
-    private static readonly HashSet<int> pendingForms = new HashSet<int>();
+    private static readonly HashSet<object> pendingForms = new HashSet<object>(ReferenceComparer.Instance);
     private static readonly System.Runtime.CompilerServices.ConditionalWeakTable<object,object> formattedLists = new System.Runtime.CompilerServices.ConditionalWeakTable<object,object>();
     private static readonly System.Runtime.CompilerServices.ConditionalWeakTable<object,object> formattedBindings = new System.Runtime.CompilerServices.ConditionalWeakTable<object,object>();
     private static readonly System.Runtime.CompilerServices.ConditionalWeakTable<object,FormsTextWatcher> formsWatchers = new System.Runtime.CompilerServices.ConditionalWeakTable<object,FormsTextWatcher>();
@@ -32,9 +32,19 @@ public static class StartupHook
     [DllImport("user32.dll")] private static extern bool EnumWindows(WindowCallback callback,IntPtr data);
     [DllImport("user32.dll")] private static extern bool EnumChildWindows(IntPtr parent,WindowCallback callback,IntPtr data);
     [DllImport("user32.dll",CharSet=CharSet.Unicode)] private static extern int GetClassName(IntPtr window,StringBuilder text,int count);
-    [DllImport("user32.dll",CharSet=CharSet.Unicode)] private static extern int GetWindowText(IntPtr window,StringBuilder text,int count);
-    [DllImport("user32.dll",CharSet=CharSet.Unicode)] private static extern bool SetWindowText(IntPtr window,string text);
     [DllImport("user32.dll")] private static extern uint GetWindowThreadProcessId(IntPtr window,out uint pid);
+    [DllImport("user32.dll")] private static extern bool IsWindow(IntPtr window);
+    [DllImport("user32.dll",CharSet=CharSet.Unicode,SetLastError=true)]
+    private static extern IntPtr SendMessageTimeout(IntPtr window,uint message,UIntPtr wParam,StringBuilder lParam,uint flags,uint timeout,out UIntPtr result);
+    [DllImport("user32.dll",CharSet=CharSet.Unicode,SetLastError=true)]
+    private static extern IntPtr SendMessageTimeout(IntPtr window,uint message,UIntPtr wParam,IntPtr lParam,uint flags,uint timeout,out UIntPtr result);
+    private const uint WM_GETTEXT=0x000D,WM_SETTEXT=0x000C,SMTO_ABORTIFHUNG=0x0002;
+    private sealed class ReferenceComparer:IEqualityComparer<object>
+    {
+        internal static readonly ReferenceComparer Instance=new ReferenceComparer();
+        public new bool Equals(object x,object y){return object.ReferenceEquals(x,y);}
+        public int GetHashCode(object value){return System.Runtime.CompilerServices.RuntimeHelpers.GetHashCode(value);}
+    }
 
     public static void Initialize()
     {
@@ -404,12 +414,12 @@ public static class StartupHook
                 var open=app.GetProperty("OpenForms").GetValue(null,null) as IEnumerable;
                 if(open!=null)foreach(object form in open)
                 {
-                    object current=form;int id=System.Runtime.CompilerServices.RuntimeHelpers.GetHashCode(current);
-                    lock(pendingForms){if(!pendingForms.Add(id))continue;}
+                    object current=form;
+                    lock(pendingForms){if(!pendingForms.Add(current))continue;}
                     MethodInfo begin=current.GetType().GetMethod("BeginInvoke",new[]{typeof(Delegate)});
-                    if(begin==null) { lock(pendingForms)pendingForms.Remove(id);continue; }
-                    try {begin.Invoke(current,new object[]{new Action(()=> {try{WalkForms(current,new HashSet<object>());Interlocked.Increment(ref formPasses);}catch(Exception ex){Note("Forms",ex);}finally{lock(pendingForms)pendingForms.Remove(id);}})});}
-                    catch {lock(pendingForms)pendingForms.Remove(id);}
+                    if(begin==null) { lock(pendingForms)pendingForms.Remove(current);continue; }
+                    try {begin.Invoke(current,new object[]{new Action(()=> {try{WalkForms(current,new HashSet<object>());Interlocked.Increment(ref formPasses);}catch(Exception ex){Note("Forms",ex);}finally{lock(pendingForms)pendingForms.Remove(current);}})});}
+                    catch {lock(pendingForms)pendingForms.Remove(current);}
                 }
             }
             Assembly framework=assemblies.FirstOrDefault(a=>a.GetName().Name=="PresentationFramework");
@@ -467,9 +477,31 @@ public static class StartupHook
     }
     private static void NativeText(IntPtr window)
     {
-        var text=new StringBuilder(4000);GetWindowText(window,text,text.Capacity);
-        string original=text.ToString();string translated=Translate(original);
-        if(translated!=original&&SetWindowText(window,translated))Interlocked.Increment(ref replacements);
+        try
+        {
+            if(window==IntPtr.Zero||!IsWindow(window))return;
+            uint pid;GetWindowThreadProcessId(window,out pid);
+            if(pid!=(uint)System.Diagnostics.Process.GetCurrentProcess().Id)return;
+
+            // GetWindowText/SetWindowText can synchronously message a window owned
+            // by another UI thread in this process. Bound both operations so a
+            // stalled dialog cannot hold the 250ms timer thread indefinitely.
+            var text=new StringBuilder(4000);UIntPtr result;
+            IntPtr read=SendMessageTimeout(window,WM_GETTEXT,new UIntPtr((uint)text.Capacity),text,
+                SMTO_ABORTIFHUNG,100,out result);
+            if(read==IntPtr.Zero)return;
+            string original=text.ToString();string translated=Translate(original);
+            if(translated==original)return;
+            IntPtr native=Marshal.StringToHGlobalUni(translated);
+            try
+            {
+                IntPtr written=SendMessageTimeout(window,WM_SETTEXT,UIntPtr.Zero,native,
+                    SMTO_ABORTIFHUNG,100,out result);
+                if(written!=IntPtr.Zero)Interlocked.Increment(ref replacements);
+            }
+            finally{Marshal.FreeHGlobal(native);}
+        }
+        catch(Exception ex){Note("NativeText",ex);}
     }
     public static long ReplacementCount {get{return Interlocked.Read(ref replacements);}}
     public static string Diagnostics {get{return "ticks="+Interlocked.Read(ref ticks)+" forms="+Interlocked.Read(ref formPasses)+" replacements="+ReplacementCount+" ticking="+ticking;}}

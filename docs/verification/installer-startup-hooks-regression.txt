@@ -1,0 +1,25 @@
+TEST: InstallerSafetyRegression
+VEEAM_SEED_VERSION=13.2.0.151
+MODE=TEMP_DIRECTORY_COPY_ONLY
+
+PASS: baseline install, idempotent reinstall with Recovery XML read-locked, uninstall, and backup reuse
+PASS: complete installation reinstall leaves Recovery XML untouched while the file is held open
+PASS: existing non-ChineseHook STARTUP_HOOKS rejected before writes
+PASS: configuration drift blocks automatic uninstall
+PASS: failed install rolls back all managed files
+PASS: Recovery Hook entry outside the main package is rejected
+PASS: backup from a different Veeam version is rejected
+PASS: uninstall is blocked before writes while a Veeam desktop process is running
+PASS: a changed installed Hook is updated from the embedded payload
+PASS: supported Veeam version whitelist is exact
+PASS: installer STARTUP_HOOKS safety regression
+
+STANDALONE_INSTALLER=YES
+SIDECAR_HOOK_REQUIRED=NO
+EMBEDDED_RESOURCE=VeeamChinese.ChineseHook.dll
+EMBEDDED_HOOK_SHA256=EBC262E83DB972DB298B2AAA50DCDD00FB67A1AEF298FE562678F38822A460FC
+INSTALLER_SHA256=5CF3208ED26D3E9B3C2D0F68958BD53B5C8C6A662B29E3BF3914B485B61A8BC0
+
+PRODUCTION_VERSION_GATE=13.1.2.812 / 13.2.0.151
+REAL_INSTALLER_RUN=NO
+REAL_VEEAM_DIRECTORY_WRITE=NO

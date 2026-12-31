@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.IO;
 using System.ComponentModel;
 using System.Windows;
@@ -12,6 +12,14 @@ public class Model:INotifyPropertyChanged {
  string value="Last backup:";
  public string Value {get{return value;}set{this.value=value;if(PropertyChanged!=null)PropertyChanged(this,new PropertyChangedEventArgs("Value"));}}
  public event PropertyChangedEventHandler PropertyChanged;
+}
+public class FixtureMultiConverter:IMultiValueConverter {
+ public object Convert(object[] values,Type targetType,object parameter,System.Globalization.CultureInfo culture) {
+  return values!=null&&values.Length>0?values[0]:DependencyProperty.UnsetValue;
+ }
+ public object[] ConvertBack(object value,Type[] targetTypes,object parameter,System.Globalization.CultureInfo culture) {
+  var result=new object[targetTypes.Length];for(int i=0;i<result.Length;i++)result[i]=Binding.DoNothing;return result;
+ }
 }
 class Fixture {
  [STAThread] static int Main() {
@@ -47,11 +55,22 @@ class Fixture {
    var app=new Application();var window=new Window{Title="Veeam translation fixture",Opacity=0,ShowInTaskbar=false,Width=600,Height=250};
    var panel=new StackPanel();var text=new TextBlock();var model=new Model();
    text.SetBinding(TextBlock.TextProperty,new Binding("Value"){Source=model});
-   var wpfInput=new TextBox{Text="Name"};panel.Children.Add(text);panel.Children.Add(wpfInput);window.Content=panel;
+   var multiText=new TextBlock();var multi=new MultiBinding{Converter=new FixtureMultiConverter(),Mode=BindingMode.OneWay};
+   multi.Bindings.Add(new Binding("Value"){Source=model,Mode=BindingMode.OneWay});
+   multi.Bindings.Add(new Binding("Value"){Source=model,Mode=BindingMode.OneWay});
+   multiText.SetBinding(TextBlock.TextProperty,multi);
+   var twoWayText=new TextBlock();twoWayText.SetBinding(TextBlock.TextProperty,new Binding("Value"){Source=model,Mode=BindingMode.TwoWay});
+   var priorityText=new TextBlock();var priority=new PriorityBinding();
+   priority.Bindings.Add(new Binding("Value"){Source=model,Mode=BindingMode.OneWay});
+   priority.Bindings.Add(new Binding("Value"){Source=model,Mode=BindingMode.OneWay});
+   priorityText.SetBinding(TextBlock.TextProperty,priority);
+   var wpfInput=new TextBox{Text="Name"};panel.Children.Add(text);panel.Children.Add(multiText);panel.Children.Add(twoWayText);panel.Children.Add(priorityText);panel.Children.Add(wpfInput);window.Content=panel;
    int stage=0;var wt=new DispatcherTimer{Interval=TimeSpan.FromMilliseconds(1600)};
    wt.Tick+=(s,e)=>{
-    if(stage++==0){Console.WriteLine("WPF_INITIAL="+text.Text);Console.WriteLine("WPF_BINDING="+BindingOperations.IsDataBound(text,TextBlock.TextProperty));if(text.Text!="上次备份："||!BindingOperations.IsDataBound(text,TextBlock.TextProperty))throw new Exception("WPF initial failed");model.Value="Summary";}
-    else{Console.WriteLine("WPF_UPDATED="+text.Text);Console.WriteLine("WPF_INPUT="+wpfInput.Text);if(text.Text!="摘要"||wpfInput.Text!="Name")throw new Exception("WPF update failed");wt.Stop();window.Close();}
+    if(stage++==0){Console.WriteLine("WPF_INITIAL="+text.Text);Console.WriteLine("WPF_BINDING="+BindingOperations.IsDataBound(text,TextBlock.TextProperty));var clonedMulti=BindingOperations.GetMultiBinding(multiText,TextBlock.TextProperty);
+    var clonedPriority=BindingOperations.GetPriorityBinding(priorityText,TextBlock.TextProperty);
+    if(text.Text!="上次备份："||multiText.Text!="上次备份："||twoWayText.Text!="Last backup:"||priorityText.Text!="上次备份："||!BindingOperations.IsDataBound(text,TextBlock.TextProperty)||clonedMulti==null||clonedPriority==null||object.ReferenceEquals(clonedMulti.Bindings[0],multi.Bindings[0])||object.ReferenceEquals(clonedPriority.Bindings[0],priority.Bindings[0]))throw new Exception("WPF initial or binding-clone failed");model.Value="Summary";}
+    else{Console.WriteLine("WPF_UPDATED="+text.Text);Console.WriteLine("WPF_MULTI_UPDATED="+multiText.Text);Console.WriteLine("WPF_PRIORITY_UPDATED="+priorityText.Text);Console.WriteLine("WPF_TWOWAY_UNCHANGED="+twoWayText.Text);Console.WriteLine("WPF_INPUT="+wpfInput.Text);if(text.Text!="摘要"||multiText.Text!="摘要"||priorityText.Text!="摘要"||twoWayText.Text!="Summary"||model.Value!="Summary"||wpfInput.Text!="Name")throw new Exception("WPF update or TwoWay safety failed");wt.Stop();window.Close();}
    };wt.Start();app.Run(window);Console.WriteLine("PASS");return 0;
   }catch(Exception ex){Console.WriteLine(ex);return 1;}
  }

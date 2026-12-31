@@ -16,22 +16,29 @@ internal static class ScheduleComboTranslation
 
         // The vendor uses the native text for FindString and reads the selected
         // model object when saving. Localize pixels only, including the closed view.
-        if (combo.DropDownStyle == ComboBoxStyle.DropDownList &&
-            combo.DrawMode == DrawMode.Normal)
+        if (combo.DropDownStyle == ComboBoxStyle.DropDownList)
         {
             object marker;
-            if (!attached.TryGetValue(combo, out marker))
+            if (!attached.TryGetValue(combo, out marker) || combo.DrawMode != DrawMode.OwnerDrawFixed)
             {
-                combo.DrawItem += DrawItem;
+                bool handlerAdded=false;
+                DrawMode previous=combo.DrawMode;
                 try
                 {
+                    if (!attached.TryGetValue(combo, out marker))
+                    {
+                        combo.DrawItem += DrawItem;
+                        handlerAdded=true;
+                        attached.Add(combo, new object());
+                    }
                     combo.DrawMode = DrawMode.OwnerDrawFixed;
-                    attached.Add(combo, new object());
                     combo.Invalidate();
                 }
                 catch
                 {
-                    combo.DrawItem -= DrawItem;
+                    if (handlerAdded)combo.DrawItem -= DrawItem;
+                    try{combo.DrawMode=previous;}catch{}
+                    if (handlerAdded)attached.Remove(combo);
                     throw;
                 }
             }
@@ -65,7 +72,7 @@ internal static class ScheduleComboTranslation
             case "Hour": return "小时";
             case "Day":
             case "日": return "天";
-            default: return original;
+            default: return StartupHook.TranslateDisplay(original);
         }
     }
 

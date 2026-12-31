@@ -1,0 +1,2992 @@
+RECOVERY STARTUP CONTEXT ANALYSIS
+ROOT: C:\Program Files\Veeam\Endpoint Backup
+MODE: STATIC MONO.CECIL METADATA/IL ANALYSIS
+ASSEMBLIES LOADED OR EXECUTED: NO
+DLL FILES DISCOVERED: 145
+MANAGED MODULES SCANNED: 104
+NON-MANAGED OR SKIPPED: 41
+
+=== MODULE SUMMARY ===
+AWSSDK.Core.dll | types=973 methods=6667 startupConsumers=0
+AWSSDK.EC2.dll | types=5766 methods=49317 startupConsumers=0
+AWSSDK.S3.dll | types=1003 methods=8363 startupConsumers=0
+AWSSDK.SQS.dll | types=203 methods=1359 startupConsumers=0
+Azure.Core.dll | types=705 methods=4416 startupConsumers=0
+Google.Apis.Core.dll | types=111 methods=537 startupConsumers=0
+Google.Apis.dll | types=76 methods=452 startupConsumers=0
+Grpc.Core.Api.dll | types=100 methods=507 startupConsumers=0
+Grpc.Net.Common.dll | types=8 methods=27 startupConsumers=0
+Interop.VeeamTransport.dll | types=4 methods=9 startupConsumers=0
+Ionic.Zip.dll | types=131 methods=1260 startupConsumers=0
+MailKitLite.dll | types=613 methods=5081 startupConsumers=0
+Microsoft.AspNetCore.Metadata.dll | types=3 methods=6 startupConsumers=0
+Microsoft.Bcl.AsyncInterfaces.dll | types=14 methods=33 startupConsumers=0
+Microsoft.Extensions.Configuration.Abstractions.dll | types=21 methods=68 startupConsumers=0
+Microsoft.Extensions.DependencyInjection.Abstractions.dll | types=45 methods=321 startupConsumers=0
+Microsoft.Extensions.Diagnostics.Abstractions.dll | types=21 methods=78 startupConsumers=0
+Microsoft.Extensions.FileProviders.Abstractions.dll | types=15 methods=56 startupConsumers=0
+Microsoft.Extensions.Hosting.Abstractions.dll | types=35 methods=118 startupConsumers=0
+Microsoft.Extensions.Logging.Abstractions.dll | types=79 methods=397 startupConsumers=0
+Microsoft.Extensions.Options.dll | types=83 methods=354 startupConsumers=0
+Microsoft.Extensions.Primitives.dll | types=34 methods=230 startupConsumers=0
+Microsoft.Graph.Core.dll | types=130 methods=499 startupConsumers=0
+Microsoft.Graph.dll | types=76313 methods=290136 startupConsumers=0
+Microsoft.Identity.Client.Extensions.Msal.dll | types=47 methods=193 startupConsumers=0
+Microsoft.IdentityModel.Abstractions.dll | types=9 methods=43 startupConsumers=0
+Microsoft.IO.RecyclableMemoryStream.dll | types=25 methods=231 startupConsumers=0
+Microsoft.Kiota.Abstractions.dll | types=107 methods=509 startupConsumers=0
+Microsoft.Kiota.Http.HttpClientLibrary.dll | types=71 methods=298 startupConsumers=0
+Microsoft.Kiota.Serialization.Form.dll | types=9 methods=103 startupConsumers=0
+Microsoft.Kiota.Serialization.Json.dll | types=20 methods=246 startupConsumers=0
+Microsoft.Kiota.Serialization.Multipart.dll | types=3 methods=35 startupConsumers=0
+Microsoft.Kiota.Serialization.Text.dll | types=6 methods=66 startupConsumers=0
+Microsoft.VisualStudio.Threading.dll | types=281 methods=1452 startupConsumers=0
+Microsoft.VisualStudio.Validation.dll | types=17 methods=147 startupConsumers=0
+Microsoft.Windows.SDK.NET.dll | types=40987 methods=225950 startupConsumers=0
+Microsoft.Xaml.Behaviors.dll | types=106 methods=902 startupConsumers=0
+MimeKitLite.dll | types=347 methods=3296 startupConsumers=0
+Nerdbank.Streams.dll | types=146 methods=1171 startupConsumers=0
+Newtonsoft.Json.dll | types=501 methods=4228 startupConsumers=0
+PolyType.dll | types=340 methods=2339 startupConsumers=0
+Prism.Wpf.dll | types=164 methods=1059 startupConsumers=0
+protobuf-net.Core.dll | types=188 methods=2033 startupConsumers=0
+protobuf-net.dll | types=147 methods=1505 startupConsumers=0
+protobuf-net.Grpc.AspNetCore.dll | types=6 methods=11 startupConsumers=0
+protobuf-net.Grpc.dll | types=125 methods=754 startupConsumers=0
+QuikGraph.dll | types=454 methods=3200 startupConsumers=0
+runtimes\win-x64\lib\netstandard1.6\microsoft.management.infrastructure.dll | types=177 methods=873 startupConsumers=0
+runtimes\win-x64\lib\netstandard1.6\microsoft.management.infrastructure.native.dll | types=294 methods=609 startupConsumers=0
+runtimes\win\lib\net10.0\System.DirectoryServices.AccountManagement.dll | types=235 methods=1440 startupConsumers=0
+runtimes\win\lib\net10.0\System.DirectoryServices.Protocols.dll | types=144 methods=912 startupConsumers=0
+runtimes\win\lib\net10.0\System.Management.dll | types=195 methods=1480 startupConsumers=0
+runtimes\win\lib\net10.0\System.ServiceProcess.ServiceController.dll | types=51 methods=247 startupConsumers=0
+runtimes\win\lib\net8.0\System.Data.SqlClient.dll | types=554 methods=5371 startupConsumers=0
+Std.UriTemplate.dll | types=4 methods=26 startupConsumers=0
+System.Data.SqlClient.dll | types=54 methods=1213 startupConsumers=0
+System.Data.SQLite.dll | types=236 methods=2548 startupConsumers=0
+System.IdentityModel.Tokens.Jwt.dll | types=21 methods=264 startupConsumers=0
+System.ServiceProcess.ServiceController.dll | types=17 methods=132 startupConsumers=0
+Veeam.Agent.Configurator.dll | types=303 methods=1348 startupConsumers=0
+Veeam.Backup.AgentProvider.dll | types=203 methods=1914 startupConsumers=0
+Veeam.Backup.AmazonAPI.dll | types=118 methods=584 startupConsumers=0
+Veeam.Backup.AzureAPI.dll | types=21 methods=79 startupConsumers=0
+Veeam.Backup.Common.dll | types=1698 methods=9784 startupConsumers=0
+Veeam.Backup.Configuration.dll | types=100 methods=624 startupConsumers=0
+Veeam.Backup.Crypto.dll | types=78 methods=773 startupConsumers=0
+Veeam.Backup.DBAccessor.dll | types=223 methods=1278 startupConsumers=0
+Veeam.Backup.DBCreator.dll | types=151 methods=665 startupConsumers=0
+Veeam.Backup.DBManager.dll | types=608 methods=3837 startupConsumers=0
+Veeam.Backup.ForeignBackupServiceClient.dll | types=119 methods=441 startupConsumers=0
+Veeam.Backup.GFS.dll | types=84 methods=311 startupConsumers=0
+Veeam.Backup.GFS.Model.dll | types=16 methods=120 startupConsumers=0
+Veeam.Backup.GoogleAPI.dll | types=8 methods=37 startupConsumers=0
+Veeam.Backup.Identity.Client.dll | types=134 methods=737 startupConsumers=0
+Veeam.Backup.Identity.Common.dll | types=101 methods=570 startupConsumers=0
+Veeam.Backup.Immutability.dll | types=64 methods=488 startupConsumers=0
+Veeam.Backup.Interaction.Management.dll | types=2020 methods=9625 startupConsumers=0
+Veeam.Backup.LicenseLib.dll | types=36 methods=331 startupConsumers=0
+Veeam.Backup.Metadata.Core.dll | types=109 methods=539 startupConsumers=0
+Veeam.Backup.Metadata.dll | types=614 methods=2369 startupConsumers=0
+Veeam.Backup.ProxyProvider.dll | types=338 methods=1823 startupConsumers=0
+Veeam.Backup.ResourceScheduler.dll | types=89 methods=467 startupConsumers=0
+Veeam.Backup.ServiceConnection.dll | types=58 methods=283 startupConsumers=0
+Veeam.Backup.ServiceLib.dll | types=244 methods=1587 startupConsumers=0
+Veeam.Backup.StringResources.dll | types=24 methods=337 startupConsumers=0
+Veeam.Backup.TypedPaths.dll | types=116 methods=1217 startupConsumers=0
+Veeam.Backup.Win32API.dll | types=158 methods=285 startupConsumers=0
+Veeam.EndPoint.Backup.dll | types=168 methods=2002 startupConsumers=0
+Veeam.EndPoint.Common.dll | types=184 methods=1092 startupConsumers=0
+Veeam.EndPoint.Core.dll | types=1270 methods=7619 startupConsumers=4
+Veeam.EndPoint.FLR.dll | types=28 methods=169 startupConsumers=0
+Veeam.EndPoint.Manager.dll | types=52 methods=272 startupConsumers=0
+Veeam.EndPoint.Recovery.dll | types=360 methods=2276 startupConsumers=0
+Veeam.Endpoint.RecoveryMedia.dll | types=28 methods=211 startupConsumers=0
+Veeam.EndPoint.System.dll | types=97 methods=413 startupConsumers=0
+Veeam.EndPoint.Transport.dll | types=4 methods=8 startupConsumers=0
+Veeam.EndPoint.WinEvents.dll | types=40 methods=412 startupConsumers=0
+Veeam.EndPoint.WinRT.dll | types=7 methods=20 startupConsumers=0
+Veeam.Framework.dll | types=544 methods=3365 startupConsumers=0
+Veeam.Network.dll | types=119 methods=1054 startupConsumers=0
+Veeam.Search.Component.dll | types=158 methods=768 startupConsumers=0
+Veeam.Serialization.dll | types=242 methods=1579 startupConsumers=0
+Veeam.TimeMachine.Tool.dll | types=4 methods=6 startupConsumers=0
+WinRT.Runtime.dll | types=603 methods=3594 startupConsumers=0
+
+=== STARTUP PROPERTY CONSUMERS ===
+Methods: 4
+
+CONSUMER: Veeam.EndPoint.CChangeStartupAppAction/<>c.<Do>b__0_0
+ASSEMBLY: Veeam.EndPoint.Core
+PATH: C:\Program Files\Veeam\Endpoint Backup\Veeam.EndPoint.Core.dll
+  IL_0000: IL_0000: ldarg.1
+  IL_0001: IL_0001: callvirt System.Boolean Veeam.EndPoint.CWimAdditionalFile::get_Startup()
+  IL_0006: IL_0006: ret
+
+
+CONSUMER: Veeam.EndPoint.CWimAdditionalFile.get_Startup
+ASSEMBLY: Veeam.EndPoint.Core
+PATH: C:\Program Files\Veeam\Endpoint Backup\Veeam.EndPoint.Core.dll
+  IL_0000: IL_0000: ldarg.0
+  IL_0001: IL_0001: ldfld System.Boolean Veeam.EndPoint.CWimAdditionalFile::<Startup>k__BackingField
+  IL_0006: IL_0006: ret
+
+
+CONSUMER: Veeam.EndPoint.CWimAdditionalFile..ctor
+ASSEMBLY: Veeam.EndPoint.Core
+PATH: C:\Program Files\Veeam\Endpoint Backup\Veeam.EndPoint.Core.dll
+  IL_0000: IL_0000: ldarg.0
+  IL_0001: IL_0001: call System.Void System.Object::.ctor()
+  IL_0006: IL_0006: ldarg.0
+  IL_0007: IL_0007: ldarg.1
+  IL_0008: IL_0008: callvirt System.String System.Xml.XmlNode::get_InnerText()
+  IL_000D: IL_000d: stfld System.String Veeam.EndPoint.CWimAdditionalFile::<Name>k__BackingField
+  IL_0012: IL_0012: ldarg.0
+  IL_0013: IL_0013: ldarg.1
+  IL_0014: IL_0014: ldstr "Platform"
+  IL_0019: IL_0019: ldstr "None"
+  IL_001E: IL_001e: call System.String Veeam.Backup.Common.CXmlHelper2::FindAttrAsString(System.Xml.XmlNode,System.String,System.String)
+  IL_0023: IL_0023: ldc.i4.1
+  IL_0024: IL_0024: call !!0 Veeam.Framework.Enumerations.Parsing.EnumParser::ParseDefined<Veeam.EndPoint.CWimAdditionalFile/EPlatform>(System.String,System.Boolean)
+  IL_0029: IL_0029: stfld Veeam.EndPoint.CWimAdditionalFile/EPlatform Veeam.EndPoint.CWimAdditionalFile::<Platform>k__BackingField
+  IL_002E: IL_002e: ldarg.0
+  IL_002F: IL_002f: ldarg.1
+  IL_0030: IL_0030: ldstr "Search"
+  IL_0035: IL_0035: ldc.i4.0
+  IL_0036: IL_0036: call System.Boolean Veeam.Backup.Common.CXmlHelper2::FindAttrAsBoolean(System.Xml.XmlNode,System.String,System.Boolean)
+  IL_003B: IL_003b: stfld System.Boolean Veeam.EndPoint.CWimAdditionalFile::<Search>k__BackingField
+  IL_0040: IL_0040: ldarg.0
+  IL_0041: IL_0041: call System.Boolean Veeam.EndPoint.CWimAdditionalFile::get_Search()
+  IL_0046: IL_0046: brtrue.s IL_00b5
+  IL_0048: IL_0048: ldarg.0
+  IL_0049: IL_0049: ldarg.1
+  IL_004A: IL_004a: ldstr "StartUp"
+  IL_004F: IL_004f: ldc.i4.0
+  IL_0050: IL_0050: call System.Boolean Veeam.Backup.Common.CXmlHelper2::FindAttrAsBoolean(System.Xml.XmlNode,System.String,System.Boolean)
+  IL_0055: IL_0055: stfld System.Boolean Veeam.EndPoint.CWimAdditionalFile::<Startup>k__BackingField
+  IL_005A: IL_005a: ldarg.0
+  IL_005B: IL_005b: ldarg.1
+  IL_005C: IL_005c: ldstr "Optional"
+  IL_0061: IL_0061: ldc.i4.0
+  IL_0062: IL_0062: call System.Boolean Veeam.Backup.Common.CXmlHelper2::FindAttrAsBoolean(System.Xml.XmlNode,System.String,System.Boolean)
+  IL_0067: IL_0067: stfld System.Boolean Veeam.EndPoint.CWimAdditionalFile::<Optional>k__BackingField
+  IL_006C: IL_006c: ldarg.0
+  IL_006D: IL_006d: ldarg.1
+  IL_006E: IL_006e: ldstr "Source"
+  IL_0073: IL_0073: ldarg.3
+  IL_0074: IL_0074: call System.String Veeam.Backup.Common.CXmlHelper2::FindAttrAsString(System.Xml.XmlNode,System.String,System.String)
+  IL_0079: IL_0079: stfld System.String Veeam.EndPoint.CWimAdditionalFile::<SourceFolder>k__BackingField
+  IL_007E: IL_007e: ldarg.0
+  IL_007F: IL_007f: ldarg.0
+  IL_0080: IL_0080: call System.String Veeam.EndPoint.CWimAdditionalFile::get_SourceFolder()
+  IL_0085: IL_0085: call System.Boolean System.String::IsNullOrEmpty(System.String)
+  IL_008A: IL_008a: brtrue.s IL_0094
+  IL_008C: IL_008c: ldarg.0
+  IL_008D: IL_008d: call System.String Veeam.EndPoint.CWimAdditionalFile::get_SourceFolder()
+  IL_0092: IL_0092: br.s IL_009e
+  IL_0094: IL_0094: call System.AppDomain System.AppDomain::get_CurrentDomain()
+  IL_0099: IL_0099: callvirt System.String System.AppDomain::get_BaseDirectory()
+  IL_009E: IL_009e: stfld System.String Veeam.EndPoint.CWimAdditionalFile::<SourceFolder>k__BackingField
+  IL_00A3: IL_00a3: ldarg.0
+  IL_00A4: IL_00a4: ldarg.1
+  IL_00A5: IL_00a5: ldstr "Target"
+  IL_00AA: IL_00aa: ldarg.2
+  IL_00AB: IL_00ab: call System.String Veeam.Backup.Common.CXmlHelper2::FindAttrAsString(System.Xml.XmlNode,System.String,System.String)
+  IL_00B0: IL_00b0: stfld System.String Veeam.EndPoint.CWimAdditionalFile::<TargetFolder>k__BackingField
+  IL_00B5: IL_00b5: ret
+
+
+CONSUMER: Veeam.EndPoint.CWimAdditionalFile..ctor
+ASSEMBLY: Veeam.EndPoint.Core
+PATH: C:\Program Files\Veeam\Endpoint Backup\Veeam.EndPoint.Core.dll
+  IL_0000: IL_0000: ldarg.0
+  IL_0001: IL_0001: call System.Void System.Object::.ctor()
+  IL_0006: IL_0006: ldarg.0
+  IL_0007: IL_0007: ldarg.1
+  IL_0008: IL_0008: stfld System.String Veeam.EndPoint.CWimAdditionalFile::<Name>k__BackingField
+  IL_000D: IL_000d: ldarg.0
+  IL_000E: IL_000e: ldarg.2
+  IL_000F: IL_000f: stfld System.String Veeam.EndPoint.CWimAdditionalFile::<SourceFolder>k__BackingField
+  IL_0014: IL_0014: ldarg.0
+  IL_0015: IL_0015: ldarg.3
+  IL_0016: IL_0016: stfld System.String Veeam.EndPoint.CWimAdditionalFile::<TargetFolder>k__BackingField
+  IL_001B: IL_001b: ldarg.0
+  IL_001C: IL_001c: ldarg.s startup
+  IL_001E: IL_001e: stfld System.Boolean Veeam.EndPoint.CWimAdditionalFile::<Startup>k__BackingField
+  IL_0023: IL_0023: ldarg.0
+  IL_0024: IL_0024: ldarg.s sharedCreds
+  IL_0026: IL_0026: stfld Veeam.Backup.Common.CCredentials Veeam.EndPoint.CWimAdditionalFile::<SharedCreds>k__BackingField
+  IL_002B: IL_002b: ret
+
+
+=== LAMBDA PARENT CONTEXT ===
+Matching compiler lambdas: 5
+
+LAMBDA: Veeam.EndPoint.CChangeStartupAppAction/<>c.<Do>b__0_0
+ASSEMBLY: Veeam.EndPoint.Core
+PATH: C:\Program Files\Veeam\Endpoint Backup\Veeam.EndPoint.Core.dll
+OUTER TYPE: Veeam.EndPoint.CChangeStartupAppAction
+PARENT METHOD: System.Void Veeam.EndPoint.CChangeStartupAppAction::Do(Veeam.EndPoint.CWimBuilderOptions,System.String,Veeam.Backup.Common.ITaskLog,Veeam.Backup.Common.ICancelFlag)
+CLOSURE FIELDS:
+  Veeam.EndPoint.CChangeStartupAppAction/<>c <>9
+  System.Func`2<Veeam.EndPoint.CWimAdditionalFile,System.Boolean> <>9__0_0
+LAMBDA IL:
+  IL_0000: IL_0000: ldarg.1
+  IL_0001: IL_0001: callvirt System.Boolean Veeam.EndPoint.CWimAdditionalFile::get_Startup()
+  IL_0006: IL_0006: ret
+
+
+PARENT METHOD IL: System.Void Veeam.EndPoint.CChangeStartupAppAction::Do(Veeam.EndPoint.CWimBuilderOptions,System.String,Veeam.Backup.Common.ITaskLog,Veeam.Backup.Common.ICancelFlag)
+  IL_0000: IL_0000: call Veeam.EndPoint.CRecoveryMediaFiles Veeam.EndPoint.CRecoveryMediaFiles::LoadDefault()
+  IL_0005: IL_0005: stloc.0
+  IL_0006: IL_0006: ldloc.0
+  IL_0007: IL_0007: callvirt Veeam.EndPoint.CWimAdditionalFile[] Veeam.EndPoint.CRecoveryMediaFiles::GetFiles()
+  IL_000C: IL_000c: stloc.1
+  IL_000D: IL_000d: ldloc.1
+  IL_000E: IL_000e: ldsfld System.Func`2<Veeam.EndPoint.CWimAdditionalFile,System.Boolean> Veeam.EndPoint.CChangeStartupAppAction/<>c::<>9__0_0
+  IL_0013: IL_0013: dup
+  IL_0014: IL_0014: brtrue.s IL_002d
+  IL_0016: IL_0016: pop
+  IL_0017: IL_0017: ldsfld Veeam.EndPoint.CChangeStartupAppAction/<>c Veeam.EndPoint.CChangeStartupAppAction/<>c::<>9
+  IL_001C: IL_001c: ldftn System.Boolean Veeam.EndPoint.CChangeStartupAppAction/<>c::<Do>b__0_0(Veeam.EndPoint.CWimAdditionalFile)
+  IL_0022: IL_0022: newobj System.Void System.Func`2<Veeam.EndPoint.CWimAdditionalFile,System.Boolean>::.ctor(System.Object,System.IntPtr)
+  IL_0027: IL_0027: dup
+  IL_0028: IL_0028: stsfld System.Func`2<Veeam.EndPoint.CWimAdditionalFile,System.Boolean> Veeam.EndPoint.CChangeStartupAppAction/<>c::<>9__0_0
+  IL_002D: IL_002d: call System.Collections.Generic.IEnumerable`1<!!0> System.Linq.Enumerable::Where<Veeam.EndPoint.CWimAdditionalFile>(System.Collections.Generic.IEnumerable`1<!!0>,System.Func`2<!!0,System.Boolean>)
+  IL_0032: IL_0032: call !!0[] System.Linq.Enumerable::ToArray<Veeam.EndPoint.CWimAdditionalFile>(System.Collections.Generic.IEnumerable`1<!!0>)
+  IL_0037: IL_0037: stloc.2
+  IL_0038: IL_0038: ldloc.2
+  IL_0039: IL_0039: call System.Boolean System.Linq.Enumerable::Any<Veeam.EndPoint.CWimAdditionalFile>(System.Collections.Generic.IEnumerable`1<!!0>)
+  IL_003E: IL_003e: brtrue.s IL_0041
+  IL_0040: IL_0040: ret
+  IL_0041: IL_0041: ldarg.2
+  IL_0042: IL_0042: ldstr "Windows\System32\winpeshl.ini"
+  IL_0047: IL_0047: call System.String System.IO.Path::Combine(System.String,System.String)
+  IL_004C: IL_004c: stloc.3
+  IL_004D: IL_004d: ldloc.3
+  IL_004E: IL_004e: call System.Boolean Veeam.Backup.Common.LongPathFile::Exists(System.String)
+  IL_0053: IL_0053: brfalse.s IL_0060
+  IL_0055: IL_0055: ldloc.3
+  IL_0056: IL_0056: ldc.i4 128
+  IL_005B: IL_005b: call System.Void System.IO.File::SetAttributes(System.String,System.IO.FileAttributes)
+  IL_0060: IL_0060: ldstr "[LaunchApps]"
+  IL_0065: IL_0065: call System.String System.Environment::get_NewLine()
+  IL_006A: IL_006a: call System.String System.String::Concat(System.String,System.String)
+  IL_006F: IL_006f: stloc.s V_4
+  IL_0071: IL_0071: ldloc.s V_4
+  IL_0073: IL_0073: ldloca.s V_5
+  IL_0075: IL_0075: ldc.i4.s 16
+  IL_0077: IL_0077: ldc.i4.2
+  IL_0078: IL_0078: call System.Void System.Runtime.CompilerServices.DefaultInterpolatedStringHandler::.ctor(System.Int32,System.Int32)
+  IL_007D: IL_007d: ldloca.s V_5
+  IL_007F: IL_007f: ldstr ""%systemdrive%\"
+  IL_0084: IL_0084: call System.Void System.Runtime.CompilerServices.DefaultInterpolatedStringHandler::AppendLiteral(System.String)
+  IL_0089: IL_0089: ldloca.s V_5
+  IL_008B: IL_008b: call Veeam.Backup.TypedPaths.LocalRelativePath Veeam.EndPoint.CCopyOpenSslBinaries::OpenSslInitBatRelativePath()
+  IL_0090: IL_0090: call System.Void System.Runtime.CompilerServices.DefaultInterpolatedStringHandler::AppendFormatted<Veeam.Backup.TypedPaths.LocalRelativePath>(!!0)
+  IL_0095: IL_0095: ldloca.s V_5
+  IL_0097: IL_0097: ldstr """
+  IL_009C: IL_009c: call System.Void System.Runtime.CompilerServices.DefaultInterpolatedStringHandler::AppendLiteral(System.String)
+  IL_00A1: IL_00a1: ldloca.s V_5
+  IL_00A3: IL_00a3: call System.String System.Environment::get_NewLine()
+  IL_00A8: IL_00a8: call System.Void System.Runtime.CompilerServices.DefaultInterpolatedStringHandler::AppendFormatted(System.String)
+  IL_00AD: IL_00ad: ldloca.s V_5
+  IL_00AF: IL_00af: call System.String System.Runtime.CompilerServices.DefaultInterpolatedStringHandler::ToStringAndClear()
+  IL_00B4: IL_00b4: call System.String System.String::Concat(System.String,System.String)
+  IL_00B9: IL_00b9: stloc.s V_4
+  IL_00BB: IL_00bb: ldloc.2
+  IL_00BC: IL_00bc: stloc.s V_6
+  IL_00BE: IL_00be: ldc.i4.0
+  IL_00BF: IL_00bf: stloc.s V_7
+  IL_00C1: IL_00c1: br.s IL_0107
+  IL_00C3: IL_00c3: ldloc.s V_6
+  IL_00C5: IL_00c5: ldloc.s V_7
+  IL_00C7: IL_00c7: ldelem.ref
+  IL_00C8: IL_00c8: stloc.s V_8
+  IL_00CA: IL_00ca: ldstr "[{0}] Add startup app '{1}'"
+  IL_00CF: IL_00cf: ldc.i4.2
+  IL_00D0: IL_00d0: newarr System.Object
+  IL_00D5: IL_00d5: dup
+  IL_00D6: IL_00d6: ldc.i4.0
+  IL_00D7: IL_00d7: ldstr "CChangeStartupAppAction"
+  IL_00DC: IL_00dc: stelem.ref
+  IL_00DD: IL_00dd: dup
+  IL_00DE: IL_00de: ldc.i4.1
+  IL_00DF: IL_00df: ldloc.s V_8
+  IL_00E1: IL_00e1: stelem.ref
+  IL_00E2: IL_00e2: call System.Void Veeam.Backup.Common.Log::Message(System.String,System.Object[])
+  IL_00E7: IL_00e7: ldloc.s V_4
+  IL_00E9: IL_00e9: ldloc.s V_8
+  IL_00EB: IL_00eb: ldstr "%systemdrive%\"
+  IL_00F0: IL_00f0: callvirt System.String Veeam.EndPoint.CWimAdditionalFile::GetTargetFullPath(System.String)
+  IL_00F5: IL_00f5: call System.String System.Environment::get_NewLine()
+  IL_00FA: IL_00fa: call System.String System.String::Concat(System.String,System.String,System.String)
+  IL_00FF: IL_00ff: stloc.s V_4
+  IL_0101: IL_0101: ldloc.s V_7
+  IL_0103: IL_0103: ldc.i4.1
+  IL_0104: IL_0104: add
+  IL_0105: IL_0105: stloc.s V_7
+  IL_0107: IL_0107: ldloc.s V_7
+  IL_0109: IL_0109: ldloc.s V_6
+  IL_010B: IL_010b: ldlen
+  IL_010C: IL_010c: conv.i4
+  IL_010D: IL_010d: blt.s IL_00c3
+  IL_010F: IL_010f: ldloc.s V_4
+  IL_0111: IL_0111: ldstr "cmd.exe"
+  IL_0116: IL_0116: call System.String System.String::Concat(System.String,System.String)
+  IL_011B: IL_011b: stloc.s V_4
+  IL_011D: IL_011d: ldloc.3
+  IL_011E: IL_011e: ldloc.s V_4
+  IL_0120: IL_0120: call System.Text.Encoding System.Text.Encoding::get_Default()
+  IL_0125: IL_0125: call System.Void System.IO.File::WriteAllText(System.String,System.String,System.Text.Encoding)
+  IL_012A: IL_012a: ret
+
+
+LAMBDA BINDING WINDOWS IN PARENT:
+WINDOW AROUND IL_001C:
+  IL_0007: IL_0007: callvirt Veeam.EndPoint.CWimAdditionalFile[] Veeam.EndPoint.CRecoveryMediaFiles::GetFiles()
+  IL_000C: IL_000c: stloc.1
+  IL_000D: IL_000d: ldloc.1
+  IL_000E: IL_000e: ldsfld System.Func`2<Veeam.EndPoint.CWimAdditionalFile,System.Boolean> Veeam.EndPoint.CChangeStartupAppAction/<>c::<>9__0_0
+  IL_0013: IL_0013: dup
+  IL_0014: IL_0014: brtrue.s IL_002d
+  IL_0016: IL_0016: pop
+  IL_0017: IL_0017: ldsfld Veeam.EndPoint.CChangeStartupAppAction/<>c Veeam.EndPoint.CChangeStartupAppAction/<>c::<>9
+  IL_001C: IL_001c: ldftn System.Boolean Veeam.EndPoint.CChangeStartupAppAction/<>c::<Do>b__0_0(Veeam.EndPoint.CWimAdditionalFile)
+  IL_0022: IL_0022: newobj System.Void System.Func`2<Veeam.EndPoint.CWimAdditionalFile,System.Boolean>::.ctor(System.Object,System.IntPtr)
+  IL_0027: IL_0027: dup
+  IL_0028: IL_0028: stsfld System.Func`2<Veeam.EndPoint.CWimAdditionalFile,System.Boolean> Veeam.EndPoint.CChangeStartupAppAction/<>c::<>9__0_0
+  IL_002D: IL_002d: call System.Collections.Generic.IEnumerable`1<!!0> System.Linq.Enumerable::Where<Veeam.EndPoint.CWimAdditionalFile>(System.Collections.Generic.IEnumerable`1<!!0>,System.Func`2<!!0,System.Boolean>)
+  IL_0032: IL_0032: call !!0[] System.Linq.Enumerable::ToArray<Veeam.EndPoint.CWimAdditionalFile>(System.Collections.Generic.IEnumerable`1<!!0>)
+  IL_0037: IL_0037: stloc.2
+  IL_0038: IL_0038: ldloc.2
+  IL_0039: IL_0039: call System.Boolean System.Linq.Enumerable::Any<Veeam.EndPoint.CWimAdditionalFile>(System.Collections.Generic.IEnumerable`1<!!0>)
+
+
+
+LAMBDA: Veeam.EndPoint.CCopyAdditionalFilesAction/<>c.<Do>b__1_0
+ASSEMBLY: Veeam.EndPoint.Core
+PATH: C:\Program Files\Veeam\Endpoint Backup\Veeam.EndPoint.Core.dll
+OUTER TYPE: Veeam.EndPoint.CCopyAdditionalFilesAction
+PARENT METHOD: System.Void Veeam.EndPoint.CCopyAdditionalFilesAction::Do(Veeam.EndPoint.CWimBuilderOptions,System.String,Veeam.Backup.Common.ITaskLog,Veeam.Backup.Common.ICancelFlag)
+CLOSURE FIELDS:
+  Veeam.EndPoint.CCopyAdditionalFilesAction/<>c <>9
+  System.Func`2<Veeam.Backup.Common.CFileSystemEnumerationResult,System.String> <>9__1_1
+  System.Func`2<Veeam.EndPoint.CWimAdditionalFile,System.Collections.Generic.IEnumerable`1<System.String>> <>9__1_0
+LAMBDA IL:
+  IL_0000: IL_0000: ldarg.1
+  IL_0001: IL_0001: callvirt System.String Veeam.EndPoint.CWimAdditionalFile::GetSourceFullPath()
+  IL_0006: IL_0006: ldstr "*.inf"
+  IL_000B: IL_000b: call System.Collections.Generic.List`1<Veeam.Backup.Common.CFileSystemEnumerationResult> Veeam.Backup.Common.LongPathDirectory::CollectFilesRecursively(System.String,System.String)
+  IL_0010: IL_0010: ldsfld System.Func`2<Veeam.Backup.Common.CFileSystemEnumerationResult,System.String> Veeam.EndPoint.CCopyAdditionalFilesAction/<>c::<>9__1_1
+  IL_0015: IL_0015: dup
+  IL_0016: IL_0016: brtrue.s IL_002f
+  IL_0018: IL_0018: pop
+  IL_0019: IL_0019: ldsfld Veeam.EndPoint.CCopyAdditionalFilesAction/<>c Veeam.EndPoint.CCopyAdditionalFilesAction/<>c::<>9
+  IL_001E: IL_001e: ldftn System.String Veeam.EndPoint.CCopyAdditionalFilesAction/<>c::<Do>b__1_1(Veeam.Backup.Common.CFileSystemEnumerationResult)
+  IL_0024: IL_0024: newobj System.Void System.Func`2<Veeam.Backup.Common.CFileSystemEnumerationResult,System.String>::.ctor(System.Object,System.IntPtr)
+  IL_0029: IL_0029: dup
+  IL_002A: IL_002a: stsfld System.Func`2<Veeam.Backup.Common.CFileSystemEnumerationResult,System.String> Veeam.EndPoint.CCopyAdditionalFilesAction/<>c::<>9__1_1
+  IL_002F: IL_002f: call System.Collections.Generic.IEnumerable`1<!!1> System.Linq.Enumerable::Select<Veeam.Backup.Common.CFileSystemEnumerationResult,System.String>(System.Collections.Generic.IEnumerable`1<!!0>,System.Func`2<!!0,!!1>)
+  IL_0034: IL_0034: ret
+
+
+PARENT METHOD IL: System.Void Veeam.EndPoint.CCopyAdditionalFilesAction::Do(Veeam.EndPoint.CWimBuilderOptions,System.String,Veeam.Backup.Common.ITaskLog,Veeam.Backup.Common.ICancelFlag)
+  IL_0000: IL_0000: ldarg.3
+  IL_0001: IL_0001: ldstr "Copying Veeam Recovery Environment files"
+  IL_0006: IL_0006: call !!0[] System.Array::Empty<System.String>()
+  IL_000B: IL_000b: newobj System.Void Veeam.Backup.Common.CTaskLogTrace::.ctor(Veeam.Backup.Common.ITaskLog,System.String,System.String[])
+  IL_0010: IL_0010: stloc.0
+  IL_0011: IL_0011: ldarg.1
+  IL_0012: IL_0012: callvirt Veeam.EndPoint.CWimAdditionalFile[] Veeam.EndPoint.CWimBuilderOptions::get_AdditionalFiles()
+  IL_0017: IL_0017: brfalse.s IL_003d
+  IL_0019: IL_0019: ldsfld Veeam.Backup.Common.LogScope Veeam.EndPoint.CCopyAdditionalFilesAction::Log
+  IL_001E: IL_001e: ldstr "Collecting additional files"
+  IL_0023: IL_0023: call !!0[] System.Array::Empty<System.Object>()
+  IL_0028: IL_0028: callvirt System.Void Veeam.Backup.Common.LogScope::Message(System.String,System.Object[])
+  IL_002D: IL_002d: ldarg.1
+  IL_002E: IL_002e: callvirt Veeam.EndPoint.CWimAdditionalFile[] Veeam.EndPoint.CWimBuilderOptions::get_AdditionalFiles()
+  IL_0033: IL_0033: ldarg.2
+  IL_0034: IL_0034: ldarg.s cancelFlag
+  IL_0036: IL_0036: ldc.i4.0
+  IL_0037: IL_0037: ldc.i4.1
+  IL_0038: IL_0038: call System.Void Veeam.EndPoint.CCopyAdditionalFilesAction::CopyFiles(Veeam.EndPoint.CWimAdditionalFile[],System.String,Veeam.Backup.Common.ICancelFlag,System.Boolean,System.Boolean)
+  IL_003D: IL_003d: ldarg.1
+  IL_003E: IL_003e: callvirt Veeam.EndPoint.CWimAdditionalFile[] Veeam.EndPoint.CWimBuilderOptions::get_DriverFiles()
+  IL_0043: IL_0043: brfalse IL_0113
+  IL_0048: IL_0048: ldsfld Veeam.Backup.Common.LogScope Veeam.EndPoint.CCopyAdditionalFilesAction::Log
+  IL_004D: IL_004d: ldstr "Collecting additional driver files"
+  IL_0052: IL_0052: call !!0[] System.Array::Empty<System.Object>()
+  IL_0057: IL_0057: callvirt System.Void Veeam.Backup.Common.LogScope::Message(System.String,System.Object[])
+  IL_005C: IL_005c: ldarg.1
+  IL_005D: IL_005d: callvirt Veeam.EndPoint.CWimAdditionalFile[] Veeam.EndPoint.CWimBuilderOptions::get_DriverFiles()
+  IL_0062: IL_0062: ldarg.2
+  IL_0063: IL_0063: ldarg.s cancelFlag
+  IL_0065: IL_0065: ldc.i4.0
+  IL_0066: IL_0066: ldc.i4.1
+  IL_0067: IL_0067: call System.Void Veeam.EndPoint.CCopyAdditionalFilesAction::CopyFiles(Veeam.EndPoint.CWimAdditionalFile[],System.String,Veeam.Backup.Common.ICancelFlag,System.Boolean,System.Boolean)
+  IL_006C: IL_006c: call Veeam.Backup.Common.COptions Veeam.Backup.Common.SOptions::get_Instance()
+  IL_0071: IL_0071: ldfld System.Boolean Veeam.Backup.Common.COptions::InjectAdditionalDrivers
+  IL_0076: IL_0076: brfalse IL_0113
+  IL_007B: IL_007b: ldarg.1
+  IL_007C: IL_007c: callvirt Veeam.EndPoint.CWimAdditionalFile[] Veeam.EndPoint.CWimBuilderOptions::get_DriverFiles()
+  IL_0081: IL_0081: ldsfld System.Func`2<Veeam.EndPoint.CWimAdditionalFile,System.Collections.Generic.IEnumerable`1<System.String>> Veeam.EndPoint.CCopyAdditionalFilesAction/<>c::<>9__1_0
+  IL_0086: IL_0086: dup
+  IL_0087: IL_0087: brtrue.s IL_00a0
+  IL_0089: IL_0089: pop
+  IL_008A: IL_008a: ldsfld Veeam.EndPoint.CCopyAdditionalFilesAction/<>c Veeam.EndPoint.CCopyAdditionalFilesAction/<>c::<>9
+  IL_008F: IL_008f: ldftn System.Collections.Generic.IEnumerable`1<System.String> Veeam.EndPoint.CCopyAdditionalFilesAction/<>c::<Do>b__1_0(Veeam.EndPoint.CWimAdditionalFile)
+  IL_0095: IL_0095: newobj System.Void System.Func`2<Veeam.EndPoint.CWimAdditionalFile,System.Collections.Generic.IEnumerable`1<System.String>>::.ctor(System.Object,System.IntPtr)
+  IL_009A: IL_009a: dup
+  IL_009B: IL_009b: stsfld System.Func`2<Veeam.EndPoint.CWimAdditionalFile,System.Collections.Generic.IEnumerable`1<System.String>> Veeam.EndPoint.CCopyAdditionalFilesAction/<>c::<>9__1_0
+  IL_00A0: IL_00a0: call System.Collections.Generic.IEnumerable`1<!!1> System.Linq.Enumerable::SelectMany<Veeam.EndPoint.CWimAdditionalFile,System.String>(System.Collections.Generic.IEnumerable`1<!!0>,System.Func`2<!!0,System.Collections.Generic.IEnumerable`1<!!1>>)
+  IL_00A5: IL_00a5: call !!0[] System.Linq.Enumerable::ToArray<System.String>(System.Collections.Generic.IEnumerable`1<!!0>)
+  IL_00AA: IL_00aa: stloc.2
+  IL_00AB: IL_00ab: ldloc.2
+  IL_00AC: IL_00ac: stloc.3
+  IL_00AD: IL_00ad: ldc.i4.0
+  IL_00AE: IL_00ae: stloc.s V_4
+  IL_00B0: IL_00b0: br.s IL_010c
+  IL_00B2: IL_00b2: ldloc.3
+  IL_00B3: IL_00b3: ldloc.s V_4
+  IL_00B5: IL_00b5: ldelem.ref
+  IL_00B6: IL_00b6: stloc.s V_5
+  IL_00B8: IL_00b8: ldarg.2
+  IL_00B9: IL_00b9: ldloc.s V_5
+  IL_00BB: IL_00bb: ldc.i4.1
+  IL_00BC: IL_00bc: ldc.i4.1
+  IL_00BD: IL_00bd: ldarg.1
+  IL_00BE: IL_00be: callvirt Veeam.EndPoint.CDism/CDismContext Veeam.EndPoint.CWimBuilderOptions::get_DismContext()
+  IL_00C3: IL_00c3: call System.Int32 Veeam.EndPoint.CDism::InstallDriver(System.String,System.String,System.Boolean,System.Boolean,Veeam.EndPoint.CDism/CDismContext)
+  IL_00C8: IL_00c8: pop
+  IL_00C9: IL_00c9: leave.s IL_0106
+  IL_00CB: IL_00cb: stloc.s V_6
+  IL_00CD: IL_00cd: ldsfld Veeam.Backup.Common.LogScope Veeam.EndPoint.CCopyAdditionalFilesAction::Log
+  IL_00D2: IL_00d2: ldloc.s V_6
+  IL_00D4: IL_00d4: ldnull
+  IL_00D5: IL_00d5: call !!0[] System.Array::Empty<System.Object>()
+  IL_00DA: IL_00da: callvirt System.Void Veeam.Backup.Common.LogScope::Exception(System.Exception,System.String,System.Object[])
+  IL_00DF: IL_00df: ldarg.3
+  IL_00E0: IL_00e0: ldc.i4.1
+  IL_00E1: IL_00e1: ldstr "Failed to inject driver {0} into the recovery media: {1}"
+  IL_00E6: IL_00e6: ldloc.s V_5
+  IL_00E8: IL_00e8: call System.String Veeam.Backup.Common.PathEx::GetFSItemName(System.String)
+  IL_00ED: IL_00ed: ldloc.s V_6
+  IL_00EF: IL_00ef: callvirt System.String System.Exception::get_Message()
+  IL_00F4: IL_00f4: call System.String System.String::Format(System.String,System.Object,System.Object)
+  IL_00F9: IL_00f9: ldsfld System.String System.String::Empty
+  IL_00FE: IL_00fe: callvirt System.UInt64 Veeam.Backup.Common.ITaskLog::AppendMessage(Veeam.Backup.Interaction.Management.ETaskLogRecordStatus,System.String,System.String)
+  IL_0103: IL_0103: pop
+  IL_0104: IL_0104: leave.s IL_0106
+  IL_0106: IL_0106: ldloc.s V_4
+  IL_0108: IL_0108: ldc.i4.1
+  IL_0109: IL_0109: add
+  IL_010A: IL_010a: stloc.s V_4
+  IL_010C: IL_010c: ldloc.s V_4
+  IL_010E: IL_010e: ldloc.3
+  IL_010F: IL_010f: ldlen
+  IL_0110: IL_0110: conv.i4
+  IL_0111: IL_0111: blt.s IL_00b2
+  IL_0113: IL_0113: ldarg.1
+  IL_0114: IL_0114: callvirt System.Boolean Veeam.EndPoint.CWimBuilderOptions::get_IncludeSystemDrivers()
+  IL_0119: IL_0119: brfalse.s IL_0142
+  IL_011B: IL_011b: ldsfld Veeam.Backup.Common.LogScope Veeam.EndPoint.CCopyAdditionalFilesAction::Log
+  IL_0120: IL_0120: ldstr "Collecting driver files from driver store"
+  IL_0125: IL_0125: call !!0[] System.Array::Empty<System.Object>()
+  IL_012A: IL_012a: callvirt System.Void Veeam.Backup.Common.LogScope::Message(System.String,System.Object[])
+  IL_012F: IL_012f: ldarg.0
+  IL_0130: IL_0130: ldarg.3
+  IL_0131: IL_0131: ldarg.s cancelFlag
+  IL_0133: IL_0133: call Veeam.EndPoint.CWimAdditionalFile[] Veeam.EndPoint.CCopyAdditionalFilesAction::GetDrivers(Veeam.Backup.Common.ITaskLog,Veeam.Backup.Common.ICancelFlag)
+  IL_0138: IL_0138: ldarg.2
+  IL_0139: IL_0139: ldarg.s cancelFlag
+  IL_013B: IL_013b: ldc.i4.0
+  IL_013C: IL_013c: ldc.i4.1
+  IL_013D: IL_013d: call System.Void Veeam.EndPoint.CCopyAdditionalFilesAction::CopyFiles(Veeam.EndPoint.CWimAdditionalFile[],System.String,Veeam.Backup.Common.ICancelFlag,System.Boolean,System.Boolean)
+  IL_0142: IL_0142: ldsfld Veeam.Backup.Common.LogScope Veeam.EndPoint.CCopyAdditionalFilesAction::Log
+  IL_0147: IL_0147: ldstr "Collecting Veeam Recovery files"
+  IL_014C: IL_014c: call !!0[] System.Array::Empty<System.Object>()
+  IL_0151: IL_0151: callvirt System.Void Veeam.Backup.Common.LogScope::Message(System.String,System.Object[])
+  IL_0156: IL_0156: call Veeam.EndPoint.CRecoveryMediaFiles Veeam.EndPoint.CRecoveryMediaFiles::LoadDefault()
+  IL_015B: IL_015b: stloc.1
+  IL_015C: IL_015c: ldloc.1
+  IL_015D: IL_015d: callvirt Veeam.EndPoint.CWimAdditionalFile[] Veeam.EndPoint.CRecoveryMediaFiles::GetFiles()
+  IL_0162: IL_0162: ldarg.2
+  IL_0163: IL_0163: ldarg.s cancelFlag
+  IL_0165: IL_0165: ldc.i4.0
+  IL_0166: IL_0166: ldc.i4.1
+  IL_0167: IL_0167: call System.Void Veeam.EndPoint.CCopyAdditionalFilesAction::CopyFiles(Veeam.EndPoint.CWimAdditionalFile[],System.String,Veeam.Backup.Common.ICancelFlag,System.Boolean,System.Boolean)
+  IL_016C: IL_016c: ldloc.0
+  IL_016D: IL_016d: callvirt System.Void Veeam.Backup.Common.CTaskLogTrace::Ok()
+  IL_0172: IL_0172: leave.s IL_017e
+  IL_0174: IL_0174: ldloc.0
+  IL_0175: IL_0175: brfalse.s IL_017d
+  IL_0177: IL_0177: ldloc.0
+  IL_0178: IL_0178: callvirt System.Void System.IDisposable::Dispose()
+  IL_017D: IL_017d: endfinally
+  IL_017E: IL_017e: ret
+
+
+LAMBDA BINDING WINDOWS IN PARENT:
+WINDOW AROUND IL_008F:
+  IL_0076: IL_0076: brfalse IL_0113
+  IL_007B: IL_007b: ldarg.1
+  IL_007C: IL_007c: callvirt Veeam.EndPoint.CWimAdditionalFile[] Veeam.EndPoint.CWimBuilderOptions::get_DriverFiles()
+  IL_0081: IL_0081: ldsfld System.Func`2<Veeam.EndPoint.CWimAdditionalFile,System.Collections.Generic.IEnumerable`1<System.String>> Veeam.EndPoint.CCopyAdditionalFilesAction/<>c::<>9__1_0
+  IL_0086: IL_0086: dup
+  IL_0087: IL_0087: brtrue.s IL_00a0
+  IL_0089: IL_0089: pop
+  IL_008A: IL_008a: ldsfld Veeam.EndPoint.CCopyAdditionalFilesAction/<>c Veeam.EndPoint.CCopyAdditionalFilesAction/<>c::<>9
+  IL_008F: IL_008f: ldftn System.Collections.Generic.IEnumerable`1<System.String> Veeam.EndPoint.CCopyAdditionalFilesAction/<>c::<Do>b__1_0(Veeam.EndPoint.CWimAdditionalFile)
+  IL_0095: IL_0095: newobj System.Void System.Func`2<Veeam.EndPoint.CWimAdditionalFile,System.Collections.Generic.IEnumerable`1<System.String>>::.ctor(System.Object,System.IntPtr)
+  IL_009A: IL_009a: dup
+  IL_009B: IL_009b: stsfld System.Func`2<Veeam.EndPoint.CWimAdditionalFile,System.Collections.Generic.IEnumerable`1<System.String>> Veeam.EndPoint.CCopyAdditionalFilesAction/<>c::<>9__1_0
+  IL_00A0: IL_00a0: call System.Collections.Generic.IEnumerable`1<!!1> System.Linq.Enumerable::SelectMany<Veeam.EndPoint.CWimAdditionalFile,System.String>(System.Collections.Generic.IEnumerable`1<!!0>,System.Func`2<!!0,System.Collections.Generic.IEnumerable`1<!!1>>)
+  IL_00A5: IL_00a5: call !!0[] System.Linq.Enumerable::ToArray<System.String>(System.Collections.Generic.IEnumerable`1<!!0>)
+  IL_00AA: IL_00aa: stloc.2
+  IL_00AB: IL_00ab: ldloc.2
+  IL_00AC: IL_00ac: stloc.3
+
+
+
+LAMBDA: Veeam.EndPoint.CCopyAdditionalFilesAction/<>c.<Do>b__1_1
+ASSEMBLY: Veeam.EndPoint.Core
+PATH: C:\Program Files\Veeam\Endpoint Backup\Veeam.EndPoint.Core.dll
+OUTER TYPE: Veeam.EndPoint.CCopyAdditionalFilesAction
+PARENT METHOD: System.Void Veeam.EndPoint.CCopyAdditionalFilesAction::Do(Veeam.EndPoint.CWimBuilderOptions,System.String,Veeam.Backup.Common.ITaskLog,Veeam.Backup.Common.ICancelFlag)
+CLOSURE FIELDS:
+  Veeam.EndPoint.CCopyAdditionalFilesAction/<>c <>9
+  System.Func`2<Veeam.Backup.Common.CFileSystemEnumerationResult,System.String> <>9__1_1
+  System.Func`2<Veeam.EndPoint.CWimAdditionalFile,System.Collections.Generic.IEnumerable`1<System.String>> <>9__1_0
+LAMBDA IL:
+  IL_0000: IL_0000: ldarg.1
+  IL_0001: IL_0001: callvirt System.String Veeam.Backup.Common.CFileSystemEnumerationResult::get_FullPath()
+  IL_0006: IL_0006: ret
+
+
+PARENT METHOD IL: System.Void Veeam.EndPoint.CCopyAdditionalFilesAction::Do(Veeam.EndPoint.CWimBuilderOptions,System.String,Veeam.Backup.Common.ITaskLog,Veeam.Backup.Common.ICancelFlag)
+  IL_0000: IL_0000: ldarg.3
+  IL_0001: IL_0001: ldstr "Copying Veeam Recovery Environment files"
+  IL_0006: IL_0006: call !!0[] System.Array::Empty<System.String>()
+  IL_000B: IL_000b: newobj System.Void Veeam.Backup.Common.CTaskLogTrace::.ctor(Veeam.Backup.Common.ITaskLog,System.String,System.String[])
+  IL_0010: IL_0010: stloc.0
+  IL_0011: IL_0011: ldarg.1
+  IL_0012: IL_0012: callvirt Veeam.EndPoint.CWimAdditionalFile[] Veeam.EndPoint.CWimBuilderOptions::get_AdditionalFiles()
+  IL_0017: IL_0017: brfalse.s IL_003d
+  IL_0019: IL_0019: ldsfld Veeam.Backup.Common.LogScope Veeam.EndPoint.CCopyAdditionalFilesAction::Log
+  IL_001E: IL_001e: ldstr "Collecting additional files"
+  IL_0023: IL_0023: call !!0[] System.Array::Empty<System.Object>()
+  IL_0028: IL_0028: callvirt System.Void Veeam.Backup.Common.LogScope::Message(System.String,System.Object[])
+  IL_002D: IL_002d: ldarg.1
+  IL_002E: IL_002e: callvirt Veeam.EndPoint.CWimAdditionalFile[] Veeam.EndPoint.CWimBuilderOptions::get_AdditionalFiles()
+  IL_0033: IL_0033: ldarg.2
+  IL_0034: IL_0034: ldarg.s cancelFlag
+  IL_0036: IL_0036: ldc.i4.0
+  IL_0037: IL_0037: ldc.i4.1
+  IL_0038: IL_0038: call System.Void Veeam.EndPoint.CCopyAdditionalFilesAction::CopyFiles(Veeam.EndPoint.CWimAdditionalFile[],System.String,Veeam.Backup.Common.ICancelFlag,System.Boolean,System.Boolean)
+  IL_003D: IL_003d: ldarg.1
+  IL_003E: IL_003e: callvirt Veeam.EndPoint.CWimAdditionalFile[] Veeam.EndPoint.CWimBuilderOptions::get_DriverFiles()
+  IL_0043: IL_0043: brfalse IL_0113
+  IL_0048: IL_0048: ldsfld Veeam.Backup.Common.LogScope Veeam.EndPoint.CCopyAdditionalFilesAction::Log
+  IL_004D: IL_004d: ldstr "Collecting additional driver files"
+  IL_0052: IL_0052: call !!0[] System.Array::Empty<System.Object>()
+  IL_0057: IL_0057: callvirt System.Void Veeam.Backup.Common.LogScope::Message(System.String,System.Object[])
+  IL_005C: IL_005c: ldarg.1
+  IL_005D: IL_005d: callvirt Veeam.EndPoint.CWimAdditionalFile[] Veeam.EndPoint.CWimBuilderOptions::get_DriverFiles()
+  IL_0062: IL_0062: ldarg.2
+  IL_0063: IL_0063: ldarg.s cancelFlag
+  IL_0065: IL_0065: ldc.i4.0
+  IL_0066: IL_0066: ldc.i4.1
+  IL_0067: IL_0067: call System.Void Veeam.EndPoint.CCopyAdditionalFilesAction::CopyFiles(Veeam.EndPoint.CWimAdditionalFile[],System.String,Veeam.Backup.Common.ICancelFlag,System.Boolean,System.Boolean)
+  IL_006C: IL_006c: call Veeam.Backup.Common.COptions Veeam.Backup.Common.SOptions::get_Instance()
+  IL_0071: IL_0071: ldfld System.Boolean Veeam.Backup.Common.COptions::InjectAdditionalDrivers
+  IL_0076: IL_0076: brfalse IL_0113
+  IL_007B: IL_007b: ldarg.1
+  IL_007C: IL_007c: callvirt Veeam.EndPoint.CWimAdditionalFile[] Veeam.EndPoint.CWimBuilderOptions::get_DriverFiles()
+  IL_0081: IL_0081: ldsfld System.Func`2<Veeam.EndPoint.CWimAdditionalFile,System.Collections.Generic.IEnumerable`1<System.String>> Veeam.EndPoint.CCopyAdditionalFilesAction/<>c::<>9__1_0
+  IL_0086: IL_0086: dup
+  IL_0087: IL_0087: brtrue.s IL_00a0
+  IL_0089: IL_0089: pop
+  IL_008A: IL_008a: ldsfld Veeam.EndPoint.CCopyAdditionalFilesAction/<>c Veeam.EndPoint.CCopyAdditionalFilesAction/<>c::<>9
+  IL_008F: IL_008f: ldftn System.Collections.Generic.IEnumerable`1<System.String> Veeam.EndPoint.CCopyAdditionalFilesAction/<>c::<Do>b__1_0(Veeam.EndPoint.CWimAdditionalFile)
+  IL_0095: IL_0095: newobj System.Void System.Func`2<Veeam.EndPoint.CWimAdditionalFile,System.Collections.Generic.IEnumerable`1<System.String>>::.ctor(System.Object,System.IntPtr)
+  IL_009A: IL_009a: dup
+  IL_009B: IL_009b: stsfld System.Func`2<Veeam.EndPoint.CWimAdditionalFile,System.Collections.Generic.IEnumerable`1<System.String>> Veeam.EndPoint.CCopyAdditionalFilesAction/<>c::<>9__1_0
+  IL_00A0: IL_00a0: call System.Collections.Generic.IEnumerable`1<!!1> System.Linq.Enumerable::SelectMany<Veeam.EndPoint.CWimAdditionalFile,System.String>(System.Collections.Generic.IEnumerable`1<!!0>,System.Func`2<!!0,System.Collections.Generic.IEnumerable`1<!!1>>)
+  IL_00A5: IL_00a5: call !!0[] System.Linq.Enumerable::ToArray<System.String>(System.Collections.Generic.IEnumerable`1<!!0>)
+  IL_00AA: IL_00aa: stloc.2
+  IL_00AB: IL_00ab: ldloc.2
+  IL_00AC: IL_00ac: stloc.3
+  IL_00AD: IL_00ad: ldc.i4.0
+  IL_00AE: IL_00ae: stloc.s V_4
+  IL_00B0: IL_00b0: br.s IL_010c
+  IL_00B2: IL_00b2: ldloc.3
+  IL_00B3: IL_00b3: ldloc.s V_4
+  IL_00B5: IL_00b5: ldelem.ref
+  IL_00B6: IL_00b6: stloc.s V_5
+  IL_00B8: IL_00b8: ldarg.2
+  IL_00B9: IL_00b9: ldloc.s V_5
+  IL_00BB: IL_00bb: ldc.i4.1
+  IL_00BC: IL_00bc: ldc.i4.1
+  IL_00BD: IL_00bd: ldarg.1
+  IL_00BE: IL_00be: callvirt Veeam.EndPoint.CDism/CDismContext Veeam.EndPoint.CWimBuilderOptions::get_DismContext()
+  IL_00C3: IL_00c3: call System.Int32 Veeam.EndPoint.CDism::InstallDriver(System.String,System.String,System.Boolean,System.Boolean,Veeam.EndPoint.CDism/CDismContext)
+  IL_00C8: IL_00c8: pop
+  IL_00C9: IL_00c9: leave.s IL_0106
+  IL_00CB: IL_00cb: stloc.s V_6
+  IL_00CD: IL_00cd: ldsfld Veeam.Backup.Common.LogScope Veeam.EndPoint.CCopyAdditionalFilesAction::Log
+  IL_00D2: IL_00d2: ldloc.s V_6
+  IL_00D4: IL_00d4: ldnull
+  IL_00D5: IL_00d5: call !!0[] System.Array::Empty<System.Object>()
+  IL_00DA: IL_00da: callvirt System.Void Veeam.Backup.Common.LogScope::Exception(System.Exception,System.String,System.Object[])
+  IL_00DF: IL_00df: ldarg.3
+  IL_00E0: IL_00e0: ldc.i4.1
+  IL_00E1: IL_00e1: ldstr "Failed to inject driver {0} into the recovery media: {1}"
+  IL_00E6: IL_00e6: ldloc.s V_5
+  IL_00E8: IL_00e8: call System.String Veeam.Backup.Common.PathEx::GetFSItemName(System.String)
+  IL_00ED: IL_00ed: ldloc.s V_6
+  IL_00EF: IL_00ef: callvirt System.String System.Exception::get_Message()
+  IL_00F4: IL_00f4: call System.String System.String::Format(System.String,System.Object,System.Object)
+  IL_00F9: IL_00f9: ldsfld System.String System.String::Empty
+  IL_00FE: IL_00fe: callvirt System.UInt64 Veeam.Backup.Common.ITaskLog::AppendMessage(Veeam.Backup.Interaction.Management.ETaskLogRecordStatus,System.String,System.String)
+  IL_0103: IL_0103: pop
+  IL_0104: IL_0104: leave.s IL_0106
+  IL_0106: IL_0106: ldloc.s V_4
+  IL_0108: IL_0108: ldc.i4.1
+  IL_0109: IL_0109: add
+  IL_010A: IL_010a: stloc.s V_4
+  IL_010C: IL_010c: ldloc.s V_4
+  IL_010E: IL_010e: ldloc.3
+  IL_010F: IL_010f: ldlen
+  IL_0110: IL_0110: conv.i4
+  IL_0111: IL_0111: blt.s IL_00b2
+  IL_0113: IL_0113: ldarg.1
+  IL_0114: IL_0114: callvirt System.Boolean Veeam.EndPoint.CWimBuilderOptions::get_IncludeSystemDrivers()
+  IL_0119: IL_0119: brfalse.s IL_0142
+  IL_011B: IL_011b: ldsfld Veeam.Backup.Common.LogScope Veeam.EndPoint.CCopyAdditionalFilesAction::Log
+  IL_0120: IL_0120: ldstr "Collecting driver files from driver store"
+  IL_0125: IL_0125: call !!0[] System.Array::Empty<System.Object>()
+  IL_012A: IL_012a: callvirt System.Void Veeam.Backup.Common.LogScope::Message(System.String,System.Object[])
+  IL_012F: IL_012f: ldarg.0
+  IL_0130: IL_0130: ldarg.3
+  IL_0131: IL_0131: ldarg.s cancelFlag
+  IL_0133: IL_0133: call Veeam.EndPoint.CWimAdditionalFile[] Veeam.EndPoint.CCopyAdditionalFilesAction::GetDrivers(Veeam.Backup.Common.ITaskLog,Veeam.Backup.Common.ICancelFlag)
+  IL_0138: IL_0138: ldarg.2
+  IL_0139: IL_0139: ldarg.s cancelFlag
+  IL_013B: IL_013b: ldc.i4.0
+  IL_013C: IL_013c: ldc.i4.1
+  IL_013D: IL_013d: call System.Void Veeam.EndPoint.CCopyAdditionalFilesAction::CopyFiles(Veeam.EndPoint.CWimAdditionalFile[],System.String,Veeam.Backup.Common.ICancelFlag,System.Boolean,System.Boolean)
+  IL_0142: IL_0142: ldsfld Veeam.Backup.Common.LogScope Veeam.EndPoint.CCopyAdditionalFilesAction::Log
+  IL_0147: IL_0147: ldstr "Collecting Veeam Recovery files"
+  IL_014C: IL_014c: call !!0[] System.Array::Empty<System.Object>()
+  IL_0151: IL_0151: callvirt System.Void Veeam.Backup.Common.LogScope::Message(System.String,System.Object[])
+  IL_0156: IL_0156: call Veeam.EndPoint.CRecoveryMediaFiles Veeam.EndPoint.CRecoveryMediaFiles::LoadDefault()
+  IL_015B: IL_015b: stloc.1
+  IL_015C: IL_015c: ldloc.1
+  IL_015D: IL_015d: callvirt Veeam.EndPoint.CWimAdditionalFile[] Veeam.EndPoint.CRecoveryMediaFiles::GetFiles()
+  IL_0162: IL_0162: ldarg.2
+  IL_0163: IL_0163: ldarg.s cancelFlag
+  IL_0165: IL_0165: ldc.i4.0
+  IL_0166: IL_0166: ldc.i4.1
+  IL_0167: IL_0167: call System.Void Veeam.EndPoint.CCopyAdditionalFilesAction::CopyFiles(Veeam.EndPoint.CWimAdditionalFile[],System.String,Veeam.Backup.Common.ICancelFlag,System.Boolean,System.Boolean)
+  IL_016C: IL_016c: ldloc.0
+  IL_016D: IL_016d: callvirt System.Void Veeam.Backup.Common.CTaskLogTrace::Ok()
+  IL_0172: IL_0172: leave.s IL_017e
+  IL_0174: IL_0174: ldloc.0
+  IL_0175: IL_0175: brfalse.s IL_017d
+  IL_0177: IL_0177: ldloc.0
+  IL_0178: IL_0178: callvirt System.Void System.IDisposable::Dispose()
+  IL_017D: IL_017d: endfinally
+  IL_017E: IL_017e: ret
+
+
+LAMBDA BINDING WINDOWS IN PARENT:
+<no reference window found>
+
+LAMBDA: Veeam.EndPoint.CInstallWow64Action/<>c.<Do>b__2_0
+ASSEMBLY: Veeam.EndPoint.Core
+PATH: C:\Program Files\Veeam\Endpoint Backup\Veeam.EndPoint.Core.dll
+OUTER TYPE: Veeam.EndPoint.CInstallWow64Action
+PARENT METHOD: System.Void Veeam.EndPoint.CInstallWow64Action::Do(Veeam.EndPoint.CWimBuilderOptions,System.String,Veeam.Backup.Common.ITaskLog,Veeam.Backup.Common.ICancelFlag)
+CLOSURE FIELDS:
+  Veeam.EndPoint.CInstallWow64Action/<>c <>9
+  System.Func`2<System.String,System.Boolean> <>9__2_0
+LAMBDA IL:
+  IL_0000: IL_0000: ldarg.1
+  IL_0001: IL_0001: ldstr "x86_"
+  IL_0006: IL_0006: callvirt System.Boolean System.String::StartsWith(System.String)
+  IL_000B: IL_000b: ret
+
+
+PARENT METHOD IL: System.Void Veeam.EndPoint.CInstallWow64Action::Do(Veeam.EndPoint.CWimBuilderOptions,System.String,Veeam.Backup.Common.ITaskLog,Veeam.Backup.Common.ICancelFlag)
+  IL_0000: IL_0000: call System.Boolean System.Environment::get_Is64BitOperatingSystem()
+  IL_0005: IL_0005: brfalse.s IL_0018
+  IL_0007: IL_0007: call Veeam.Backup.Common.COptions Veeam.Backup.Common.SOptions::get_Instance()
+  IL_000C: IL_000c: callvirt Veeam.Backup.Common.CRecoveryMediaOptionsScope Veeam.Backup.Common.COptions::get_RecoveryMedia()
+  IL_0011: IL_0011: callvirt System.Boolean Veeam.Backup.Common.CRecoveryMediaOptionsScope::get_Add32bitSupportForRecoveryMedia()
+  IL_0016: IL_0016: brtrue.s IL_0019
+  IL_0018: IL_0018: ret
+  IL_0019: IL_0019: ldarg.3
+  IL_001A: IL_001a: ldstr "Adding 32-bit application support"
+  IL_001F: IL_001f: call !!0[] System.Array::Empty<System.String>()
+  IL_0024: IL_0024: newobj System.Void Veeam.Backup.Common.CTaskLogTrace::.ctor(Veeam.Backup.Common.ITaskLog,System.String,System.String[])
+  IL_0029: IL_0029: stloc.0
+  IL_002A: IL_002a: call System.Boolean Veeam.EndPoint.Core.CWlanManager::CheckWifiEnabled()
+  IL_002F: IL_002f: brtrue.s IL_0039
+  IL_0031: IL_0031: ldarg.2
+  IL_0032: IL_0032: ldarg.s cancelFlag
+  IL_0034: IL_0034: call System.Void Veeam.EndPoint.CInstallWifiSupport::CopyCatFiles(System.String,Veeam.Backup.Common.ICancelFlag)
+  IL_0039: IL_0039: call System.String Veeam.EndPoint.Properties.Resources::get_Wow64Files()
+  IL_003E: IL_003e: ldstr "RecoveryFiles"
+  IL_0043: IL_0043: call System.Xml.XmlDocument Veeam.Backup.Common.CXmlHelper2::LoadDoc(System.String,System.String)
+  IL_0048: IL_0048: stloc.1
+  IL_0049: IL_0049: ldloc.1
+  IL_004A: IL_004a: newobj System.Void Veeam.EndPoint.CRecoveryMediaFiles::.ctor(System.Xml.XmlDocument)
+  IL_004F: IL_004f: stloc.2
+  IL_0050: IL_0050: ldloc.2
+  IL_0051: IL_0051: callvirt Veeam.EndPoint.CWimAdditionalFile[] Veeam.EndPoint.CRecoveryMediaFiles::GetFiles()
+  IL_0056: IL_0056: ldarg.2
+  IL_0057: IL_0057: ldarg.s cancelFlag
+  IL_0059: IL_0059: ldc.i4.0
+  IL_005A: IL_005a: ldc.i4.1
+  IL_005B: IL_005b: call System.Void Veeam.EndPoint.CCopyAdditionalFilesAction::CopyFiles(Veeam.EndPoint.CWimAdditionalFile[],System.String,Veeam.Backup.Common.ICancelFlag,System.Boolean,System.Boolean)
+  IL_0060: IL_0060: call System.Version Veeam.Backup.Common.SWmiInvokerHelper::GetVersion()
+  IL_0065: IL_0065: stloc.3
+  IL_0066: IL_0066: ldloc.3
+  IL_0067: IL_0067: callvirt System.Int32 System.Version::get_Major()
+  IL_006C: IL_006c: ldc.i4.6
+  IL_006D: IL_006d: bgt.s IL_0078
+  IL_006F: IL_006f: ldloc.3
+  IL_0070: IL_0070: callvirt System.Int32 System.Version::get_Minor()
+  IL_0075: IL_0075: ldc.i4.2
+  IL_0076: IL_0076: blt.s IL_00c3
+  IL_0078: IL_0078: call System.String Veeam.EndPoint.Properties.Resources::get_Wow64win8Files()
+  IL_007D: IL_007d: ldstr "RecoveryFiles"
+  IL_0082: IL_0082: call System.Xml.XmlDocument Veeam.Backup.Common.CXmlHelper2::LoadDoc(System.String,System.String)
+  IL_0087: IL_0087: stloc.s V_5
+  IL_0089: IL_0089: ldloc.s V_5
+  IL_008B: IL_008b: newobj System.Void Veeam.EndPoint.CRecoveryMediaFiles::.ctor(System.Xml.XmlDocument)
+  IL_0090: IL_0090: stloc.s V_6
+  IL_0092: IL_0092: ldloc.s V_6
+  IL_0094: IL_0094: callvirt Veeam.EndPoint.CWimAdditionalFile[] Veeam.EndPoint.CRecoveryMediaFiles::GetFiles()
+  IL_0099: IL_0099: ldarg.2
+  IL_009A: IL_009a: ldarg.s cancelFlag
+  IL_009C: IL_009c: ldc.i4.0
+  IL_009D: IL_009d: ldc.i4.1
+  IL_009E: IL_009e: call System.Void Veeam.EndPoint.CCopyAdditionalFilesAction::CopyFiles(Veeam.EndPoint.CWimAdditionalFile[],System.String,Veeam.Backup.Common.ICancelFlag,System.Boolean,System.Boolean)
+  IL_00A3: IL_00a3: ldarg.2
+  IL_00A4: IL_00a4: ldstr "SysWow64"
+  IL_00A9: IL_00a9: ldstr "ext-ms-win*.dll"
+  IL_00AE: IL_00ae: ldarg.s cancelFlag
+  IL_00B0: IL_00b0: call System.Void Veeam.EndPoint.Core.SWimBuilderCopyHelper::CopyFilesByPattern(System.String,System.String,System.String,Veeam.Backup.Common.ICancelFlag)
+  IL_00B5: IL_00b5: ldarg.2
+  IL_00B6: IL_00b6: ldstr "apppatch"
+  IL_00BB: IL_00bb: ldc.i4.1
+  IL_00BC: IL_00bc: ldarg.s cancelFlag
+  IL_00BE: IL_00be: call System.Void Veeam.EndPoint.Core.SWimBuilderCopyHelper::CopySystemDir(System.String,System.String,System.Boolean,Veeam.Backup.Common.ICancelFlag)
+  IL_00C3: IL_00c3: ldloc.3
+  IL_00C4: IL_00c4: callvirt System.Int32 System.Version::get_Major()
+  IL_00C9: IL_00c9: ldc.i4.s 10
+  IL_00CB: IL_00cb: blt.s IL_00f1
+  IL_00CD: IL_00cd: ldarg.2
+  IL_00CE: IL_00ce: ldstr "SysWow64"
+  IL_00D3: IL_00d3: ldstr "windows.storage.dll"
+  IL_00D8: IL_00d8: ldarg.s cancelFlag
+  IL_00DA: IL_00da: call System.Void Veeam.EndPoint.Core.SWimBuilderCopyHelper::CopyFilesByPattern(System.String,System.String,System.String,Veeam.Backup.Common.ICancelFlag)
+  IL_00DF: IL_00df: ldarg.2
+  IL_00E0: IL_00e0: ldstr "SysWow64"
+  IL_00E5: IL_00e5: ldstr "kernel.appcore.dll"
+  IL_00EA: IL_00ea: ldarg.s cancelFlag
+  IL_00EC: IL_00ec: call System.Void Veeam.EndPoint.Core.SWimBuilderCopyHelper::CopyFilesByPattern(System.String,System.String,System.String,Veeam.Backup.Common.ICancelFlag)
+  IL_00F1: IL_00f1: ldarg.2
+  IL_00F2: IL_00f2: ldstr "SysWow64"
+  IL_00F7: IL_00f7: ldstr "api-ms-win*.dll"
+  IL_00FC: IL_00fc: ldarg.s cancelFlag
+  IL_00FE: IL_00fe: call System.Void Veeam.EndPoint.Core.SWimBuilderCopyHelper::CopyFilesByPattern(System.String,System.String,System.String,Veeam.Backup.Common.ICancelFlag)
+  IL_0103: IL_0103: ldarg.2
+  IL_0104: IL_0104: ldstr "SysWow64"
+  IL_0109: IL_0109: ldstr "msvc*"
+  IL_010E: IL_010e: ldarg.s cancelFlag
+  IL_0110: IL_0110: call System.Void Veeam.EndPoint.Core.SWimBuilderCopyHelper::CopyFilesByPattern(System.String,System.String,System.String,Veeam.Backup.Common.ICancelFlag)
+  IL_0115: IL_0115: ldarg.2
+  IL_0116: IL_0116: ldstr "SysWow64"
+  IL_011B: IL_011b: ldstr "*.nls"
+  IL_0120: IL_0120: ldarg.s cancelFlag
+  IL_0122: IL_0122: call System.Void Veeam.EndPoint.Core.SWimBuilderCopyHelper::CopyFilesByPattern(System.String,System.String,System.String,Veeam.Backup.Common.ICancelFlag)
+  IL_0127: IL_0127: ldarg.2
+  IL_0128: IL_0128: ldstr "windows\winsxs"
+  IL_012D: IL_012d: ldloca.s V_7
+  IL_012F: IL_012f: initobj System.Nullable`1<System.Char>
+  IL_0135: IL_0135: ldloc.s V_7
+  IL_0137: IL_0137: call System.String Veeam.Backup.Common.PathEx::CombineEx(System.String,System.String,System.Nullable`1<System.Char>)
+  IL_013C: IL_013c: stloc.s V_4
+  IL_013E: IL_013e: ldloc.s V_4
+  IL_0140: IL_0140: call System.Security.Principal.WindowsIdentity System.Security.Principal.WindowsIdentity::GetCurrent()
+  IL_0145: IL_0145: callvirt System.Security.Principal.SecurityIdentifier System.Security.Principal.WindowsIdentity::get_User()
+  IL_014A: IL_014a: call System.Void Veeam.EndPoint.Core.SWimBuilderCopyHelper::CheckFolderAccessRights(System.String,System.Security.Principal.SecurityIdentifier)
+  IL_014F: IL_014f: ldloc.s V_4
+  IL_0151: IL_0151: ldstr "Manifests"
+  IL_0156: IL_0156: ldloca.s V_7
+  IL_0158: IL_0158: initobj System.Nullable`1<System.Char>
+  IL_015E: IL_015e: ldloc.s V_7
+  IL_0160: IL_0160: call System.String Veeam.Backup.Common.PathEx::CombineEx(System.String,System.String,System.Nullable`1<System.Char>)
+  IL_0165: IL_0165: call System.Security.Principal.WindowsIdentity System.Security.Principal.WindowsIdentity::GetCurrent()
+  IL_016A: IL_016a: callvirt System.Security.Principal.SecurityIdentifier System.Security.Principal.WindowsIdentity::get_User()
+  IL_016F: IL_016f: call System.Void Veeam.EndPoint.Core.SWimBuilderCopyHelper::CheckFolderAccessRights(System.String,System.Security.Principal.SecurityIdentifier)
+  IL_0174: IL_0174: ldarg.2
+  IL_0175: IL_0175: ldstr "winsxs"
+  IL_017A: IL_017a: ldstr "x86_microsoft.vc80.crt*"
+  IL_017F: IL_017f: ldarg.s cancelFlag
+  IL_0181: IL_0181: call System.Void Veeam.EndPoint.Core.SWimBuilderCopyHelper::CopyContentByPattern(System.String,System.String,System.String,Veeam.Backup.Common.ICancelFlag)
+  IL_0186: IL_0186: ldarg.2
+  IL_0187: IL_0187: ldstr "winsxs"
+  IL_018C: IL_018c: ldstr "x86_microsoft.vc90.crt*"
+  IL_0191: IL_0191: ldarg.s cancelFlag
+  IL_0193: IL_0193: call System.Void Veeam.EndPoint.Core.SWimBuilderCopyHelper::CopyContentByPattern(System.String,System.String,System.String,Veeam.Backup.Common.ICancelFlag)
+  IL_0198: IL_0198: ldarg.2
+  IL_0199: IL_0199: ldstr "winsxs"
+  IL_019E: IL_019e: ldstr "x86_microsoft.windows.c..-controls.resources*"
+  IL_01A3: IL_01a3: ldarg.s cancelFlag
+  IL_01A5: IL_01a5: call System.Void Veeam.EndPoint.Core.SWimBuilderCopyHelper::CopyContentByPattern(System.String,System.String,System.String,Veeam.Backup.Common.ICancelFlag)
+  IL_01AA: IL_01aa: ldarg.2
+  IL_01AB: IL_01ab: ldstr "winsxs"
+  IL_01B0: IL_01b0: ldstr "x86_microsoft.windows.common-controls*"
+  IL_01B5: IL_01b5: ldarg.s cancelFlag
+  IL_01B7: IL_01b7: call System.Void Veeam.EndPoint.Core.SWimBuilderCopyHelper::CopyContentByPattern(System.String,System.String,System.String,Veeam.Backup.Common.ICancelFlag)
+  IL_01BC: IL_01bc: ldarg.2
+  IL_01BD: IL_01bd: ldstr "winsxs"
+  IL_01C2: IL_01c2: ldstr "x86_microsoft.windows.gdiplus*"
+  IL_01C7: IL_01c7: ldarg.s cancelFlag
+  IL_01C9: IL_01c9: call System.Void Veeam.EndPoint.Core.SWimBuilderCopyHelper::CopyContentByPattern(System.String,System.String,System.String,Veeam.Backup.Common.ICancelFlag)
+  IL_01CE: IL_01ce: ldarg.2
+  IL_01CF: IL_01cf: ldstr "winsxs"
+  IL_01D4: IL_01d4: ldstr "x86_microsoft.windows.i..utomation.proxystub*"
+  IL_01D9: IL_01d9: ldarg.s cancelFlag
+  IL_01DB: IL_01db: call System.Void Veeam.EndPoint.Core.SWimBuilderCopyHelper::CopyContentByPattern(System.String,System.String,System.String,Veeam.Backup.Common.ICancelFlag)
+  IL_01E0: IL_01e0: ldarg.2
+  IL_01E1: IL_01e1: ldstr "winsxs"
+  IL_01E6: IL_01e6: ldstr "x86_microsoft.windows.isolationautomation*"
+  IL_01EB: IL_01eb: ldarg.s cancelFlag
+  IL_01ED: IL_01ed: call System.Void Veeam.EndPoint.Core.SWimBuilderCopyHelper::CopyContentByPattern(System.String,System.String,System.String,Veeam.Backup.Common.ICancelFlag)
+  IL_01F2: IL_01f2: ldarg.2
+  IL_01F3: IL_01f3: ldstr "winsxs"
+  IL_01F8: IL_01f8: ldstr "x86_microsoft-windows-m..tion-isolationlayer*"
+  IL_01FD: IL_01fd: ldarg.s cancelFlag
+  IL_01FF: IL_01ff: call System.Void Veeam.EndPoint.Core.SWimBuilderCopyHelper::CopyContentByPattern(System.String,System.String,System.String,Veeam.Backup.Common.ICancelFlag)
+  IL_0204: IL_0204: ldarg.2
+  IL_0205: IL_0205: ldstr "winsxs\Manifests"
+  IL_020A: IL_020a: ldstr "x86_microsoft.vc80.crt*"
+  IL_020F: IL_020f: ldarg.s cancelFlag
+  IL_0211: IL_0211: call System.Void Veeam.EndPoint.Core.SWimBuilderCopyHelper::CopyFilesByPattern(System.String,System.String,System.String,Veeam.Backup.Common.ICancelFlag)
+  IL_0216: IL_0216: ldarg.2
+  IL_0217: IL_0217: ldstr "winsxs\Manifests"
+  IL_021C: IL_021c: ldstr "x86_microsoft.vc90.crt*"
+  IL_0221: IL_0221: ldarg.s cancelFlag
+  IL_0223: IL_0223: call System.Void Veeam.EndPoint.Core.SWimBuilderCopyHelper::CopyFilesByPattern(System.String,System.String,System.String,Veeam.Backup.Common.ICancelFlag)
+  IL_0228: IL_0228: ldarg.2
+  IL_0229: IL_0229: ldstr "winsxs\Manifests"
+  IL_022E: IL_022e: ldstr "x86_microsoft.windows.c..-controls.resources*"
+  IL_0233: IL_0233: ldarg.s cancelFlag
+  IL_0235: IL_0235: call System.Void Veeam.EndPoint.Core.SWimBuilderCopyHelper::CopyFilesByPattern(System.String,System.String,System.String,Veeam.Backup.Common.ICancelFlag)
+  IL_023A: IL_023a: ldarg.2
+  IL_023B: IL_023b: ldstr "winsxs\Manifests"
+  IL_0240: IL_0240: ldstr "x86_microsoft.windows.common-controls*"
+  IL_0245: IL_0245: ldarg.s cancelFlag
+  IL_0247: IL_0247: call System.Void Veeam.EndPoint.Core.SWimBuilderCopyHelper::CopyFilesByPattern(System.String,System.String,System.String,Veeam.Backup.Common.ICancelFlag)
+  IL_024C: IL_024c: ldarg.2
+  IL_024D: IL_024d: ldstr "winsxs\Manifests"
+  IL_0252: IL_0252: ldstr "x86_microsoft.windows.gdiplus*"
+  IL_0257: IL_0257: ldarg.s cancelFlag
+  IL_0259: IL_0259: call System.Void Veeam.EndPoint.Core.SWimBuilderCopyHelper::CopyFilesByPattern(System.String,System.String,System.String,Veeam.Backup.Common.ICancelFlag)
+  IL_025E: IL_025e: ldarg.2
+  IL_025F: IL_025f: ldstr "winsxs\Manifests"
+  IL_0264: IL_0264: ldstr "x86_microsoft.windows.i..utomation.proxystub*"
+  IL_0269: IL_0269: ldarg.s cancelFlag
+  IL_026B: IL_026b: call System.Void Veeam.EndPoint.Core.SWimBuilderCopyHelper::CopyFilesByPattern(System.String,System.String,System.String,Veeam.Backup.Common.ICancelFlag)
+  IL_0270: IL_0270: ldarg.2
+  IL_0271: IL_0271: ldstr "winsxs\Manifests"
+  IL_0276: IL_0276: ldstr "x86_microsoft.windows.isolationautomation*"
+  IL_027B: IL_027b: ldarg.s cancelFlag
+  IL_027D: IL_027d: call System.Void Veeam.EndPoint.Core.SWimBuilderCopyHelper::CopyFilesByPattern(System.String,System.String,System.String,Veeam.Backup.Common.ICancelFlag)
+  IL_0282: IL_0282: ldarg.2
+  IL_0283: IL_0283: ldstr "winsxs\Manifests"
+  IL_0288: IL_0288: ldstr "x86_microsoft.windows.systemcompatible*"
+  IL_028D: IL_028d: ldarg.s cancelFlag
+  IL_028F: IL_028f: call System.Void Veeam.EndPoint.Core.SWimBuilderCopyHelper::CopyFilesByPattern(System.String,System.String,System.String,Veeam.Backup.Common.ICancelFlag)
+  IL_0294: IL_0294: ldarg.2
+  IL_0295: IL_0295: ldstr "winsxs\Manifests"
+  IL_029A: IL_029a: ldstr "x86_microsoft-windows-m..tion-isolationlayer*"
+  IL_029F: IL_029f: ldarg.s cancelFlag
+  IL_02A1: IL_02a1: call System.Void Veeam.EndPoint.Core.SWimBuilderCopyHelper::CopyFilesByPattern(System.String,System.String,System.String,Veeam.Backup.Common.ICancelFlag)
+  IL_02A6: IL_02a6: ldarg.2
+  IL_02A7: IL_02a7: ldstr "winsxs\Manifests"
+  IL_02AC: IL_02ac: ldstr "x86_microsoft.windows.fusion*"
+  IL_02B1: IL_02b1: ldarg.s cancelFlag
+  IL_02B3: IL_02b3: call System.Void Veeam.EndPoint.Core.SWimBuilderCopyHelper::CopyFilesByPattern(System.String,System.String,System.String,Veeam.Backup.Common.ICancelFlag)
+  IL_02B8: IL_02b8: ldarg.2
+  IL_02B9: IL_02b9: ldstr "SysWow64\drivers"
+  IL_02BE: IL_02be: ldc.i4.1
+  IL_02BF: IL_02bf: ldarg.s cancelFlag
+  IL_02C1: IL_02c1: call System.Void Veeam.EndPoint.Core.SWimBuilderCopyHelper::CopySystemDir(System.String,System.String,System.Boolean,Veeam.Backup.Common.ICancelFlag)
+  IL_02C6: IL_02c6: ldarg.2
+  IL_02C7: IL_02c7: ldstr "SysWow64\manifeststore"
+  IL_02CC: IL_02cc: ldc.i4.1
+  IL_02CD: IL_02cd: ldarg.s cancelFlag
+  IL_02CF: IL_02cf: call System.Void Veeam.EndPoint.Core.SWimBuilderCopyHelper::CopySystemDir(System.String,System.String,System.Boolean,Veeam.Backup.Common.ICancelFlag)
+  IL_02D4: IL_02d4: ldarg.2
+  IL_02D5: IL_02d5: call Veeam.Backup.Common.Windows.CRegistryHiveLoadSession Veeam.EndPoint.Core.SWimBuilderCopyHelper::OpenSoftwareKey(System.String)
+  IL_02DA: IL_02da: stloc.s V_8
+  IL_02DC: IL_02dc: ldsfld Microsoft.Win32.RegistryKey Microsoft.Win32.Registry::LocalMachine
+  IL_02E1: IL_02e1: ldloc.s V_8
+  IL_02E3: IL_02e3: callvirt System.String Veeam.Backup.Common.Windows.CRegistryHiveLoadSession::get_Subkey()
+  IL_02E8: IL_02e8: ldc.i4.1
+  IL_02E9: IL_02e9: callvirt Microsoft.Win32.RegistryKey Microsoft.Win32.RegistryKey::OpenSubKey(System.String,System.Boolean)
+  IL_02EE: IL_02ee: stloc.s V_9
+  IL_02F0: IL_02f0: ldloc.s V_9
+  IL_02F2: IL_02f2: ldstr "Wow6432Node"
+  IL_02F7: IL_02f7: callvirt Microsoft.Win32.RegistryKey Microsoft.Win32.RegistryKey::CreateSubKey(System.String)
+  IL_02FC: IL_02fc: stloc.s V_10
+  IL_02FE: IL_02fe: ldsfld Microsoft.Win32.RegistryKey Microsoft.Win32.Registry::LocalMachine
+  IL_0303: IL_0303: ldstr "Software\Wow6432Node"
+  IL_0308: IL_0308: callvirt Microsoft.Win32.RegistryKey Microsoft.Win32.RegistryKey::OpenSubKey(System.String)
+  IL_030D: IL_030d: stloc.s V_11
+  IL_030F: IL_030f: ldloc.s V_11
+  IL_0311: IL_0311: ldloc.s V_10
+  IL_0313: IL_0313: call System.Void Veeam.EndPoint.CInstallWow64Action::CopyKey(Microsoft.Win32.RegistryKey,Microsoft.Win32.RegistryKey)
+  IL_0318: IL_0318: leave.s IL_0332
+  IL_031A: IL_031a: ldloc.s V_11
+  IL_031C: IL_031c: brfalse.s IL_0325
+  IL_031E: IL_031e: ldloc.s V_11
+  IL_0320: IL_0320: callvirt System.Void System.IDisposable::Dispose()
+  IL_0325: IL_0325: endfinally
+  IL_0326: IL_0326: ldloc.s V_10
+  IL_0328: IL_0328: brfalse.s IL_0331
+  IL_032A: IL_032a: ldloc.s V_10
+  IL_032C: IL_032c: callvirt System.Void System.IDisposable::Dispose()
+  IL_0331: IL_0331: endfinally
+  IL_0332: IL_0332: ldloc.s V_9
+  IL_0334: IL_0334: ldstr "Classes\Wow6432Node"
+  IL_0339: IL_0339: callvirt Microsoft.Win32.RegistryKey Microsoft.Win32.RegistryKey::CreateSubKey(System.String)
+  IL_033E: IL_033e: stloc.s V_12
+  IL_0340: IL_0340: ldsfld Microsoft.Win32.RegistryKey Microsoft.Win32.Registry::LocalMachine
+  IL_0345: IL_0345: ldstr "Software\Classes\Wow6432Node"
+  IL_034A: IL_034a: callvirt Microsoft.Win32.RegistryKey Microsoft.Win32.RegistryKey::OpenSubKey(System.String)
+  IL_034F: IL_034f: stloc.s V_13
+  IL_0351: IL_0351: ldloc.s V_13
+  IL_0353: IL_0353: ldloc.s V_12
+  IL_0355: IL_0355: call System.Void Veeam.EndPoint.CInstallWow64Action::CopyKey(Microsoft.Win32.RegistryKey,Microsoft.Win32.RegistryKey)
+  IL_035A: IL_035a: leave.s IL_0374
+  IL_035C: IL_035c: ldloc.s V_13
+  IL_035E: IL_035e: brfalse.s IL_0367
+  IL_0360: IL_0360: ldloc.s V_13
+  IL_0362: IL_0362: callvirt System.Void System.IDisposable::Dispose()
+  IL_0367: IL_0367: endfinally
+  IL_0368: IL_0368: ldloc.s V_12
+  IL_036A: IL_036a: brfalse.s IL_0373
+  IL_036C: IL_036c: ldloc.s V_12
+  IL_036E: IL_036e: callvirt System.Void System.IDisposable::Dispose()
+  IL_0373: IL_0373: endfinally
+  IL_0374: IL_0374: ldloc.s V_9
+  IL_0376: IL_0376: ldstr "Microsoft\Windows\CurrentVersion\SideBySide\Winners"
+  IL_037B: IL_037b: ldc.i4.1
+  IL_037C: IL_037c: callvirt Microsoft.Win32.RegistryKey Microsoft.Win32.RegistryKey::OpenSubKey(System.String,System.Boolean)
+  IL_0381: IL_0381: stloc.s V_14
+  IL_0383: IL_0383: ldsfld Microsoft.Win32.RegistryKey Microsoft.Win32.Registry::LocalMachine
+  IL_0388: IL_0388: ldstr "Software\Microsoft\Windows\CurrentVersion\SideBySide\Winners"
+  IL_038D: IL_038d: callvirt Microsoft.Win32.RegistryKey Microsoft.Win32.RegistryKey::OpenSubKey(System.String)
+  IL_0392: IL_0392: stloc.s V_15
+  IL_0394: IL_0394: ldloc.s V_15
+  IL_0396: IL_0396: callvirt System.String[] Microsoft.Win32.RegistryKey::GetSubKeyNames()
+  IL_039B: IL_039b: ldsfld System.Func`2<System.String,System.Boolean> Veeam.EndPoint.CInstallWow64Action/<>c::<>9__2_0
+  IL_03A0: IL_03a0: dup
+  IL_03A1: IL_03a1: brtrue.s IL_03ba
+  IL_03A3: IL_03a3: pop
+  IL_03A4: IL_03a4: ldsfld Veeam.EndPoint.CInstallWow64Action/<>c Veeam.EndPoint.CInstallWow64Action/<>c::<>9
+  IL_03A9: IL_03a9: ldftn System.Boolean Veeam.EndPoint.CInstallWow64Action/<>c::<Do>b__2_0(System.String)
+  IL_03AF: IL_03af: newobj System.Void System.Func`2<System.String,System.Boolean>::.ctor(System.Object,System.IntPtr)
+  IL_03B4: IL_03b4: dup
+  IL_03B5: IL_03b5: stsfld System.Func`2<System.String,System.Boolean> Veeam.EndPoint.CInstallWow64Action/<>c::<>9__2_0
+  IL_03BA: IL_03ba: call System.Collections.Generic.IEnumerable`1<!!0> System.Linq.Enumerable::Where<System.String>(System.Collections.Generic.IEnumerable`1<!!0>,System.Func`2<!!0,System.Boolean>)
+  IL_03BF: IL_03bf: callvirt System.Collections.Generic.IEnumerator`1<!0> System.Collections.Generic.IEnumerable`1<System.String>::GetEnumerator()
+  IL_03C4: IL_03c4: stloc.s V_16
+  IL_03C6: IL_03c6: br.s IL_040a
+  IL_03C8: IL_03c8: ldloc.s V_16
+  IL_03CA: IL_03ca: callvirt !0 System.Collections.Generic.IEnumerator`1<System.String>::get_Current()
+  IL_03CF: IL_03cf: stloc.s V_17
+  IL_03D1: IL_03d1: ldloc.s V_15
+  IL_03D3: IL_03d3: ldloc.s V_17
+  IL_03D5: IL_03d5: callvirt Microsoft.Win32.RegistryKey Microsoft.Win32.RegistryKey::OpenSubKey(System.String)
+  IL_03DA: IL_03da: stloc.s V_18
+  IL_03DC: IL_03dc: ldloc.s V_14
+  IL_03DE: IL_03de: ldloc.s V_17
+  IL_03E0: IL_03e0: callvirt Microsoft.Win32.RegistryKey Microsoft.Win32.RegistryKey::CreateSubKey(System.String)
+  IL_03E5: IL_03e5: stloc.s V_19
+  IL_03E7: IL_03e7: ldloc.s V_18
+  IL_03E9: IL_03e9: ldloc.s V_19
+  IL_03EB: IL_03eb: call System.Void Veeam.EndPoint.CInstallWow64Action::CopyKey(Microsoft.Win32.RegistryKey,Microsoft.Win32.RegistryKey)
+  IL_03F0: IL_03f0: leave.s IL_040a
+  IL_03F2: IL_03f2: ldloc.s V_19
+  IL_03F4: IL_03f4: brfalse.s IL_03fd
+  IL_03F6: IL_03f6: ldloc.s V_19
+  IL_03F8: IL_03f8: callvirt System.Void System.IDisposable::Dispose()
+  IL_03FD: IL_03fd: endfinally
+  IL_03FE: IL_03fe: ldloc.s V_18
+  IL_0400: IL_0400: brfalse.s IL_0409
+  IL_0402: IL_0402: ldloc.s V_18
+  IL_0404: IL_0404: callvirt System.Void System.IDisposable::Dispose()
+  IL_0409: IL_0409: endfinally
+  IL_040A: IL_040a: ldloc.s V_16
+  IL_040C: IL_040c: callvirt System.Boolean System.Collections.IEnumerator::MoveNext()
+  IL_0411: IL_0411: brtrue.s IL_03c8
+  IL_0413: IL_0413: leave.s IL_0439
+  IL_0415: IL_0415: ldloc.s V_16
+  IL_0417: IL_0417: brfalse.s IL_0420
+  IL_0419: IL_0419: ldloc.s V_16
+  IL_041B: IL_041b: callvirt System.Void System.IDisposable::Dispose()
+  IL_0420: IL_0420: endfinally
+  IL_0421: IL_0421: ldloc.s V_15
+  IL_0423: IL_0423: brfalse.s IL_042c
+  IL_0425: IL_0425: ldloc.s V_15
+  IL_0427: IL_0427: callvirt System.Void System.IDisposable::Dispose()
+  IL_042C: IL_042c: endfinally
+  IL_042D: IL_042d: ldloc.s V_14
+  IL_042F: IL_042f: brfalse.s IL_0438
+  IL_0431: IL_0431: ldloc.s V_14
+  IL_0433: IL_0433: callvirt System.Void System.IDisposable::Dispose()
+  IL_0438: IL_0438: endfinally
+  IL_0439: IL_0439: ldloc.s V_9
+  IL_043B: IL_043b: ldstr "Microsoft\Windows\CurrentVersion\SMI\WinSxS Settings"
+  IL_0440: IL_0440: ldc.i4.1
+  IL_0441: IL_0441: callvirt Microsoft.Win32.RegistryKey Microsoft.Win32.RegistryKey::OpenSubKey(System.String,System.Boolean)
+  IL_0446: IL_0446: stloc.s V_20
+  IL_0448: IL_0448: ldsfld Microsoft.Win32.RegistryKey Microsoft.Win32.Registry::LocalMachine
+  IL_044D: IL_044d: ldstr "Software\Microsoft\Windows\CurrentVersion\SMI\WinSxS Settings"
+  IL_0452: IL_0452: callvirt Microsoft.Win32.RegistryKey Microsoft.Win32.RegistryKey::OpenSubKey(System.String)
+  IL_0457: IL_0457: stloc.s V_21
+  IL_0459: IL_0459: ldloc.s V_21
+  IL_045B: IL_045b: ldloc.s V_20
+  IL_045D: IL_045d: call System.Void Veeam.EndPoint.CInstallWow64Action::CopyKey(Microsoft.Win32.RegistryKey,Microsoft.Win32.RegistryKey)
+  IL_0462: IL_0462: leave.s IL_047c
+  IL_0464: IL_0464: ldloc.s V_21
+  IL_0466: IL_0466: brfalse.s IL_046f
+  IL_0468: IL_0468: ldloc.s V_21
+  IL_046A: IL_046a: callvirt System.Void System.IDisposable::Dispose()
+  IL_046F: IL_046f: endfinally
+  IL_0470: IL_0470: ldloc.s V_20
+  IL_0472: IL_0472: brfalse.s IL_047b
+  IL_0474: IL_0474: ldloc.s V_20
+  IL_0476: IL_0476: callvirt System.Void System.IDisposable::Dispose()
+  IL_047B: IL_047b: endfinally
+  IL_047C: IL_047c: ldloc.s V_9
+  IL_047E: IL_047e: ldstr "Microsoft\Wow64\x86"
+  IL_0483: IL_0483: callvirt Microsoft.Win32.RegistryKey Microsoft.Win32.RegistryKey::CreateSubKey(System.String)
+  IL_0488: IL_0488: stloc.s V_22
+  IL_048A: IL_048a: ldloc.s V_22
+  IL_048C: IL_048c: ldnull
+  IL_048D: IL_048d: ldstr "wow64cpu.dll"
+  IL_0492: IL_0492: callvirt System.Void Microsoft.Win32.RegistryKey::SetValue(System.String,System.Object)
+  IL_0497: IL_0497: leave.s IL_04bd
+  IL_0499: IL_0499: ldloc.s V_22
+  IL_049B: IL_049b: brfalse.s IL_04a4
+  IL_049D: IL_049d: ldloc.s V_22
+  IL_049F: IL_049f: callvirt System.Void System.IDisposable::Dispose()
+  IL_04A4: IL_04a4: endfinally
+  IL_04A5: IL_04a5: ldloc.s V_9
+  IL_04A7: IL_04a7: brfalse.s IL_04b0
+  IL_04A9: IL_04a9: ldloc.s V_9
+  IL_04AB: IL_04ab: callvirt System.Void System.IDisposable::Dispose()
+  IL_04B0: IL_04b0: endfinally
+  IL_04B1: IL_04b1: ldloc.s V_8
+  IL_04B3: IL_04b3: brfalse.s IL_04bc
+  IL_04B5: IL_04b5: ldloc.s V_8
+  IL_04B7: IL_04b7: callvirt System.Void System.IDisposable::Dispose()
+  IL_04BC: IL_04bc: endfinally
+  IL_04BD: IL_04bd: ldloc.0
+  IL_04BE: IL_04be: callvirt System.Void Veeam.Backup.Common.CTaskLogTrace::Ok()
+  IL_04C3: IL_04c3: leave.s IL_04cf
+  IL_04C5: IL_04c5: ldloc.0
+  IL_04C6: IL_04c6: brfalse.s IL_04ce
+  IL_04C8: IL_04c8: ldloc.0
+  IL_04C9: IL_04c9: callvirt System.Void System.IDisposable::Dispose()
+  IL_04CE: IL_04ce: endfinally
+  IL_04CF: IL_04cf: ret
+
+
+LAMBDA BINDING WINDOWS IN PARENT:
+WINDOW AROUND IL_03A9:
+  IL_0392: IL_0392: stloc.s V_15
+  IL_0394: IL_0394: ldloc.s V_15
+  IL_0396: IL_0396: callvirt System.String[] Microsoft.Win32.RegistryKey::GetSubKeyNames()
+  IL_039B: IL_039b: ldsfld System.Func`2<System.String,System.Boolean> Veeam.EndPoint.CInstallWow64Action/<>c::<>9__2_0
+  IL_03A0: IL_03a0: dup
+  IL_03A1: IL_03a1: brtrue.s IL_03ba
+  IL_03A3: IL_03a3: pop
+  IL_03A4: IL_03a4: ldsfld Veeam.EndPoint.CInstallWow64Action/<>c Veeam.EndPoint.CInstallWow64Action/<>c::<>9
+  IL_03A9: IL_03a9: ldftn System.Boolean Veeam.EndPoint.CInstallWow64Action/<>c::<Do>b__2_0(System.String)
+  IL_03AF: IL_03af: newobj System.Void System.Func`2<System.String,System.Boolean>::.ctor(System.Object,System.IntPtr)
+  IL_03B4: IL_03b4: dup
+  IL_03B5: IL_03b5: stsfld System.Func`2<System.String,System.Boolean> Veeam.EndPoint.CInstallWow64Action/<>c::<>9__2_0
+  IL_03BA: IL_03ba: call System.Collections.Generic.IEnumerable`1<!!0> System.Linq.Enumerable::Where<System.String>(System.Collections.Generic.IEnumerable`1<!!0>,System.Func`2<!!0,System.Boolean>)
+  IL_03BF: IL_03bf: callvirt System.Collections.Generic.IEnumerator`1<!0> System.Collections.Generic.IEnumerable`1<System.String>::GetEnumerator()
+  IL_03C4: IL_03c4: stloc.s V_16
+  IL_03C6: IL_03c6: br.s IL_040a
+  IL_03C8: IL_03c8: ldloc.s V_16
+
+
+
+LAMBDA: Veeam.EndPoint.CManualPublishAction/<>c.<Do>b__4_0
+ASSEMBLY: Veeam.EndPoint.Core
+PATH: C:\Program Files\Veeam\Endpoint Backup\Veeam.EndPoint.Core.dll
+OUTER TYPE: Veeam.EndPoint.CManualPublishAction
+PARENT METHOD: System.Void Veeam.EndPoint.CManualPublishAction::Do(Veeam.EndPoint.CWimBuilderOptions,System.String,Veeam.Backup.Common.ITaskLog,Veeam.Backup.Common.ICancelFlag)
+CLOSURE FIELDS:
+  Veeam.EndPoint.CManualPublishAction/<>c <>9
+  System.Func`2<Veeam.EndPoint.CLibrary,Veeam.EndPoint.CWimAdditionalFile> <>9__4_0
+LAMBDA IL:
+  IL_0000: IL_0000: ldarg.1
+  IL_0001: IL_0001: callvirt System.String Veeam.EndPoint.CLibrary::get_FileName()
+  IL_0006: IL_0006: ldarg.1
+  IL_0007: IL_0007: callvirt System.String Veeam.EndPoint.CLibrary::get_Path()
+  IL_000C: IL_000c: ldstr "VeeamRecovery"
+  IL_0011: IL_0011: ldc.i4.0
+  IL_0012: IL_0012: newobj System.Void Veeam.EndPoint.CWimAdditionalFile::.ctor(System.String,System.String,System.String,System.Boolean)
+  IL_0017: IL_0017: ret
+
+
+PARENT METHOD IL: System.Void Veeam.EndPoint.CManualPublishAction::Do(Veeam.EndPoint.CWimBuilderOptions,System.String,Veeam.Backup.Common.ITaskLog,Veeam.Backup.Common.ICancelFlag)
+  IL_0000: IL_0000: ldarg.3
+  IL_0001: IL_0001: ldstr "Adding dependency files..."
+  IL_0006: IL_0006: call !!0[] System.Array::Empty<System.String>()
+  IL_000B: IL_000b: newobj System.Void Veeam.Backup.Common.CTaskLogTrace::.ctor(Veeam.Backup.Common.ITaskLog,System.String,System.String[])
+  IL_0010: IL_0010: stloc.0
+  IL_0011: IL_0011: call System.AppDomain System.AppDomain::get_CurrentDomain()
+  IL_0016: IL_0016: callvirt System.String System.AppDomain::get_BaseDirectory()
+  IL_001B: IL_001b: stloc.1
+  IL_001C: IL_001c: ldloc.1
+  IL_001D: IL_001d: ldstr "Files\x64"
+  IL_0022: IL_0022: ldstr "Veeam.EndPoint.Recovery.deps.json"
+  IL_0027: IL_0027: call System.String System.IO.Path::Combine(System.String,System.String,System.String)
+  IL_002C: IL_002c: newobj System.Void Veeam.EndPoint.CDependencyFilesSearcher::.ctor(System.String)
+  IL_0031: IL_0031: stloc.2
+  IL_0032: IL_0032: ldloc.2
+  IL_0033: IL_0033: callvirt Veeam.EndPoint.CLibrary[] Veeam.EndPoint.CDependencyFilesSearcher::Search()
+  IL_0038: IL_0038: stloc.3
+  IL_0039: IL_0039: ldloc.1
+  IL_003A: IL_003a: ldstr "Files\x64"
+  IL_003F: IL_003f: call System.String System.IO.Path::Combine(System.String,System.String)
+  IL_0044: IL_0044: stloc.s V_4
+  IL_0046: IL_0046: ldloc.3
+  IL_0047: IL_0047: ldsfld System.Func`2<Veeam.EndPoint.CLibrary,Veeam.EndPoint.CWimAdditionalFile> Veeam.EndPoint.CManualPublishAction/<>c::<>9__4_0
+  IL_004C: IL_004c: dup
+  IL_004D: IL_004d: brtrue.s IL_0066
+  IL_004F: IL_004f: pop
+  IL_0050: IL_0050: ldsfld Veeam.EndPoint.CManualPublishAction/<>c Veeam.EndPoint.CManualPublishAction/<>c::<>9
+  IL_0055: IL_0055: ldftn Veeam.EndPoint.CWimAdditionalFile Veeam.EndPoint.CManualPublishAction/<>c::<Do>b__4_0(Veeam.EndPoint.CLibrary)
+  IL_005B: IL_005b: newobj System.Void System.Func`2<Veeam.EndPoint.CLibrary,Veeam.EndPoint.CWimAdditionalFile>::.ctor(System.Object,System.IntPtr)
+  IL_0060: IL_0060: dup
+  IL_0061: IL_0061: stsfld System.Func`2<Veeam.EndPoint.CLibrary,Veeam.EndPoint.CWimAdditionalFile> Veeam.EndPoint.CManualPublishAction/<>c::<>9__4_0
+  IL_0066: IL_0066: call System.Collections.Generic.IEnumerable`1<!!1> System.Linq.Enumerable::Select<Veeam.EndPoint.CLibrary,Veeam.EndPoint.CWimAdditionalFile>(System.Collections.Generic.IEnumerable`1<!!0>,System.Func`2<!!0,!!1>)
+  IL_006B: IL_006b: ldc.i4.2
+  IL_006C: IL_006c: newarr Veeam.EndPoint.CWimAdditionalFile
+  IL_0071: IL_0071: dup
+  IL_0072: IL_0072: ldc.i4.0
+  IL_0073: IL_0073: ldstr "Veeam.EndPoint.Recovery.deps.json"
+  IL_0078: IL_0078: ldloc.s V_4
+  IL_007A: IL_007a: ldstr "VeeamRecovery"
+  IL_007F: IL_007f: ldc.i4.0
+  IL_0080: IL_0080: newobj System.Void Veeam.EndPoint.CWimAdditionalFile::.ctor(System.String,System.String,System.String,System.Boolean)
+  IL_0085: IL_0085: stelem.ref
+  IL_0086: IL_0086: dup
+  IL_0087: IL_0087: ldc.i4.1
+  IL_0088: IL_0088: ldstr "Veeam.EndPoint.Recovery.runtimeconfig.json"
+  IL_008D: IL_008d: ldloc.s V_4
+  IL_008F: IL_008f: ldstr "VeeamRecovery"
+  IL_0094: IL_0094: ldc.i4.0
+  IL_0095: IL_0095: newobj System.Void Veeam.EndPoint.CWimAdditionalFile::.ctor(System.String,System.String,System.String,System.Boolean)
+  IL_009A: IL_009a: stelem.ref
+  IL_009B: IL_009b: call System.Collections.Generic.IEnumerable`1<!!0> System.Linq.Enumerable::Concat<Veeam.EndPoint.CWimAdditionalFile>(System.Collections.Generic.IEnumerable`1<!!0>,System.Collections.Generic.IEnumerable`1<!!0>)
+  IL_00A0: IL_00a0: call !!0[] System.Linq.Enumerable::ToArray<Veeam.EndPoint.CWimAdditionalFile>(System.Collections.Generic.IEnumerable`1<!!0>)
+  IL_00A5: IL_00a5: stloc.s V_5
+  IL_00A7: IL_00a7: ldloc.s V_5
+  IL_00A9: IL_00a9: ldarg.2
+  IL_00AA: IL_00aa: ldarg.s cancelFlag
+  IL_00AC: IL_00ac: ldc.i4.0
+  IL_00AD: IL_00ad: ldc.i4.1
+  IL_00AE: IL_00ae: call System.Void Veeam.EndPoint.CCopyAdditionalFilesAction::CopyFiles(Veeam.EndPoint.CWimAdditionalFile[],System.String,Veeam.Backup.Common.ICancelFlag,System.Boolean,System.Boolean)
+  IL_00B3: IL_00b3: ldloc.0
+  IL_00B4: IL_00b4: callvirt System.Void Veeam.Backup.Common.CTaskLogTrace::Ok()
+  IL_00B9: IL_00b9: leave.s IL_00c5
+  IL_00BB: IL_00bb: ldloc.0
+  IL_00BC: IL_00bc: brfalse.s IL_00c4
+  IL_00BE: IL_00be: ldloc.0
+  IL_00BF: IL_00bf: callvirt System.Void System.IDisposable::Dispose()
+  IL_00C4: IL_00c4: endfinally
+  IL_00C5: IL_00c5: ret
+
+
+LAMBDA BINDING WINDOWS IN PARENT:
+WINDOW AROUND IL_0055:
+  IL_003F: IL_003f: call System.String System.IO.Path::Combine(System.String,System.String)
+  IL_0044: IL_0044: stloc.s V_4
+  IL_0046: IL_0046: ldloc.3
+  IL_0047: IL_0047: ldsfld System.Func`2<Veeam.EndPoint.CLibrary,Veeam.EndPoint.CWimAdditionalFile> Veeam.EndPoint.CManualPublishAction/<>c::<>9__4_0
+  IL_004C: IL_004c: dup
+  IL_004D: IL_004d: brtrue.s IL_0066
+  IL_004F: IL_004f: pop
+  IL_0050: IL_0050: ldsfld Veeam.EndPoint.CManualPublishAction/<>c Veeam.EndPoint.CManualPublishAction/<>c::<>9
+  IL_0055: IL_0055: ldftn Veeam.EndPoint.CWimAdditionalFile Veeam.EndPoint.CManualPublishAction/<>c::<Do>b__4_0(Veeam.EndPoint.CLibrary)
+  IL_005B: IL_005b: newobj System.Void System.Func`2<Veeam.EndPoint.CLibrary,Veeam.EndPoint.CWimAdditionalFile>::.ctor(System.Object,System.IntPtr)
+  IL_0060: IL_0060: dup
+  IL_0061: IL_0061: stsfld System.Func`2<Veeam.EndPoint.CLibrary,Veeam.EndPoint.CWimAdditionalFile> Veeam.EndPoint.CManualPublishAction/<>c::<>9__4_0
+  IL_0066: IL_0066: call System.Collections.Generic.IEnumerable`1<!!1> System.Linq.Enumerable::Select<Veeam.EndPoint.CLibrary,Veeam.EndPoint.CWimAdditionalFile>(System.Collections.Generic.IEnumerable`1<!!0>,System.Func`2<!!0,!!1>)
+  IL_006B: IL_006b: ldc.i4.2
+  IL_006C: IL_006c: newarr Veeam.EndPoint.CWimAdditionalFile
+  IL_0071: IL_0071: dup
+  IL_0072: IL_0072: ldc.i4.0
+
+
+
+=== CALLERS OF LAMBDA OR PARENT METHODS ===
+
+TARGET: Veeam.EndPoint.CChangeStartupAppAction/<>c::<Do>b__0_0
+DIRECT CALLERS: 1
+
+CALLER: Veeam.EndPoint.CChangeStartupAppAction.Do
+ASSEMBLY: Veeam.EndPoint.Core
+PATH: C:\Program Files\Veeam\Endpoint Backup\Veeam.EndPoint.Core.dll
+  IL_0000: IL_0000: call Veeam.EndPoint.CRecoveryMediaFiles Veeam.EndPoint.CRecoveryMediaFiles::LoadDefault()
+  IL_0005: IL_0005: stloc.0
+  IL_0006: IL_0006: ldloc.0
+  IL_0007: IL_0007: callvirt Veeam.EndPoint.CWimAdditionalFile[] Veeam.EndPoint.CRecoveryMediaFiles::GetFiles()
+  IL_000C: IL_000c: stloc.1
+  IL_000D: IL_000d: ldloc.1
+  IL_000E: IL_000e: ldsfld System.Func`2<Veeam.EndPoint.CWimAdditionalFile,System.Boolean> Veeam.EndPoint.CChangeStartupAppAction/<>c::<>9__0_0
+  IL_0013: IL_0013: dup
+  IL_0014: IL_0014: brtrue.s IL_002d
+  IL_0016: IL_0016: pop
+  IL_0017: IL_0017: ldsfld Veeam.EndPoint.CChangeStartupAppAction/<>c Veeam.EndPoint.CChangeStartupAppAction/<>c::<>9
+  IL_001C: IL_001c: ldftn System.Boolean Veeam.EndPoint.CChangeStartupAppAction/<>c::<Do>b__0_0(Veeam.EndPoint.CWimAdditionalFile)
+  IL_0022: IL_0022: newobj System.Void System.Func`2<Veeam.EndPoint.CWimAdditionalFile,System.Boolean>::.ctor(System.Object,System.IntPtr)
+  IL_0027: IL_0027: dup
+  IL_0028: IL_0028: stsfld System.Func`2<Veeam.EndPoint.CWimAdditionalFile,System.Boolean> Veeam.EndPoint.CChangeStartupAppAction/<>c::<>9__0_0
+  IL_002D: IL_002d: call System.Collections.Generic.IEnumerable`1<!!0> System.Linq.Enumerable::Where<Veeam.EndPoint.CWimAdditionalFile>(System.Collections.Generic.IEnumerable`1<!!0>,System.Func`2<!!0,System.Boolean>)
+  IL_0032: IL_0032: call !!0[] System.Linq.Enumerable::ToArray<Veeam.EndPoint.CWimAdditionalFile>(System.Collections.Generic.IEnumerable`1<!!0>)
+  IL_0037: IL_0037: stloc.2
+  IL_0038: IL_0038: ldloc.2
+  IL_0039: IL_0039: call System.Boolean System.Linq.Enumerable::Any<Veeam.EndPoint.CWimAdditionalFile>(System.Collections.Generic.IEnumerable`1<!!0>)
+  IL_003E: IL_003e: brtrue.s IL_0041
+  IL_0040: IL_0040: ret
+  IL_0041: IL_0041: ldarg.2
+  IL_0042: IL_0042: ldstr "Windows\System32\winpeshl.ini"
+  IL_0047: IL_0047: call System.String System.IO.Path::Combine(System.String,System.String)
+  IL_004C: IL_004c: stloc.3
+  IL_004D: IL_004d: ldloc.3
+  IL_004E: IL_004e: call System.Boolean Veeam.Backup.Common.LongPathFile::Exists(System.String)
+  IL_0053: IL_0053: brfalse.s IL_0060
+  IL_0055: IL_0055: ldloc.3
+  IL_0056: IL_0056: ldc.i4 128
+  IL_005B: IL_005b: call System.Void System.IO.File::SetAttributes(System.String,System.IO.FileAttributes)
+  IL_0060: IL_0060: ldstr "[LaunchApps]"
+  IL_0065: IL_0065: call System.String System.Environment::get_NewLine()
+  IL_006A: IL_006a: call System.String System.String::Concat(System.String,System.String)
+  IL_006F: IL_006f: stloc.s V_4
+  IL_0071: IL_0071: ldloc.s V_4
+  IL_0073: IL_0073: ldloca.s V_5
+  IL_0075: IL_0075: ldc.i4.s 16
+  IL_0077: IL_0077: ldc.i4.2
+  IL_0078: IL_0078: call System.Void System.Runtime.CompilerServices.DefaultInterpolatedStringHandler::.ctor(System.Int32,System.Int32)
+  IL_007D: IL_007d: ldloca.s V_5
+  IL_007F: IL_007f: ldstr ""%systemdrive%\"
+  IL_0084: IL_0084: call System.Void System.Runtime.CompilerServices.DefaultInterpolatedStringHandler::AppendLiteral(System.String)
+  IL_0089: IL_0089: ldloca.s V_5
+  IL_008B: IL_008b: call Veeam.Backup.TypedPaths.LocalRelativePath Veeam.EndPoint.CCopyOpenSslBinaries::OpenSslInitBatRelativePath()
+  IL_0090: IL_0090: call System.Void System.Runtime.CompilerServices.DefaultInterpolatedStringHandler::AppendFormatted<Veeam.Backup.TypedPaths.LocalRelativePath>(!!0)
+  IL_0095: IL_0095: ldloca.s V_5
+  IL_0097: IL_0097: ldstr """
+  IL_009C: IL_009c: call System.Void System.Runtime.CompilerServices.DefaultInterpolatedStringHandler::AppendLiteral(System.String)
+  IL_00A1: IL_00a1: ldloca.s V_5
+  IL_00A3: IL_00a3: call System.String System.Environment::get_NewLine()
+  IL_00A8: IL_00a8: call System.Void System.Runtime.CompilerServices.DefaultInterpolatedStringHandler::AppendFormatted(System.String)
+  IL_00AD: IL_00ad: ldloca.s V_5
+  IL_00AF: IL_00af: call System.String System.Runtime.CompilerServices.DefaultInterpolatedStringHandler::ToStringAndClear()
+  IL_00B4: IL_00b4: call System.String System.String::Concat(System.String,System.String)
+  IL_00B9: IL_00b9: stloc.s V_4
+  IL_00BB: IL_00bb: ldloc.2
+  IL_00BC: IL_00bc: stloc.s V_6
+  IL_00BE: IL_00be: ldc.i4.0
+  IL_00BF: IL_00bf: stloc.s V_7
+  IL_00C1: IL_00c1: br.s IL_0107
+  IL_00C3: IL_00c3: ldloc.s V_6
+  IL_00C5: IL_00c5: ldloc.s V_7
+  IL_00C7: IL_00c7: ldelem.ref
+  IL_00C8: IL_00c8: stloc.s V_8
+  IL_00CA: IL_00ca: ldstr "[{0}] Add startup app '{1}'"
+  IL_00CF: IL_00cf: ldc.i4.2
+  IL_00D0: IL_00d0: newarr System.Object
+  IL_00D5: IL_00d5: dup
+  IL_00D6: IL_00d6: ldc.i4.0
+  IL_00D7: IL_00d7: ldstr "CChangeStartupAppAction"
+  IL_00DC: IL_00dc: stelem.ref
+  IL_00DD: IL_00dd: dup
+  IL_00DE: IL_00de: ldc.i4.1
+  IL_00DF: IL_00df: ldloc.s V_8
+  IL_00E1: IL_00e1: stelem.ref
+  IL_00E2: IL_00e2: call System.Void Veeam.Backup.Common.Log::Message(System.String,System.Object[])
+  IL_00E7: IL_00e7: ldloc.s V_4
+  IL_00E9: IL_00e9: ldloc.s V_8
+  IL_00EB: IL_00eb: ldstr "%systemdrive%\"
+  IL_00F0: IL_00f0: callvirt System.String Veeam.EndPoint.CWimAdditionalFile::GetTargetFullPath(System.String)
+  IL_00F5: IL_00f5: call System.String System.Environment::get_NewLine()
+  IL_00FA: IL_00fa: call System.String System.String::Concat(System.String,System.String,System.String)
+  IL_00FF: IL_00ff: stloc.s V_4
+  IL_0101: IL_0101: ldloc.s V_7
+  IL_0103: IL_0103: ldc.i4.1
+  IL_0104: IL_0104: add
+  IL_0105: IL_0105: stloc.s V_7
+  IL_0107: IL_0107: ldloc.s V_7
+  IL_0109: IL_0109: ldloc.s V_6
+  IL_010B: IL_010b: ldlen
+  IL_010C: IL_010c: conv.i4
+  IL_010D: IL_010d: blt.s IL_00c3
+  IL_010F: IL_010f: ldloc.s V_4
+  IL_0111: IL_0111: ldstr "cmd.exe"
+  IL_0116: IL_0116: call System.String System.String::Concat(System.String,System.String)
+  IL_011B: IL_011b: stloc.s V_4
+  IL_011D: IL_011d: ldloc.3
+  IL_011E: IL_011e: ldloc.s V_4
+  IL_0120: IL_0120: call System.Text.Encoding System.Text.Encoding::get_Default()
+  IL_0125: IL_0125: call System.Void System.IO.File::WriteAllText(System.String,System.String,System.Text.Encoding)
+  IL_012A: IL_012a: ret
+
+
+TARGET: Veeam.EndPoint.CChangeStartupAppAction::Do
+DIRECT CALLERS: 0
+
+TARGET: Veeam.EndPoint.CCopyAdditionalFilesAction/<>c::<Do>b__1_0
+DIRECT CALLERS: 1
+
+CALLER: Veeam.EndPoint.CCopyAdditionalFilesAction.Do
+ASSEMBLY: Veeam.EndPoint.Core
+PATH: C:\Program Files\Veeam\Endpoint Backup\Veeam.EndPoint.Core.dll
+  IL_0000: IL_0000: ldarg.3
+  IL_0001: IL_0001: ldstr "Copying Veeam Recovery Environment files"
+  IL_0006: IL_0006: call !!0[] System.Array::Empty<System.String>()
+  IL_000B: IL_000b: newobj System.Void Veeam.Backup.Common.CTaskLogTrace::.ctor(Veeam.Backup.Common.ITaskLog,System.String,System.String[])
+  IL_0010: IL_0010: stloc.0
+  IL_0011: IL_0011: ldarg.1
+  IL_0012: IL_0012: callvirt Veeam.EndPoint.CWimAdditionalFile[] Veeam.EndPoint.CWimBuilderOptions::get_AdditionalFiles()
+  IL_0017: IL_0017: brfalse.s IL_003d
+  IL_0019: IL_0019: ldsfld Veeam.Backup.Common.LogScope Veeam.EndPoint.CCopyAdditionalFilesAction::Log
+  IL_001E: IL_001e: ldstr "Collecting additional files"
+  IL_0023: IL_0023: call !!0[] System.Array::Empty<System.Object>()
+  IL_0028: IL_0028: callvirt System.Void Veeam.Backup.Common.LogScope::Message(System.String,System.Object[])
+  IL_002D: IL_002d: ldarg.1
+  IL_002E: IL_002e: callvirt Veeam.EndPoint.CWimAdditionalFile[] Veeam.EndPoint.CWimBuilderOptions::get_AdditionalFiles()
+  IL_0033: IL_0033: ldarg.2
+  IL_0034: IL_0034: ldarg.s cancelFlag
+  IL_0036: IL_0036: ldc.i4.0
+  IL_0037: IL_0037: ldc.i4.1
+  IL_0038: IL_0038: call System.Void Veeam.EndPoint.CCopyAdditionalFilesAction::CopyFiles(Veeam.EndPoint.CWimAdditionalFile[],System.String,Veeam.Backup.Common.ICancelFlag,System.Boolean,System.Boolean)
+  IL_003D: IL_003d: ldarg.1
+  IL_003E: IL_003e: callvirt Veeam.EndPoint.CWimAdditionalFile[] Veeam.EndPoint.CWimBuilderOptions::get_DriverFiles()
+  IL_0043: IL_0043: brfalse IL_0113
+  IL_0048: IL_0048: ldsfld Veeam.Backup.Common.LogScope Veeam.EndPoint.CCopyAdditionalFilesAction::Log
+  IL_004D: IL_004d: ldstr "Collecting additional driver files"
+  IL_0052: IL_0052: call !!0[] System.Array::Empty<System.Object>()
+  IL_0057: IL_0057: callvirt System.Void Veeam.Backup.Common.LogScope::Message(System.String,System.Object[])
+  IL_005C: IL_005c: ldarg.1
+  IL_005D: IL_005d: callvirt Veeam.EndPoint.CWimAdditionalFile[] Veeam.EndPoint.CWimBuilderOptions::get_DriverFiles()
+  IL_0062: IL_0062: ldarg.2
+  IL_0063: IL_0063: ldarg.s cancelFlag
+  IL_0065: IL_0065: ldc.i4.0
+  IL_0066: IL_0066: ldc.i4.1
+  IL_0067: IL_0067: call System.Void Veeam.EndPoint.CCopyAdditionalFilesAction::CopyFiles(Veeam.EndPoint.CWimAdditionalFile[],System.String,Veeam.Backup.Common.ICancelFlag,System.Boolean,System.Boolean)
+  IL_006C: IL_006c: call Veeam.Backup.Common.COptions Veeam.Backup.Common.SOptions::get_Instance()
+  IL_0071: IL_0071: ldfld System.Boolean Veeam.Backup.Common.COptions::InjectAdditionalDrivers
+  IL_0076: IL_0076: brfalse IL_0113
+  IL_007B: IL_007b: ldarg.1
+  IL_007C: IL_007c: callvirt Veeam.EndPoint.CWimAdditionalFile[] Veeam.EndPoint.CWimBuilderOptions::get_DriverFiles()
+  IL_0081: IL_0081: ldsfld System.Func`2<Veeam.EndPoint.CWimAdditionalFile,System.Collections.Generic.IEnumerable`1<System.String>> Veeam.EndPoint.CCopyAdditionalFilesAction/<>c::<>9__1_0
+  IL_0086: IL_0086: dup
+  IL_0087: IL_0087: brtrue.s IL_00a0
+  IL_0089: IL_0089: pop
+  IL_008A: IL_008a: ldsfld Veeam.EndPoint.CCopyAdditionalFilesAction/<>c Veeam.EndPoint.CCopyAdditionalFilesAction/<>c::<>9
+  IL_008F: IL_008f: ldftn System.Collections.Generic.IEnumerable`1<System.String> Veeam.EndPoint.CCopyAdditionalFilesAction/<>c::<Do>b__1_0(Veeam.EndPoint.CWimAdditionalFile)
+  IL_0095: IL_0095: newobj System.Void System.Func`2<Veeam.EndPoint.CWimAdditionalFile,System.Collections.Generic.IEnumerable`1<System.String>>::.ctor(System.Object,System.IntPtr)
+  IL_009A: IL_009a: dup
+  IL_009B: IL_009b: stsfld System.Func`2<Veeam.EndPoint.CWimAdditionalFile,System.Collections.Generic.IEnumerable`1<System.String>> Veeam.EndPoint.CCopyAdditionalFilesAction/<>c::<>9__1_0
+  IL_00A0: IL_00a0: call System.Collections.Generic.IEnumerable`1<!!1> System.Linq.Enumerable::SelectMany<Veeam.EndPoint.CWimAdditionalFile,System.String>(System.Collections.Generic.IEnumerable`1<!!0>,System.Func`2<!!0,System.Collections.Generic.IEnumerable`1<!!1>>)
+  IL_00A5: IL_00a5: call !!0[] System.Linq.Enumerable::ToArray<System.String>(System.Collections.Generic.IEnumerable`1<!!0>)
+  IL_00AA: IL_00aa: stloc.2
+  IL_00AB: IL_00ab: ldloc.2
+  IL_00AC: IL_00ac: stloc.3
+  IL_00AD: IL_00ad: ldc.i4.0
+  IL_00AE: IL_00ae: stloc.s V_4
+  IL_00B0: IL_00b0: br.s IL_010c
+  IL_00B2: IL_00b2: ldloc.3
+  IL_00B3: IL_00b3: ldloc.s V_4
+  IL_00B5: IL_00b5: ldelem.ref
+  IL_00B6: IL_00b6: stloc.s V_5
+  IL_00B8: IL_00b8: ldarg.2
+  IL_00B9: IL_00b9: ldloc.s V_5
+  IL_00BB: IL_00bb: ldc.i4.1
+  IL_00BC: IL_00bc: ldc.i4.1
+  IL_00BD: IL_00bd: ldarg.1
+  IL_00BE: IL_00be: callvirt Veeam.EndPoint.CDism/CDismContext Veeam.EndPoint.CWimBuilderOptions::get_DismContext()
+  IL_00C3: IL_00c3: call System.Int32 Veeam.EndPoint.CDism::InstallDriver(System.String,System.String,System.Boolean,System.Boolean,Veeam.EndPoint.CDism/CDismContext)
+  IL_00C8: IL_00c8: pop
+  IL_00C9: IL_00c9: leave.s IL_0106
+  IL_00CB: IL_00cb: stloc.s V_6
+  IL_00CD: IL_00cd: ldsfld Veeam.Backup.Common.LogScope Veeam.EndPoint.CCopyAdditionalFilesAction::Log
+  IL_00D2: IL_00d2: ldloc.s V_6
+  IL_00D4: IL_00d4: ldnull
+  IL_00D5: IL_00d5: call !!0[] System.Array::Empty<System.Object>()
+  IL_00DA: IL_00da: callvirt System.Void Veeam.Backup.Common.LogScope::Exception(System.Exception,System.String,System.Object[])
+  IL_00DF: IL_00df: ldarg.3
+  IL_00E0: IL_00e0: ldc.i4.1
+  IL_00E1: IL_00e1: ldstr "Failed to inject driver {0} into the recovery media: {1}"
+  IL_00E6: IL_00e6: ldloc.s V_5
+  IL_00E8: IL_00e8: call System.String Veeam.Backup.Common.PathEx::GetFSItemName(System.String)
+  IL_00ED: IL_00ed: ldloc.s V_6
+  IL_00EF: IL_00ef: callvirt System.String System.Exception::get_Message()
+  IL_00F4: IL_00f4: call System.String System.String::Format(System.String,System.Object,System.Object)
+  IL_00F9: IL_00f9: ldsfld System.String System.String::Empty
+  IL_00FE: IL_00fe: callvirt System.UInt64 Veeam.Backup.Common.ITaskLog::AppendMessage(Veeam.Backup.Interaction.Management.ETaskLogRecordStatus,System.String,System.String)
+  IL_0103: IL_0103: pop
+  IL_0104: IL_0104: leave.s IL_0106
+  IL_0106: IL_0106: ldloc.s V_4
+  IL_0108: IL_0108: ldc.i4.1
+  IL_0109: IL_0109: add
+  IL_010A: IL_010a: stloc.s V_4
+  IL_010C: IL_010c: ldloc.s V_4
+  IL_010E: IL_010e: ldloc.3
+  IL_010F: IL_010f: ldlen
+  IL_0110: IL_0110: conv.i4
+  IL_0111: IL_0111: blt.s IL_00b2
+  IL_0113: IL_0113: ldarg.1
+  IL_0114: IL_0114: callvirt System.Boolean Veeam.EndPoint.CWimBuilderOptions::get_IncludeSystemDrivers()
+  IL_0119: IL_0119: brfalse.s IL_0142
+  IL_011B: IL_011b: ldsfld Veeam.Backup.Common.LogScope Veeam.EndPoint.CCopyAdditionalFilesAction::Log
+  IL_0120: IL_0120: ldstr "Collecting driver files from driver store"
+  IL_0125: IL_0125: call !!0[] System.Array::Empty<System.Object>()
+  IL_012A: IL_012a: callvirt System.Void Veeam.Backup.Common.LogScope::Message(System.String,System.Object[])
+  IL_012F: IL_012f: ldarg.0
+  IL_0130: IL_0130: ldarg.3
+  IL_0131: IL_0131: ldarg.s cancelFlag
+  IL_0133: IL_0133: call Veeam.EndPoint.CWimAdditionalFile[] Veeam.EndPoint.CCopyAdditionalFilesAction::GetDrivers(Veeam.Backup.Common.ITaskLog,Veeam.Backup.Common.ICancelFlag)
+  IL_0138: IL_0138: ldarg.2
+  IL_0139: IL_0139: ldarg.s cancelFlag
+  IL_013B: IL_013b: ldc.i4.0
+  IL_013C: IL_013c: ldc.i4.1
+  IL_013D: IL_013d: call System.Void Veeam.EndPoint.CCopyAdditionalFilesAction::CopyFiles(Veeam.EndPoint.CWimAdditionalFile[],System.String,Veeam.Backup.Common.ICancelFlag,System.Boolean,System.Boolean)
+  IL_0142: IL_0142: ldsfld Veeam.Backup.Common.LogScope Veeam.EndPoint.CCopyAdditionalFilesAction::Log
+  IL_0147: IL_0147: ldstr "Collecting Veeam Recovery files"
+  IL_014C: IL_014c: call !!0[] System.Array::Empty<System.Object>()
+  IL_0151: IL_0151: callvirt System.Void Veeam.Backup.Common.LogScope::Message(System.String,System.Object[])
+  IL_0156: IL_0156: call Veeam.EndPoint.CRecoveryMediaFiles Veeam.EndPoint.CRecoveryMediaFiles::LoadDefault()
+  IL_015B: IL_015b: stloc.1
+  IL_015C: IL_015c: ldloc.1
+  IL_015D: IL_015d: callvirt Veeam.EndPoint.CWimAdditionalFile[] Veeam.EndPoint.CRecoveryMediaFiles::GetFiles()
+  IL_0162: IL_0162: ldarg.2
+  IL_0163: IL_0163: ldarg.s cancelFlag
+  IL_0165: IL_0165: ldc.i4.0
+  IL_0166: IL_0166: ldc.i4.1
+  IL_0167: IL_0167: call System.Void Veeam.EndPoint.CCopyAdditionalFilesAction::CopyFiles(Veeam.EndPoint.CWimAdditionalFile[],System.String,Veeam.Backup.Common.ICancelFlag,System.Boolean,System.Boolean)
+  IL_016C: IL_016c: ldloc.0
+  IL_016D: IL_016d: callvirt System.Void Veeam.Backup.Common.CTaskLogTrace::Ok()
+  IL_0172: IL_0172: leave.s IL_017e
+  IL_0174: IL_0174: ldloc.0
+  IL_0175: IL_0175: brfalse.s IL_017d
+  IL_0177: IL_0177: ldloc.0
+  IL_0178: IL_0178: callvirt System.Void System.IDisposable::Dispose()
+  IL_017D: IL_017d: endfinally
+  IL_017E: IL_017e: ret
+
+
+TARGET: Veeam.EndPoint.CCopyAdditionalFilesAction/<>c::<Do>b__1_1
+DIRECT CALLERS: 1
+
+CALLER: Veeam.EndPoint.CCopyAdditionalFilesAction/<>c.<Do>b__1_0
+ASSEMBLY: Veeam.EndPoint.Core
+PATH: C:\Program Files\Veeam\Endpoint Backup\Veeam.EndPoint.Core.dll
+  IL_0000: IL_0000: ldarg.1
+  IL_0001: IL_0001: callvirt System.String Veeam.EndPoint.CWimAdditionalFile::GetSourceFullPath()
+  IL_0006: IL_0006: ldstr "*.inf"
+  IL_000B: IL_000b: call System.Collections.Generic.List`1<Veeam.Backup.Common.CFileSystemEnumerationResult> Veeam.Backup.Common.LongPathDirectory::CollectFilesRecursively(System.String,System.String)
+  IL_0010: IL_0010: ldsfld System.Func`2<Veeam.Backup.Common.CFileSystemEnumerationResult,System.String> Veeam.EndPoint.CCopyAdditionalFilesAction/<>c::<>9__1_1
+  IL_0015: IL_0015: dup
+  IL_0016: IL_0016: brtrue.s IL_002f
+  IL_0018: IL_0018: pop
+  IL_0019: IL_0019: ldsfld Veeam.EndPoint.CCopyAdditionalFilesAction/<>c Veeam.EndPoint.CCopyAdditionalFilesAction/<>c::<>9
+  IL_001E: IL_001e: ldftn System.String Veeam.EndPoint.CCopyAdditionalFilesAction/<>c::<Do>b__1_1(Veeam.Backup.Common.CFileSystemEnumerationResult)
+  IL_0024: IL_0024: newobj System.Void System.Func`2<Veeam.Backup.Common.CFileSystemEnumerationResult,System.String>::.ctor(System.Object,System.IntPtr)
+  IL_0029: IL_0029: dup
+  IL_002A: IL_002a: stsfld System.Func`2<Veeam.Backup.Common.CFileSystemEnumerationResult,System.String> Veeam.EndPoint.CCopyAdditionalFilesAction/<>c::<>9__1_1
+  IL_002F: IL_002f: call System.Collections.Generic.IEnumerable`1<!!1> System.Linq.Enumerable::Select<Veeam.Backup.Common.CFileSystemEnumerationResult,System.String>(System.Collections.Generic.IEnumerable`1<!!0>,System.Func`2<!!0,!!1>)
+  IL_0034: IL_0034: ret
+
+
+TARGET: Veeam.EndPoint.CCopyAdditionalFilesAction::Do
+DIRECT CALLERS: 0
+
+TARGET: Veeam.EndPoint.CInstallWow64Action/<>c::<Do>b__2_0
+DIRECT CALLERS: 1
+
+CALLER: Veeam.EndPoint.CInstallWow64Action.Do
+ASSEMBLY: Veeam.EndPoint.Core
+PATH: C:\Program Files\Veeam\Endpoint Backup\Veeam.EndPoint.Core.dll
+  IL_0000: IL_0000: call System.Boolean System.Environment::get_Is64BitOperatingSystem()
+  IL_0005: IL_0005: brfalse.s IL_0018
+  IL_0007: IL_0007: call Veeam.Backup.Common.COptions Veeam.Backup.Common.SOptions::get_Instance()
+  IL_000C: IL_000c: callvirt Veeam.Backup.Common.CRecoveryMediaOptionsScope Veeam.Backup.Common.COptions::get_RecoveryMedia()
+  IL_0011: IL_0011: callvirt System.Boolean Veeam.Backup.Common.CRecoveryMediaOptionsScope::get_Add32bitSupportForRecoveryMedia()
+  IL_0016: IL_0016: brtrue.s IL_0019
+  IL_0018: IL_0018: ret
+  IL_0019: IL_0019: ldarg.3
+  IL_001A: IL_001a: ldstr "Adding 32-bit application support"
+  IL_001F: IL_001f: call !!0[] System.Array::Empty<System.String>()
+  IL_0024: IL_0024: newobj System.Void Veeam.Backup.Common.CTaskLogTrace::.ctor(Veeam.Backup.Common.ITaskLog,System.String,System.String[])
+  IL_0029: IL_0029: stloc.0
+  IL_002A: IL_002a: call System.Boolean Veeam.EndPoint.Core.CWlanManager::CheckWifiEnabled()
+  IL_002F: IL_002f: brtrue.s IL_0039
+  IL_0031: IL_0031: ldarg.2
+  IL_0032: IL_0032: ldarg.s cancelFlag
+  IL_0034: IL_0034: call System.Void Veeam.EndPoint.CInstallWifiSupport::CopyCatFiles(System.String,Veeam.Backup.Common.ICancelFlag)
+  IL_0039: IL_0039: call System.String Veeam.EndPoint.Properties.Resources::get_Wow64Files()
+  IL_003E: IL_003e: ldstr "RecoveryFiles"
+  IL_0043: IL_0043: call System.Xml.XmlDocument Veeam.Backup.Common.CXmlHelper2::LoadDoc(System.String,System.String)
+  IL_0048: IL_0048: stloc.1
+  IL_0049: IL_0049: ldloc.1
+  IL_004A: IL_004a: newobj System.Void Veeam.EndPoint.CRecoveryMediaFiles::.ctor(System.Xml.XmlDocument)
+  IL_004F: IL_004f: stloc.2
+  IL_0050: IL_0050: ldloc.2
+  IL_0051: IL_0051: callvirt Veeam.EndPoint.CWimAdditionalFile[] Veeam.EndPoint.CRecoveryMediaFiles::GetFiles()
+  IL_0056: IL_0056: ldarg.2
+  IL_0057: IL_0057: ldarg.s cancelFlag
+  IL_0059: IL_0059: ldc.i4.0
+  IL_005A: IL_005a: ldc.i4.1
+  IL_005B: IL_005b: call System.Void Veeam.EndPoint.CCopyAdditionalFilesAction::CopyFiles(Veeam.EndPoint.CWimAdditionalFile[],System.String,Veeam.Backup.Common.ICancelFlag,System.Boolean,System.Boolean)
+  IL_0060: IL_0060: call System.Version Veeam.Backup.Common.SWmiInvokerHelper::GetVersion()
+  IL_0065: IL_0065: stloc.3
+  IL_0066: IL_0066: ldloc.3
+  IL_0067: IL_0067: callvirt System.Int32 System.Version::get_Major()
+  IL_006C: IL_006c: ldc.i4.6
+  IL_006D: IL_006d: bgt.s IL_0078
+  IL_006F: IL_006f: ldloc.3
+  IL_0070: IL_0070: callvirt System.Int32 System.Version::get_Minor()
+  IL_0075: IL_0075: ldc.i4.2
+  IL_0076: IL_0076: blt.s IL_00c3
+  IL_0078: IL_0078: call System.String Veeam.EndPoint.Properties.Resources::get_Wow64win8Files()
+  IL_007D: IL_007d: ldstr "RecoveryFiles"
+  IL_0082: IL_0082: call System.Xml.XmlDocument Veeam.Backup.Common.CXmlHelper2::LoadDoc(System.String,System.String)
+  IL_0087: IL_0087: stloc.s V_5
+  IL_0089: IL_0089: ldloc.s V_5
+  IL_008B: IL_008b: newobj System.Void Veeam.EndPoint.CRecoveryMediaFiles::.ctor(System.Xml.XmlDocument)
+  IL_0090: IL_0090: stloc.s V_6
+  IL_0092: IL_0092: ldloc.s V_6
+  IL_0094: IL_0094: callvirt Veeam.EndPoint.CWimAdditionalFile[] Veeam.EndPoint.CRecoveryMediaFiles::GetFiles()
+  IL_0099: IL_0099: ldarg.2
+  IL_009A: IL_009a: ldarg.s cancelFlag
+  IL_009C: IL_009c: ldc.i4.0
+  IL_009D: IL_009d: ldc.i4.1
+  IL_009E: IL_009e: call System.Void Veeam.EndPoint.CCopyAdditionalFilesAction::CopyFiles(Veeam.EndPoint.CWimAdditionalFile[],System.String,Veeam.Backup.Common.ICancelFlag,System.Boolean,System.Boolean)
+  IL_00A3: IL_00a3: ldarg.2
+  IL_00A4: IL_00a4: ldstr "SysWow64"
+  IL_00A9: IL_00a9: ldstr "ext-ms-win*.dll"
+  IL_00AE: IL_00ae: ldarg.s cancelFlag
+  IL_00B0: IL_00b0: call System.Void Veeam.EndPoint.Core.SWimBuilderCopyHelper::CopyFilesByPattern(System.String,System.String,System.String,Veeam.Backup.Common.ICancelFlag)
+  IL_00B5: IL_00b5: ldarg.2
+  IL_00B6: IL_00b6: ldstr "apppatch"
+  IL_00BB: IL_00bb: ldc.i4.1
+  IL_00BC: IL_00bc: ldarg.s cancelFlag
+  IL_00BE: IL_00be: call System.Void Veeam.EndPoint.Core.SWimBuilderCopyHelper::CopySystemDir(System.String,System.String,System.Boolean,Veeam.Backup.Common.ICancelFlag)
+  IL_00C3: IL_00c3: ldloc.3
+  IL_00C4: IL_00c4: callvirt System.Int32 System.Version::get_Major()
+  IL_00C9: IL_00c9: ldc.i4.s 10
+  IL_00CB: IL_00cb: blt.s IL_00f1
+  IL_00CD: IL_00cd: ldarg.2
+  IL_00CE: IL_00ce: ldstr "SysWow64"
+  IL_00D3: IL_00d3: ldstr "windows.storage.dll"
+  IL_00D8: IL_00d8: ldarg.s cancelFlag
+  IL_00DA: IL_00da: call System.Void Veeam.EndPoint.Core.SWimBuilderCopyHelper::CopyFilesByPattern(System.String,System.String,System.String,Veeam.Backup.Common.ICancelFlag)
+  IL_00DF: IL_00df: ldarg.2
+  IL_00E0: IL_00e0: ldstr "SysWow64"
+  IL_00E5: IL_00e5: ldstr "kernel.appcore.dll"
+  IL_00EA: IL_00ea: ldarg.s cancelFlag
+  IL_00EC: IL_00ec: call System.Void Veeam.EndPoint.Core.SWimBuilderCopyHelper::CopyFilesByPattern(System.String,System.String,System.String,Veeam.Backup.Common.ICancelFlag)
+  IL_00F1: IL_00f1: ldarg.2
+  IL_00F2: IL_00f2: ldstr "SysWow64"
+  IL_00F7: IL_00f7: ldstr "api-ms-win*.dll"
+  IL_00FC: IL_00fc: ldarg.s cancelFlag
+  IL_00FE: IL_00fe: call System.Void Veeam.EndPoint.Core.SWimBuilderCopyHelper::CopyFilesByPattern(System.String,System.String,System.String,Veeam.Backup.Common.ICancelFlag)
+  IL_0103: IL_0103: ldarg.2
+  IL_0104: IL_0104: ldstr "SysWow64"
+  IL_0109: IL_0109: ldstr "msvc*"
+  IL_010E: IL_010e: ldarg.s cancelFlag
+  IL_0110: IL_0110: call System.Void Veeam.EndPoint.Core.SWimBuilderCopyHelper::CopyFilesByPattern(System.String,System.String,System.String,Veeam.Backup.Common.ICancelFlag)
+  IL_0115: IL_0115: ldarg.2
+  IL_0116: IL_0116: ldstr "SysWow64"
+  IL_011B: IL_011b: ldstr "*.nls"
+  IL_0120: IL_0120: ldarg.s cancelFlag
+  IL_0122: IL_0122: call System.Void Veeam.EndPoint.Core.SWimBuilderCopyHelper::CopyFilesByPattern(System.String,System.String,System.String,Veeam.Backup.Common.ICancelFlag)
+  IL_0127: IL_0127: ldarg.2
+  IL_0128: IL_0128: ldstr "windows\winsxs"
+  IL_012D: IL_012d: ldloca.s V_7
+  IL_012F: IL_012f: initobj System.Nullable`1<System.Char>
+  IL_0135: IL_0135: ldloc.s V_7
+  IL_0137: IL_0137: call System.String Veeam.Backup.Common.PathEx::CombineEx(System.String,System.String,System.Nullable`1<System.Char>)
+  IL_013C: IL_013c: stloc.s V_4
+  IL_013E: IL_013e: ldloc.s V_4
+  IL_0140: IL_0140: call System.Security.Principal.WindowsIdentity System.Security.Principal.WindowsIdentity::GetCurrent()
+  IL_0145: IL_0145: callvirt System.Security.Principal.SecurityIdentifier System.Security.Principal.WindowsIdentity::get_User()
+  IL_014A: IL_014a: call System.Void Veeam.EndPoint.Core.SWimBuilderCopyHelper::CheckFolderAccessRights(System.String,System.Security.Principal.SecurityIdentifier)
+  IL_014F: IL_014f: ldloc.s V_4
+  IL_0151: IL_0151: ldstr "Manifests"
+  IL_0156: IL_0156: ldloca.s V_7
+  IL_0158: IL_0158: initobj System.Nullable`1<System.Char>
+  IL_015E: IL_015e: ldloc.s V_7
+  IL_0160: IL_0160: call System.String Veeam.Backup.Common.PathEx::CombineEx(System.String,System.String,System.Nullable`1<System.Char>)
+  IL_0165: IL_0165: call System.Security.Principal.WindowsIdentity System.Security.Principal.WindowsIdentity::GetCurrent()
+  IL_016A: IL_016a: callvirt System.Security.Principal.SecurityIdentifier System.Security.Principal.WindowsIdentity::get_User()
+  IL_016F: IL_016f: call System.Void Veeam.EndPoint.Core.SWimBuilderCopyHelper::CheckFolderAccessRights(System.String,System.Security.Principal.SecurityIdentifier)
+  IL_0174: IL_0174: ldarg.2
+  IL_0175: IL_0175: ldstr "winsxs"
+  IL_017A: IL_017a: ldstr "x86_microsoft.vc80.crt*"
+  IL_017F: IL_017f: ldarg.s cancelFlag
+  IL_0181: IL_0181: call System.Void Veeam.EndPoint.Core.SWimBuilderCopyHelper::CopyContentByPattern(System.String,System.String,System.String,Veeam.Backup.Common.ICancelFlag)
+  IL_0186: IL_0186: ldarg.2
+  IL_0187: IL_0187: ldstr "winsxs"
+  IL_018C: IL_018c: ldstr "x86_microsoft.vc90.crt*"
+  IL_0191: IL_0191: ldarg.s cancelFlag
+  IL_0193: IL_0193: call System.Void Veeam.EndPoint.Core.SWimBuilderCopyHelper::CopyContentByPattern(System.String,System.String,System.String,Veeam.Backup.Common.ICancelFlag)
+  IL_0198: IL_0198: ldarg.2
+  IL_0199: IL_0199: ldstr "winsxs"
+  IL_019E: IL_019e: ldstr "x86_microsoft.windows.c..-controls.resources*"
+  IL_01A3: IL_01a3: ldarg.s cancelFlag
+  IL_01A5: IL_01a5: call System.Void Veeam.EndPoint.Core.SWimBuilderCopyHelper::CopyContentByPattern(System.String,System.String,System.String,Veeam.Backup.Common.ICancelFlag)
+  IL_01AA: IL_01aa: ldarg.2
+  IL_01AB: IL_01ab: ldstr "winsxs"
+  IL_01B0: IL_01b0: ldstr "x86_microsoft.windows.common-controls*"
+  IL_01B5: IL_01b5: ldarg.s cancelFlag
+  IL_01B7: IL_01b7: call System.Void Veeam.EndPoint.Core.SWimBuilderCopyHelper::CopyContentByPattern(System.String,System.String,System.String,Veeam.Backup.Common.ICancelFlag)
+  IL_01BC: IL_01bc: ldarg.2
+  IL_01BD: IL_01bd: ldstr "winsxs"
+  IL_01C2: IL_01c2: ldstr "x86_microsoft.windows.gdiplus*"
+  IL_01C7: IL_01c7: ldarg.s cancelFlag
+  IL_01C9: IL_01c9: call System.Void Veeam.EndPoint.Core.SWimBuilderCopyHelper::CopyContentByPattern(System.String,System.String,System.String,Veeam.Backup.Common.ICancelFlag)
+  IL_01CE: IL_01ce: ldarg.2
+  IL_01CF: IL_01cf: ldstr "winsxs"
+  IL_01D4: IL_01d4: ldstr "x86_microsoft.windows.i..utomation.proxystub*"
+  IL_01D9: IL_01d9: ldarg.s cancelFlag
+  IL_01DB: IL_01db: call System.Void Veeam.EndPoint.Core.SWimBuilderCopyHelper::CopyContentByPattern(System.String,System.String,System.String,Veeam.Backup.Common.ICancelFlag)
+  IL_01E0: IL_01e0: ldarg.2
+  IL_01E1: IL_01e1: ldstr "winsxs"
+  IL_01E6: IL_01e6: ldstr "x86_microsoft.windows.isolationautomation*"
+  IL_01EB: IL_01eb: ldarg.s cancelFlag
+  IL_01ED: IL_01ed: call System.Void Veeam.EndPoint.Core.SWimBuilderCopyHelper::CopyContentByPattern(System.String,System.String,System.String,Veeam.Backup.Common.ICancelFlag)
+  IL_01F2: IL_01f2: ldarg.2
+  IL_01F3: IL_01f3: ldstr "winsxs"
+  IL_01F8: IL_01f8: ldstr "x86_microsoft-windows-m..tion-isolationlayer*"
+  IL_01FD: IL_01fd: ldarg.s cancelFlag
+  IL_01FF: IL_01ff: call System.Void Veeam.EndPoint.Core.SWimBuilderCopyHelper::CopyContentByPattern(System.String,System.String,System.String,Veeam.Backup.Common.ICancelFlag)
+  IL_0204: IL_0204: ldarg.2
+  IL_0205: IL_0205: ldstr "winsxs\Manifests"
+  IL_020A: IL_020a: ldstr "x86_microsoft.vc80.crt*"
+  IL_020F: IL_020f: ldarg.s cancelFlag
+  IL_0211: IL_0211: call System.Void Veeam.EndPoint.Core.SWimBuilderCopyHelper::CopyFilesByPattern(System.String,System.String,System.String,Veeam.Backup.Common.ICancelFlag)
+  IL_0216: IL_0216: ldarg.2
+  IL_0217: IL_0217: ldstr "winsxs\Manifests"
+  IL_021C: IL_021c: ldstr "x86_microsoft.vc90.crt*"
+  IL_0221: IL_0221: ldarg.s cancelFlag
+  IL_0223: IL_0223: call System.Void Veeam.EndPoint.Core.SWimBuilderCopyHelper::CopyFilesByPattern(System.String,System.String,System.String,Veeam.Backup.Common.ICancelFlag)
+  IL_0228: IL_0228: ldarg.2
+  IL_0229: IL_0229: ldstr "winsxs\Manifests"
+  IL_022E: IL_022e: ldstr "x86_microsoft.windows.c..-controls.resources*"
+  IL_0233: IL_0233: ldarg.s cancelFlag
+  IL_0235: IL_0235: call System.Void Veeam.EndPoint.Core.SWimBuilderCopyHelper::CopyFilesByPattern(System.String,System.String,System.String,Veeam.Backup.Common.ICancelFlag)
+  IL_023A: IL_023a: ldarg.2
+  IL_023B: IL_023b: ldstr "winsxs\Manifests"
+  IL_0240: IL_0240: ldstr "x86_microsoft.windows.common-controls*"
+  IL_0245: IL_0245: ldarg.s cancelFlag
+  IL_0247: IL_0247: call System.Void Veeam.EndPoint.Core.SWimBuilderCopyHelper::CopyFilesByPattern(System.String,System.String,System.String,Veeam.Backup.Common.ICancelFlag)
+  IL_024C: IL_024c: ldarg.2
+  IL_024D: IL_024d: ldstr "winsxs\Manifests"
+  IL_0252: IL_0252: ldstr "x86_microsoft.windows.gdiplus*"
+  IL_0257: IL_0257: ldarg.s cancelFlag
+  IL_0259: IL_0259: call System.Void Veeam.EndPoint.Core.SWimBuilderCopyHelper::CopyFilesByPattern(System.String,System.String,System.String,Veeam.Backup.Common.ICancelFlag)
+  IL_025E: IL_025e: ldarg.2
+  IL_025F: IL_025f: ldstr "winsxs\Manifests"
+  IL_0264: IL_0264: ldstr "x86_microsoft.windows.i..utomation.proxystub*"
+  IL_0269: IL_0269: ldarg.s cancelFlag
+  IL_026B: IL_026b: call System.Void Veeam.EndPoint.Core.SWimBuilderCopyHelper::CopyFilesByPattern(System.String,System.String,System.String,Veeam.Backup.Common.ICancelFlag)
+  IL_0270: IL_0270: ldarg.2
+  IL_0271: IL_0271: ldstr "winsxs\Manifests"
+  IL_0276: IL_0276: ldstr "x86_microsoft.windows.isolationautomation*"
+  IL_027B: IL_027b: ldarg.s cancelFlag
+  IL_027D: IL_027d: call System.Void Veeam.EndPoint.Core.SWimBuilderCopyHelper::CopyFilesByPattern(System.String,System.String,System.String,Veeam.Backup.Common.ICancelFlag)
+  IL_0282: IL_0282: ldarg.2
+  IL_0283: IL_0283: ldstr "winsxs\Manifests"
+  IL_0288: IL_0288: ldstr "x86_microsoft.windows.systemcompatible*"
+  IL_028D: IL_028d: ldarg.s cancelFlag
+  IL_028F: IL_028f: call System.Void Veeam.EndPoint.Core.SWimBuilderCopyHelper::CopyFilesByPattern(System.String,System.String,System.String,Veeam.Backup.Common.ICancelFlag)
+  IL_0294: IL_0294: ldarg.2
+  IL_0295: IL_0295: ldstr "winsxs\Manifests"
+  IL_029A: IL_029a: ldstr "x86_microsoft-windows-m..tion-isolationlayer*"
+  IL_029F: IL_029f: ldarg.s cancelFlag
+  IL_02A1: IL_02a1: call System.Void Veeam.EndPoint.Core.SWimBuilderCopyHelper::CopyFilesByPattern(System.String,System.String,System.String,Veeam.Backup.Common.ICancelFlag)
+  IL_02A6: IL_02a6: ldarg.2
+  IL_02A7: IL_02a7: ldstr "winsxs\Manifests"
+  IL_02AC: IL_02ac: ldstr "x86_microsoft.windows.fusion*"
+  IL_02B1: IL_02b1: ldarg.s cancelFlag
+  IL_02B3: IL_02b3: call System.Void Veeam.EndPoint.Core.SWimBuilderCopyHelper::CopyFilesByPattern(System.String,System.String,System.String,Veeam.Backup.Common.ICancelFlag)
+  IL_02B8: IL_02b8: ldarg.2
+  IL_02B9: IL_02b9: ldstr "SysWow64\drivers"
+  IL_02BE: IL_02be: ldc.i4.1
+  IL_02BF: IL_02bf: ldarg.s cancelFlag
+  IL_02C1: IL_02c1: call System.Void Veeam.EndPoint.Core.SWimBuilderCopyHelper::CopySystemDir(System.String,System.String,System.Boolean,Veeam.Backup.Common.ICancelFlag)
+  IL_02C6: IL_02c6: ldarg.2
+  IL_02C7: IL_02c7: ldstr "SysWow64\manifeststore"
+  IL_02CC: IL_02cc: ldc.i4.1
+  IL_02CD: IL_02cd: ldarg.s cancelFlag
+  IL_02CF: IL_02cf: call System.Void Veeam.EndPoint.Core.SWimBuilderCopyHelper::CopySystemDir(System.String,System.String,System.Boolean,Veeam.Backup.Common.ICancelFlag)
+  IL_02D4: IL_02d4: ldarg.2
+  IL_02D5: IL_02d5: call Veeam.Backup.Common.Windows.CRegistryHiveLoadSession Veeam.EndPoint.Core.SWimBuilderCopyHelper::OpenSoftwareKey(System.String)
+  IL_02DA: IL_02da: stloc.s V_8
+  IL_02DC: IL_02dc: ldsfld Microsoft.Win32.RegistryKey Microsoft.Win32.Registry::LocalMachine
+  IL_02E1: IL_02e1: ldloc.s V_8
+  IL_02E3: IL_02e3: callvirt System.String Veeam.Backup.Common.Windows.CRegistryHiveLoadSession::get_Subkey()
+  IL_02E8: IL_02e8: ldc.i4.1
+  IL_02E9: IL_02e9: callvirt Microsoft.Win32.RegistryKey Microsoft.Win32.RegistryKey::OpenSubKey(System.String,System.Boolean)
+  IL_02EE: IL_02ee: stloc.s V_9
+  IL_02F0: IL_02f0: ldloc.s V_9
+  IL_02F2: IL_02f2: ldstr "Wow6432Node"
+  IL_02F7: IL_02f7: callvirt Microsoft.Win32.RegistryKey Microsoft.Win32.RegistryKey::CreateSubKey(System.String)
+  IL_02FC: IL_02fc: stloc.s V_10
+  IL_02FE: IL_02fe: ldsfld Microsoft.Win32.RegistryKey Microsoft.Win32.Registry::LocalMachine
+  IL_0303: IL_0303: ldstr "Software\Wow6432Node"
+  IL_0308: IL_0308: callvirt Microsoft.Win32.RegistryKey Microsoft.Win32.RegistryKey::OpenSubKey(System.String)
+  IL_030D: IL_030d: stloc.s V_11
+  IL_030F: IL_030f: ldloc.s V_11
+  IL_0311: IL_0311: ldloc.s V_10
+  IL_0313: IL_0313: call System.Void Veeam.EndPoint.CInstallWow64Action::CopyKey(Microsoft.Win32.RegistryKey,Microsoft.Win32.RegistryKey)
+  IL_0318: IL_0318: leave.s IL_0332
+  IL_031A: IL_031a: ldloc.s V_11
+  IL_031C: IL_031c: brfalse.s IL_0325
+  IL_031E: IL_031e: ldloc.s V_11
+  IL_0320: IL_0320: callvirt System.Void System.IDisposable::Dispose()
+  IL_0325: IL_0325: endfinally
+  IL_0326: IL_0326: ldloc.s V_10
+  IL_0328: IL_0328: brfalse.s IL_0331
+  IL_032A: IL_032a: ldloc.s V_10
+  IL_032C: IL_032c: callvirt System.Void System.IDisposable::Dispose()
+  IL_0331: IL_0331: endfinally
+  IL_0332: IL_0332: ldloc.s V_9
+  IL_0334: IL_0334: ldstr "Classes\Wow6432Node"
+  IL_0339: IL_0339: callvirt Microsoft.Win32.RegistryKey Microsoft.Win32.RegistryKey::CreateSubKey(System.String)
+  IL_033E: IL_033e: stloc.s V_12
+  IL_0340: IL_0340: ldsfld Microsoft.Win32.RegistryKey Microsoft.Win32.Registry::LocalMachine
+  IL_0345: IL_0345: ldstr "Software\Classes\Wow6432Node"
+  IL_034A: IL_034a: callvirt Microsoft.Win32.RegistryKey Microsoft.Win32.RegistryKey::OpenSubKey(System.String)
+  IL_034F: IL_034f: stloc.s V_13
+  IL_0351: IL_0351: ldloc.s V_13
+  IL_0353: IL_0353: ldloc.s V_12
+  IL_0355: IL_0355: call System.Void Veeam.EndPoint.CInstallWow64Action::CopyKey(Microsoft.Win32.RegistryKey,Microsoft.Win32.RegistryKey)
+  IL_035A: IL_035a: leave.s IL_0374
+  IL_035C: IL_035c: ldloc.s V_13
+  IL_035E: IL_035e: brfalse.s IL_0367
+  IL_0360: IL_0360: ldloc.s V_13
+  IL_0362: IL_0362: callvirt System.Void System.IDisposable::Dispose()
+  IL_0367: IL_0367: endfinally
+  IL_0368: IL_0368: ldloc.s V_12
+  IL_036A: IL_036a: brfalse.s IL_0373
+  IL_036C: IL_036c: ldloc.s V_12
+  IL_036E: IL_036e: callvirt System.Void System.IDisposable::Dispose()
+  IL_0373: IL_0373: endfinally
+  IL_0374: IL_0374: ldloc.s V_9
+  IL_0376: IL_0376: ldstr "Microsoft\Windows\CurrentVersion\SideBySide\Winners"
+  IL_037B: IL_037b: ldc.i4.1
+  IL_037C: IL_037c: callvirt Microsoft.Win32.RegistryKey Microsoft.Win32.RegistryKey::OpenSubKey(System.String,System.Boolean)
+  IL_0381: IL_0381: stloc.s V_14
+  IL_0383: IL_0383: ldsfld Microsoft.Win32.RegistryKey Microsoft.Win32.Registry::LocalMachine
+  IL_0388: IL_0388: ldstr "Software\Microsoft\Windows\CurrentVersion\SideBySide\Winners"
+  IL_038D: IL_038d: callvirt Microsoft.Win32.RegistryKey Microsoft.Win32.RegistryKey::OpenSubKey(System.String)
+  IL_0392: IL_0392: stloc.s V_15
+  IL_0394: IL_0394: ldloc.s V_15
+  IL_0396: IL_0396: callvirt System.String[] Microsoft.Win32.RegistryKey::GetSubKeyNames()
+  IL_039B: IL_039b: ldsfld System.Func`2<System.String,System.Boolean> Veeam.EndPoint.CInstallWow64Action/<>c::<>9__2_0
+  IL_03A0: IL_03a0: dup
+  IL_03A1: IL_03a1: brtrue.s IL_03ba
+  IL_03A3: IL_03a3: pop
+  IL_03A4: IL_03a4: ldsfld Veeam.EndPoint.CInstallWow64Action/<>c Veeam.EndPoint.CInstallWow64Action/<>c::<>9
+  IL_03A9: IL_03a9: ldftn System.Boolean Veeam.EndPoint.CInstallWow64Action/<>c::<Do>b__2_0(System.String)
+  IL_03AF: IL_03af: newobj System.Void System.Func`2<System.String,System.Boolean>::.ctor(System.Object,System.IntPtr)
+  IL_03B4: IL_03b4: dup
+  IL_03B5: IL_03b5: stsfld System.Func`2<System.String,System.Boolean> Veeam.EndPoint.CInstallWow64Action/<>c::<>9__2_0
+  IL_03BA: IL_03ba: call System.Collections.Generic.IEnumerable`1<!!0> System.Linq.Enumerable::Where<System.String>(System.Collections.Generic.IEnumerable`1<!!0>,System.Func`2<!!0,System.Boolean>)
+  IL_03BF: IL_03bf: callvirt System.Collections.Generic.IEnumerator`1<!0> System.Collections.Generic.IEnumerable`1<System.String>::GetEnumerator()
+  IL_03C4: IL_03c4: stloc.s V_16
+  IL_03C6: IL_03c6: br.s IL_040a
+  IL_03C8: IL_03c8: ldloc.s V_16
+  IL_03CA: IL_03ca: callvirt !0 System.Collections.Generic.IEnumerator`1<System.String>::get_Current()
+  IL_03CF: IL_03cf: stloc.s V_17
+  IL_03D1: IL_03d1: ldloc.s V_15
+  IL_03D3: IL_03d3: ldloc.s V_17
+  IL_03D5: IL_03d5: callvirt Microsoft.Win32.RegistryKey Microsoft.Win32.RegistryKey::OpenSubKey(System.String)
+  IL_03DA: IL_03da: stloc.s V_18
+  IL_03DC: IL_03dc: ldloc.s V_14
+  IL_03DE: IL_03de: ldloc.s V_17
+  IL_03E0: IL_03e0: callvirt Microsoft.Win32.RegistryKey Microsoft.Win32.RegistryKey::CreateSubKey(System.String)
+  IL_03E5: IL_03e5: stloc.s V_19
+  IL_03E7: IL_03e7: ldloc.s V_18
+  IL_03E9: IL_03e9: ldloc.s V_19
+  IL_03EB: IL_03eb: call System.Void Veeam.EndPoint.CInstallWow64Action::CopyKey(Microsoft.Win32.RegistryKey,Microsoft.Win32.RegistryKey)
+  IL_03F0: IL_03f0: leave.s IL_040a
+  IL_03F2: IL_03f2: ldloc.s V_19
+  IL_03F4: IL_03f4: brfalse.s IL_03fd
+  IL_03F6: IL_03f6: ldloc.s V_19
+  IL_03F8: IL_03f8: callvirt System.Void System.IDisposable::Dispose()
+  IL_03FD: IL_03fd: endfinally
+  IL_03FE: IL_03fe: ldloc.s V_18
+  IL_0400: IL_0400: brfalse.s IL_0409
+  IL_0402: IL_0402: ldloc.s V_18
+  IL_0404: IL_0404: callvirt System.Void System.IDisposable::Dispose()
+  IL_0409: IL_0409: endfinally
+  IL_040A: IL_040a: ldloc.s V_16
+  IL_040C: IL_040c: callvirt System.Boolean System.Collections.IEnumerator::MoveNext()
+  IL_0411: IL_0411: brtrue.s IL_03c8
+  IL_0413: IL_0413: leave.s IL_0439
+  IL_0415: IL_0415: ldloc.s V_16
+  IL_0417: IL_0417: brfalse.s IL_0420
+  IL_0419: IL_0419: ldloc.s V_16
+  IL_041B: IL_041b: callvirt System.Void System.IDisposable::Dispose()
+  IL_0420: IL_0420: endfinally
+  IL_0421: IL_0421: ldloc.s V_15
+  IL_0423: IL_0423: brfalse.s IL_042c
+  IL_0425: IL_0425: ldloc.s V_15
+  IL_0427: IL_0427: callvirt System.Void System.IDisposable::Dispose()
+  IL_042C: IL_042c: endfinally
+  IL_042D: IL_042d: ldloc.s V_14
+  IL_042F: IL_042f: brfalse.s IL_0438
+  IL_0431: IL_0431: ldloc.s V_14
+  IL_0433: IL_0433: callvirt System.Void System.IDisposable::Dispose()
+  IL_0438: IL_0438: endfinally
+  IL_0439: IL_0439: ldloc.s V_9
+  IL_043B: IL_043b: ldstr "Microsoft\Windows\CurrentVersion\SMI\WinSxS Settings"
+  IL_0440: IL_0440: ldc.i4.1
+  IL_0441: IL_0441: callvirt Microsoft.Win32.RegistryKey Microsoft.Win32.RegistryKey::OpenSubKey(System.String,System.Boolean)
+  IL_0446: IL_0446: stloc.s V_20
+  IL_0448: IL_0448: ldsfld Microsoft.Win32.RegistryKey Microsoft.Win32.Registry::LocalMachine
+  IL_044D: IL_044d: ldstr "Software\Microsoft\Windows\CurrentVersion\SMI\WinSxS Settings"
+  IL_0452: IL_0452: callvirt Microsoft.Win32.RegistryKey Microsoft.Win32.RegistryKey::OpenSubKey(System.String)
+  IL_0457: IL_0457: stloc.s V_21
+  IL_0459: IL_0459: ldloc.s V_21
+  IL_045B: IL_045b: ldloc.s V_20
+  IL_045D: IL_045d: call System.Void Veeam.EndPoint.CInstallWow64Action::CopyKey(Microsoft.Win32.RegistryKey,Microsoft.Win32.RegistryKey)
+  IL_0462: IL_0462: leave.s IL_047c
+  IL_0464: IL_0464: ldloc.s V_21
+  IL_0466: IL_0466: brfalse.s IL_046f
+  IL_0468: IL_0468: ldloc.s V_21
+  IL_046A: IL_046a: callvirt System.Void System.IDisposable::Dispose()
+  IL_046F: IL_046f: endfinally
+  IL_0470: IL_0470: ldloc.s V_20
+  IL_0472: IL_0472: brfalse.s IL_047b
+  IL_0474: IL_0474: ldloc.s V_20
+  IL_0476: IL_0476: callvirt System.Void System.IDisposable::Dispose()
+  IL_047B: IL_047b: endfinally
+  IL_047C: IL_047c: ldloc.s V_9
+  IL_047E: IL_047e: ldstr "Microsoft\Wow64\x86"
+  IL_0483: IL_0483: callvirt Microsoft.Win32.RegistryKey Microsoft.Win32.RegistryKey::CreateSubKey(System.String)
+  IL_0488: IL_0488: stloc.s V_22
+  IL_048A: IL_048a: ldloc.s V_22
+  IL_048C: IL_048c: ldnull
+  IL_048D: IL_048d: ldstr "wow64cpu.dll"
+  IL_0492: IL_0492: callvirt System.Void Microsoft.Win32.RegistryKey::SetValue(System.String,System.Object)
+  IL_0497: IL_0497: leave.s IL_04bd
+  IL_0499: IL_0499: ldloc.s V_22
+  IL_049B: IL_049b: brfalse.s IL_04a4
+  IL_049D: IL_049d: ldloc.s V_22
+  IL_049F: IL_049f: callvirt System.Void System.IDisposable::Dispose()
+  IL_04A4: IL_04a4: endfinally
+  IL_04A5: IL_04a5: ldloc.s V_9
+  IL_04A7: IL_04a7: brfalse.s IL_04b0
+  IL_04A9: IL_04a9: ldloc.s V_9
+  IL_04AB: IL_04ab: callvirt System.Void System.IDisposable::Dispose()
+  IL_04B0: IL_04b0: endfinally
+  IL_04B1: IL_04b1: ldloc.s V_8
+  IL_04B3: IL_04b3: brfalse.s IL_04bc
+  IL_04B5: IL_04b5: ldloc.s V_8
+  IL_04B7: IL_04b7: callvirt System.Void System.IDisposable::Dispose()
+  IL_04BC: IL_04bc: endfinally
+  IL_04BD: IL_04bd: ldloc.0
+  IL_04BE: IL_04be: callvirt System.Void Veeam.Backup.Common.CTaskLogTrace::Ok()
+  IL_04C3: IL_04c3: leave.s IL_04cf
+  IL_04C5: IL_04c5: ldloc.0
+  IL_04C6: IL_04c6: brfalse.s IL_04ce
+  IL_04C8: IL_04c8: ldloc.0
+  IL_04C9: IL_04c9: callvirt System.Void System.IDisposable::Dispose()
+  IL_04CE: IL_04ce: endfinally
+  IL_04CF: IL_04cf: ret
+
+
+TARGET: Veeam.EndPoint.CInstallWow64Action::Do
+DIRECT CALLERS: 0
+
+TARGET: Veeam.EndPoint.CManualPublishAction/<>c::<Do>b__4_0
+DIRECT CALLERS: 1
+
+CALLER: Veeam.EndPoint.CManualPublishAction.Do
+ASSEMBLY: Veeam.EndPoint.Core
+PATH: C:\Program Files\Veeam\Endpoint Backup\Veeam.EndPoint.Core.dll
+  IL_0000: IL_0000: ldarg.3
+  IL_0001: IL_0001: ldstr "Adding dependency files..."
+  IL_0006: IL_0006: call !!0[] System.Array::Empty<System.String>()
+  IL_000B: IL_000b: newobj System.Void Veeam.Backup.Common.CTaskLogTrace::.ctor(Veeam.Backup.Common.ITaskLog,System.String,System.String[])
+  IL_0010: IL_0010: stloc.0
+  IL_0011: IL_0011: call System.AppDomain System.AppDomain::get_CurrentDomain()
+  IL_0016: IL_0016: callvirt System.String System.AppDomain::get_BaseDirectory()
+  IL_001B: IL_001b: stloc.1
+  IL_001C: IL_001c: ldloc.1
+  IL_001D: IL_001d: ldstr "Files\x64"
+  IL_0022: IL_0022: ldstr "Veeam.EndPoint.Recovery.deps.json"
+  IL_0027: IL_0027: call System.String System.IO.Path::Combine(System.String,System.String,System.String)
+  IL_002C: IL_002c: newobj System.Void Veeam.EndPoint.CDependencyFilesSearcher::.ctor(System.String)
+  IL_0031: IL_0031: stloc.2
+  IL_0032: IL_0032: ldloc.2
+  IL_0033: IL_0033: callvirt Veeam.EndPoint.CLibrary[] Veeam.EndPoint.CDependencyFilesSearcher::Search()
+  IL_0038: IL_0038: stloc.3
+  IL_0039: IL_0039: ldloc.1
+  IL_003A: IL_003a: ldstr "Files\x64"
+  IL_003F: IL_003f: call System.String System.IO.Path::Combine(System.String,System.String)
+  IL_0044: IL_0044: stloc.s V_4
+  IL_0046: IL_0046: ldloc.3
+  IL_0047: IL_0047: ldsfld System.Func`2<Veeam.EndPoint.CLibrary,Veeam.EndPoint.CWimAdditionalFile> Veeam.EndPoint.CManualPublishAction/<>c::<>9__4_0
+  IL_004C: IL_004c: dup
+  IL_004D: IL_004d: brtrue.s IL_0066
+  IL_004F: IL_004f: pop
+  IL_0050: IL_0050: ldsfld Veeam.EndPoint.CManualPublishAction/<>c Veeam.EndPoint.CManualPublishAction/<>c::<>9
+  IL_0055: IL_0055: ldftn Veeam.EndPoint.CWimAdditionalFile Veeam.EndPoint.CManualPublishAction/<>c::<Do>b__4_0(Veeam.EndPoint.CLibrary)
+  IL_005B: IL_005b: newobj System.Void System.Func`2<Veeam.EndPoint.CLibrary,Veeam.EndPoint.CWimAdditionalFile>::.ctor(System.Object,System.IntPtr)
+  IL_0060: IL_0060: dup
+  IL_0061: IL_0061: stsfld System.Func`2<Veeam.EndPoint.CLibrary,Veeam.EndPoint.CWimAdditionalFile> Veeam.EndPoint.CManualPublishAction/<>c::<>9__4_0
+  IL_0066: IL_0066: call System.Collections.Generic.IEnumerable`1<!!1> System.Linq.Enumerable::Select<Veeam.EndPoint.CLibrary,Veeam.EndPoint.CWimAdditionalFile>(System.Collections.Generic.IEnumerable`1<!!0>,System.Func`2<!!0,!!1>)
+  IL_006B: IL_006b: ldc.i4.2
+  IL_006C: IL_006c: newarr Veeam.EndPoint.CWimAdditionalFile
+  IL_0071: IL_0071: dup
+  IL_0072: IL_0072: ldc.i4.0
+  IL_0073: IL_0073: ldstr "Veeam.EndPoint.Recovery.deps.json"
+  IL_0078: IL_0078: ldloc.s V_4
+  IL_007A: IL_007a: ldstr "VeeamRecovery"
+  IL_007F: IL_007f: ldc.i4.0
+  IL_0080: IL_0080: newobj System.Void Veeam.EndPoint.CWimAdditionalFile::.ctor(System.String,System.String,System.String,System.Boolean)
+  IL_0085: IL_0085: stelem.ref
+  IL_0086: IL_0086: dup
+  IL_0087: IL_0087: ldc.i4.1
+  IL_0088: IL_0088: ldstr "Veeam.EndPoint.Recovery.runtimeconfig.json"
+  IL_008D: IL_008d: ldloc.s V_4
+  IL_008F: IL_008f: ldstr "VeeamRecovery"
+  IL_0094: IL_0094: ldc.i4.0
+  IL_0095: IL_0095: newobj System.Void Veeam.EndPoint.CWimAdditionalFile::.ctor(System.String,System.String,System.String,System.Boolean)
+  IL_009A: IL_009a: stelem.ref
+  IL_009B: IL_009b: call System.Collections.Generic.IEnumerable`1<!!0> System.Linq.Enumerable::Concat<Veeam.EndPoint.CWimAdditionalFile>(System.Collections.Generic.IEnumerable`1<!!0>,System.Collections.Generic.IEnumerable`1<!!0>)
+  IL_00A0: IL_00a0: call !!0[] System.Linq.Enumerable::ToArray<Veeam.EndPoint.CWimAdditionalFile>(System.Collections.Generic.IEnumerable`1<!!0>)
+  IL_00A5: IL_00a5: stloc.s V_5
+  IL_00A7: IL_00a7: ldloc.s V_5
+  IL_00A9: IL_00a9: ldarg.2
+  IL_00AA: IL_00aa: ldarg.s cancelFlag
+  IL_00AC: IL_00ac: ldc.i4.0
+  IL_00AD: IL_00ad: ldc.i4.1
+  IL_00AE: IL_00ae: call System.Void Veeam.EndPoint.CCopyAdditionalFilesAction::CopyFiles(Veeam.EndPoint.CWimAdditionalFile[],System.String,Veeam.Backup.Common.ICancelFlag,System.Boolean,System.Boolean)
+  IL_00B3: IL_00b3: ldloc.0
+  IL_00B4: IL_00b4: callvirt System.Void Veeam.Backup.Common.CTaskLogTrace::Ok()
+  IL_00B9: IL_00b9: leave.s IL_00c5
+  IL_00BB: IL_00bb: ldloc.0
+  IL_00BC: IL_00bc: brfalse.s IL_00c4
+  IL_00BE: IL_00be: ldloc.0
+  IL_00BF: IL_00bf: callvirt System.Void System.IDisposable::Dispose()
+  IL_00C4: IL_00c4: endfinally
+  IL_00C5: IL_00c5: ret
+
+
+TARGET: Veeam.EndPoint.CManualPublishAction::Do
+DIRECT CALLERS: 0
+
+TARGET: Veeam.EndPoint.CWimAdditionalFile::.ctor
+DIRECT CALLERS: 5
+
+CALLER: Veeam.EndPoint.CInstallDotNetAction.CopyAdditionalFiles
+ASSEMBLY: Veeam.EndPoint.Core
+PATH: C:\Program Files\Veeam\Endpoint Backup\Veeam.EndPoint.Core.dll
+  IL_0000: IL_0000: ldarg.0
+  IL_0001: IL_0001: ldfld Veeam.Backup.Common.LogScope Veeam.EndPoint.CInstallDotNetAction::_log
+  IL_0006: IL_0006: ldstr "Collecting additional dot net files"
+  IL_000B: IL_000b: call !!0[] System.Array::Empty<System.Object>()
+  IL_0010: IL_0010: callvirt System.Void Veeam.Backup.Common.LogScope::Message(System.String,System.Object[])
+  IL_0015: IL_0015: ldc.i4.1
+  IL_0016: IL_0016: newarr Veeam.EndPoint.CWimAdditionalFile
+  IL_001B: IL_001b: dup
+  IL_001C: IL_001c: ldc.i4.0
+  IL_001D: IL_001d: ldstr "vcruntime140_1_clr0400.dll"
+  IL_0022: IL_0022: ldstr "%SYSTEMROOT%\System32"
+  IL_0027: IL_0027: ldstr "Windows\System32"
+  IL_002C: IL_002c: ldc.i4.1
+  IL_002D: IL_002d: newobj System.Void Veeam.EndPoint.CWimAdditionalFile::.ctor(System.String,System.String,System.String,System.Boolean)
+  IL_0032: IL_0032: stelem.ref
+  IL_0033: IL_0033: stloc.0
+  IL_0034: IL_0034: ldloc.0
+  IL_0035: IL_0035: ldarg.1
+  IL_0036: IL_0036: ldarg.2
+  IL_0037: IL_0037: ldc.i4.1
+  IL_0038: IL_0038: ldc.i4.1
+  IL_0039: IL_0039: call System.Void Veeam.EndPoint.CCopyAdditionalFilesAction::CopyFiles(Veeam.EndPoint.CWimAdditionalFile[],System.String,Veeam.Backup.Common.ICancelFlag,System.Boolean,System.Boolean)
+  IL_003E: IL_003e: ret
+
+
+CALLER: Veeam.EndPoint.CManualPublishAction/<>c.<Do>b__4_0
+ASSEMBLY: Veeam.EndPoint.Core
+PATH: C:\Program Files\Veeam\Endpoint Backup\Veeam.EndPoint.Core.dll
+  IL_0000: IL_0000: ldarg.1
+  IL_0001: IL_0001: callvirt System.String Veeam.EndPoint.CLibrary::get_FileName()
+  IL_0006: IL_0006: ldarg.1
+  IL_0007: IL_0007: callvirt System.String Veeam.EndPoint.CLibrary::get_Path()
+  IL_000C: IL_000c: ldstr "VeeamRecovery"
+  IL_0011: IL_0011: ldc.i4.0
+  IL_0012: IL_0012: newobj System.Void Veeam.EndPoint.CWimAdditionalFile::.ctor(System.String,System.String,System.String,System.Boolean)
+  IL_0017: IL_0017: ret
+
+
+CALLER: Veeam.EndPoint.CManualPublishAction.Do
+ASSEMBLY: Veeam.EndPoint.Core
+PATH: C:\Program Files\Veeam\Endpoint Backup\Veeam.EndPoint.Core.dll
+  IL_0000: IL_0000: ldarg.3
+  IL_0001: IL_0001: ldstr "Adding dependency files..."
+  IL_0006: IL_0006: call !!0[] System.Array::Empty<System.String>()
+  IL_000B: IL_000b: newobj System.Void Veeam.Backup.Common.CTaskLogTrace::.ctor(Veeam.Backup.Common.ITaskLog,System.String,System.String[])
+  IL_0010: IL_0010: stloc.0
+  IL_0011: IL_0011: call System.AppDomain System.AppDomain::get_CurrentDomain()
+  IL_0016: IL_0016: callvirt System.String System.AppDomain::get_BaseDirectory()
+  IL_001B: IL_001b: stloc.1
+  IL_001C: IL_001c: ldloc.1
+  IL_001D: IL_001d: ldstr "Files\x64"
+  IL_0022: IL_0022: ldstr "Veeam.EndPoint.Recovery.deps.json"
+  IL_0027: IL_0027: call System.String System.IO.Path::Combine(System.String,System.String,System.String)
+  IL_002C: IL_002c: newobj System.Void Veeam.EndPoint.CDependencyFilesSearcher::.ctor(System.String)
+  IL_0031: IL_0031: stloc.2
+  IL_0032: IL_0032: ldloc.2
+  IL_0033: IL_0033: callvirt Veeam.EndPoint.CLibrary[] Veeam.EndPoint.CDependencyFilesSearcher::Search()
+  IL_0038: IL_0038: stloc.3
+  IL_0039: IL_0039: ldloc.1
+  IL_003A: IL_003a: ldstr "Files\x64"
+  IL_003F: IL_003f: call System.String System.IO.Path::Combine(System.String,System.String)
+  IL_0044: IL_0044: stloc.s V_4
+  IL_0046: IL_0046: ldloc.3
+  IL_0047: IL_0047: ldsfld System.Func`2<Veeam.EndPoint.CLibrary,Veeam.EndPoint.CWimAdditionalFile> Veeam.EndPoint.CManualPublishAction/<>c::<>9__4_0
+  IL_004C: IL_004c: dup
+  IL_004D: IL_004d: brtrue.s IL_0066
+  IL_004F: IL_004f: pop
+  IL_0050: IL_0050: ldsfld Veeam.EndPoint.CManualPublishAction/<>c Veeam.EndPoint.CManualPublishAction/<>c::<>9
+  IL_0055: IL_0055: ldftn Veeam.EndPoint.CWimAdditionalFile Veeam.EndPoint.CManualPublishAction/<>c::<Do>b__4_0(Veeam.EndPoint.CLibrary)
+  IL_005B: IL_005b: newobj System.Void System.Func`2<Veeam.EndPoint.CLibrary,Veeam.EndPoint.CWimAdditionalFile>::.ctor(System.Object,System.IntPtr)
+  IL_0060: IL_0060: dup
+  IL_0061: IL_0061: stsfld System.Func`2<Veeam.EndPoint.CLibrary,Veeam.EndPoint.CWimAdditionalFile> Veeam.EndPoint.CManualPublishAction/<>c::<>9__4_0
+  IL_0066: IL_0066: call System.Collections.Generic.IEnumerable`1<!!1> System.Linq.Enumerable::Select<Veeam.EndPoint.CLibrary,Veeam.EndPoint.CWimAdditionalFile>(System.Collections.Generic.IEnumerable`1<!!0>,System.Func`2<!!0,!!1>)
+  IL_006B: IL_006b: ldc.i4.2
+  IL_006C: IL_006c: newarr Veeam.EndPoint.CWimAdditionalFile
+  IL_0071: IL_0071: dup
+  IL_0072: IL_0072: ldc.i4.0
+  IL_0073: IL_0073: ldstr "Veeam.EndPoint.Recovery.deps.json"
+  IL_0078: IL_0078: ldloc.s V_4
+  IL_007A: IL_007a: ldstr "VeeamRecovery"
+  IL_007F: IL_007f: ldc.i4.0
+  IL_0080: IL_0080: newobj System.Void Veeam.EndPoint.CWimAdditionalFile::.ctor(System.String,System.String,System.String,System.Boolean)
+  IL_0085: IL_0085: stelem.ref
+  IL_0086: IL_0086: dup
+  IL_0087: IL_0087: ldc.i4.1
+  IL_0088: IL_0088: ldstr "Veeam.EndPoint.Recovery.runtimeconfig.json"
+  IL_008D: IL_008d: ldloc.s V_4
+  IL_008F: IL_008f: ldstr "VeeamRecovery"
+  IL_0094: IL_0094: ldc.i4.0
+  IL_0095: IL_0095: newobj System.Void Veeam.EndPoint.CWimAdditionalFile::.ctor(System.String,System.String,System.String,System.Boolean)
+  IL_009A: IL_009a: stelem.ref
+  IL_009B: IL_009b: call System.Collections.Generic.IEnumerable`1<!!0> System.Linq.Enumerable::Concat<Veeam.EndPoint.CWimAdditionalFile>(System.Collections.Generic.IEnumerable`1<!!0>,System.Collections.Generic.IEnumerable`1<!!0>)
+  IL_00A0: IL_00a0: call !!0[] System.Linq.Enumerable::ToArray<Veeam.EndPoint.CWimAdditionalFile>(System.Collections.Generic.IEnumerable`1<!!0>)
+  IL_00A5: IL_00a5: stloc.s V_5
+  IL_00A7: IL_00a7: ldloc.s V_5
+  IL_00A9: IL_00a9: ldarg.2
+  IL_00AA: IL_00aa: ldarg.s cancelFlag
+  IL_00AC: IL_00ac: ldc.i4.0
+  IL_00AD: IL_00ad: ldc.i4.1
+  IL_00AE: IL_00ae: call System.Void Veeam.EndPoint.CCopyAdditionalFilesAction::CopyFiles(Veeam.EndPoint.CWimAdditionalFile[],System.String,Veeam.Backup.Common.ICancelFlag,System.Boolean,System.Boolean)
+  IL_00B3: IL_00b3: ldloc.0
+  IL_00B4: IL_00b4: callvirt System.Void Veeam.Backup.Common.CTaskLogTrace::Ok()
+  IL_00B9: IL_00b9: leave.s IL_00c5
+  IL_00BB: IL_00bb: ldloc.0
+  IL_00BC: IL_00bc: brfalse.s IL_00c4
+  IL_00BE: IL_00be: ldloc.0
+  IL_00BF: IL_00bf: callvirt System.Void System.IDisposable::Dispose()
+  IL_00C4: IL_00c4: endfinally
+  IL_00C5: IL_00c5: ret
+
+
+CALLER: Veeam.EndPoint.CRecoveryMediaFiles.GetFiles
+ASSEMBLY: Veeam.EndPoint.Core
+PATH: C:\Program Files\Veeam\Endpoint Backup\Veeam.EndPoint.Core.dll
+  IL_0000: IL_0000: newobj System.Void System.Collections.Generic.List`1<Veeam.EndPoint.CWimAdditionalFile>::.ctor()
+  IL_0005: IL_0005: stloc.0
+  IL_0006: IL_0006: ldarg.0
+  IL_0007: IL_0007: ldfld System.Xml.XmlNode Veeam.EndPoint.CRecoveryMediaFiles::_filesNode
+  IL_000C: IL_000c: ldstr "DefaultTarget"
+  IL_0011: IL_0011: ldsfld System.String System.String::Empty
+  IL_0016: IL_0016: call System.String Veeam.Backup.Common.CXmlHelper2::FindAttrAsString(System.Xml.XmlNode,System.String,System.String)
+  IL_001B: IL_001b: stloc.1
+  IL_001C: IL_001c: ldarg.0
+  IL_001D: IL_001d: ldfld System.Xml.XmlNode Veeam.EndPoint.CRecoveryMediaFiles::_filesNode
+  IL_0022: IL_0022: ldstr "DefaultSource"
+  IL_0027: IL_0027: ldsfld System.String System.String::Empty
+  IL_002C: IL_002c: call System.String Veeam.Backup.Common.CXmlHelper2::FindAttrAsString(System.Xml.XmlNode,System.String,System.String)
+  IL_0031: IL_0031: stloc.2
+  IL_0032: IL_0032: ldarg.0
+  IL_0033: IL_0033: ldfld System.Xml.XmlNode Veeam.EndPoint.CRecoveryMediaFiles::_filesNode
+  IL_0038: IL_0038: callvirt System.Xml.XmlNodeList System.Xml.XmlNode::get_ChildNodes()
+  IL_003D: IL_003d: callvirt System.Collections.IEnumerator System.Xml.XmlNodeList::GetEnumerator()
+  IL_0042: IL_0042: stloc.3
+  IL_0043: IL_0043: br.s IL_006e
+  IL_0045: IL_0045: ldloc.3
+  IL_0046: IL_0046: callvirt System.Object System.Collections.IEnumerator::get_Current()
+  IL_004B: IL_004b: castclass System.Xml.XmlNode
+  IL_0050: IL_0050: stloc.s V_4
+  IL_0052: IL_0052: ldloc.s V_4
+  IL_0054: IL_0054: isinst System.Xml.XmlComment
+  IL_0059: IL_0059: brtrue.s IL_006e
+  IL_005B: IL_005b: ldloc.s V_4
+  IL_005D: IL_005d: ldloc.1
+  IL_005E: IL_005e: ldloc.2
+  IL_005F: IL_005f: newobj System.Void Veeam.EndPoint.CWimAdditionalFile::.ctor(System.Xml.XmlNode,System.String,System.String)
+  IL_0064: IL_0064: stloc.s V_5
+  IL_0066: IL_0066: ldloc.0
+  IL_0067: IL_0067: ldloc.s V_5
+  IL_0069: IL_0069: callvirt System.Void System.Collections.Generic.List`1<Veeam.EndPoint.CWimAdditionalFile>::Add(!0)
+  IL_006E: IL_006e: ldloc.3
+  IL_006F: IL_006f: callvirt System.Boolean System.Collections.IEnumerator::MoveNext()
+  IL_0074: IL_0074: brtrue.s IL_0045
+  IL_0076: IL_0076: leave.s IL_008c
+  IL_0078: IL_0078: ldloc.3
+  IL_0079: IL_0079: isinst System.IDisposable
+  IL_007E: IL_007e: stloc.s V_6
+  IL_0080: IL_0080: ldloc.s V_6
+  IL_0082: IL_0082: brfalse.s IL_008b
+  IL_0084: IL_0084: ldloc.s V_6
+  IL_0086: IL_0086: callvirt System.Void System.IDisposable::Dispose()
+  IL_008B: IL_008b: endfinally
+  IL_008C: IL_008c: ldloc.0
+  IL_008D: IL_008d: callvirt !0[] System.Collections.Generic.List`1<Veeam.EndPoint.CWimAdditionalFile>::ToArray()
+  IL_0092: IL_0092: ret
+
+
+CALLER: Veeam.Endpoint.CAdditionalDriverHelper.Create
+ASSEMBLY: Veeam.EndPoint.Core
+PATH: C:\Program Files\Veeam\Endpoint Backup\Veeam.EndPoint.Core.dll
+  IL_0000: IL_0000: ldarg.0
+  IL_0001: IL_0001: call System.Boolean Veeam.Backup.Common.PathEx::IsVolumePath(System.String)
+  IL_0006: IL_0006: brfalse.s IL_0012
+  IL_0008: IL_0008: ldsfld System.String System.String::Empty
+  IL_000D: IL_000d: stloc.0
+  IL_000E: IL_000e: ldarg.0
+  IL_000F: IL_000f: stloc.1
+  IL_0010: IL_0010: br.s IL_0021
+  IL_0012: IL_0012: ldarg.0
+  IL_0013: IL_0013: call System.String Veeam.Backup.Common.PathEx::GetFSItemName(System.String)
+  IL_0018: IL_0018: stloc.0
+  IL_0019: IL_0019: ldarg.0
+  IL_001A: IL_001a: ldc.i4.1
+  IL_001B: IL_001b: call System.String Veeam.Backup.Common.PathEx::GetDirectoryName(System.String,Veeam.Backup.Common.EPathExGetDirectoryNameFlags)
+  IL_0020: IL_0020: stloc.1
+  IL_0021: IL_0021: ldloc.0
+  IL_0022: IL_0022: ldloc.1
+  IL_0023: IL_0023: ldstr "Drivers"
+  IL_0028: IL_0028: ldc.i4.0
+  IL_0029: IL_0029: ldarg.1
+  IL_002A: IL_002a: newobj System.Void Veeam.EndPoint.CWimAdditionalFile::.ctor(System.String,System.String,System.String,System.Boolean,Veeam.Backup.Common.CCredentials)
+  IL_002F: IL_002f: ret
+
+
+TARGET: Veeam.EndPoint.CWimAdditionalFile::get_Startup
+DIRECT CALLERS: 1
+
+CALLER: Veeam.EndPoint.CChangeStartupAppAction/<>c.<Do>b__0_0
+ASSEMBLY: Veeam.EndPoint.Core
+PATH: C:\Program Files\Veeam\Endpoint Backup\Veeam.EndPoint.Core.dll
+  IL_0000: IL_0000: ldarg.1
+  IL_0001: IL_0001: callvirt System.Boolean Veeam.EndPoint.CWimAdditionalFile::get_Startup()
+  IL_0006: IL_0006: ret
+
+
+=== CBOOTFILESCOLLECTOR SEARCH ===
+Exact type definitions: 1
+
+TYPE DEFINITION: Veeam.EndPoint.CBootExFilesLocator/CBootFilesCollector
+ASSEMBLY: Veeam.EndPoint.Core
+PATH: C:\Program Files\Veeam\Endpoint Backup\Veeam.EndPoint.Core.dll
+
+METHOD: System.Void Veeam.EndPoint.CBootExFilesLocator/CBootFilesCollector::.ctor(System.Collections.Generic.IReadOnlyDictionary`2<System.String,Veeam.Backup.TypedPaths.WindowsAbsolutePath>,System.Boolean)
+  IL_0000: IL_0000: ldarg.0
+  IL_0001: IL_0001: newobj System.Void System.Collections.Generic.List`1<Veeam.EndPoint.CBootFile>::.ctor()
+  IL_0006: IL_0006: stfld System.Collections.Generic.List`1<Veeam.EndPoint.CBootFile> Veeam.EndPoint.CBootExFilesLocator/CBootFilesCollector::<BootFiles>k__BackingField
+  IL_000B: IL_000b: ldarg.0
+  IL_000C: IL_000c: newobj System.Void System.Collections.Generic.List`1<System.String>::.ctor()
+  IL_0011: IL_0011: stfld System.Collections.Generic.List`1<System.String> Veeam.EndPoint.CBootExFilesLocator/CBootFilesCollector::<MissingFiles>k__BackingField
+  IL_0016: IL_0016: ldarg.0
+  IL_0017: IL_0017: call System.Void System.Object::.ctor()
+  IL_001C: IL_001c: ldarg.0
+  IL_001D: IL_001d: ldarg.1
+  IL_001E: IL_001e: stfld System.Collections.Generic.IReadOnlyDictionary`2<System.String,Veeam.Backup.TypedPaths.WindowsAbsolutePath> Veeam.EndPoint.CBootExFilesLocator/CBootFilesCollector::_roots
+  IL_0023: IL_0023: ldarg.0
+  IL_0024: IL_0024: ldarg.2
+  IL_0025: IL_0025: stfld System.Boolean Veeam.EndPoint.CBootExFilesLocator/CBootFilesCollector::_noBootPrompt
+  IL_002A: IL_002a: ret
+
+
+METHOD: System.Collections.Generic.List`1<Veeam.EndPoint.CBootFile> Veeam.EndPoint.CBootExFilesLocator/CBootFilesCollector::get_BootFiles()
+  IL_0000: IL_0000: ldarg.0
+  IL_0001: IL_0001: ldfld System.Collections.Generic.List`1<Veeam.EndPoint.CBootFile> Veeam.EndPoint.CBootExFilesLocator/CBootFilesCollector::<BootFiles>k__BackingField
+  IL_0006: IL_0006: ret
+
+
+METHOD: System.Collections.Generic.List`1<System.String> Veeam.EndPoint.CBootExFilesLocator/CBootFilesCollector::get_MissingFiles()
+  IL_0000: IL_0000: ldarg.0
+  IL_0001: IL_0001: ldfld System.Collections.Generic.List`1<System.String> Veeam.EndPoint.CBootExFilesLocator/CBootFilesCollector::<MissingFiles>k__BackingField
+  IL_0006: IL_0006: ret
+
+
+METHOD: System.Void Veeam.EndPoint.CBootExFilesLocator/CBootFilesCollector::CollectChildren(Veeam.Backup.Common.COutputXmlData,System.Nullable`1<Veeam.Backup.TypedPaths.WindowsAbsolutePath>,System.Nullable`1<Veeam.Backup.TypedPaths.WindowsAbsolutePath>)
+  IL_0000: IL_0000: ldarg.1
+  IL_0001: IL_0001: callvirt System.Collections.Generic.IEnumerable`1<Veeam.Backup.Common.COutputXmlData> Veeam.Backup.Common.COutputXmlData::GetChilds()
+  IL_0006: IL_0006: ldarg.0
+  IL_0007: IL_0007: ldftn System.Boolean Veeam.EndPoint.CBootExFilesLocator/CBootFilesCollector::IsApplicable(Veeam.Backup.Common.COutputXmlData)
+  IL_000D: IL_000d: newobj System.Void System.Func`2<Veeam.Backup.Common.COutputXmlData,System.Boolean>::.ctor(System.Object,System.IntPtr)
+  IL_0012: IL_0012: call System.Collections.Generic.IEnumerable`1<!!0> System.Linq.Enumerable::Where<Veeam.Backup.Common.COutputXmlData>(System.Collections.Generic.IEnumerable`1<!!0>,System.Func`2<!!0,System.Boolean>)
+  IL_0017: IL_0017: callvirt System.Collections.Generic.IEnumerator`1<!0> System.Collections.Generic.IEnumerable`1<Veeam.Backup.Common.COutputXmlData>::GetEnumerator()
+  IL_001C: IL_001c: stloc.0
+  IL_001D: IL_001d: br IL_00e8
+  IL_0022: IL_0022: ldloc.0
+  IL_0023: IL_0023: callvirt !0 System.Collections.Generic.IEnumerator`1<Veeam.Backup.Common.COutputXmlData>::get_Current()
+  IL_0028: IL_0028: stloc.1
+  IL_0029: IL_0029: ldloc.1
+  IL_002A: IL_002a: ldfld System.Xml.XmlElement Veeam.Backup.Common.COutputXmlData::Root
+  IL_002F: IL_002f: callvirt System.String System.Xml.XmlNode::get_LocalName()
+  IL_0034: IL_0034: stloc.3
+  IL_0035: IL_0035: ldloc.3
+  IL_0036: IL_0036: ldstr "Root"
+  IL_003B: IL_003b: call System.Boolean System.String::op_Equality(System.String,System.String)
+  IL_0040: IL_0040: brtrue.s IL_005e
+  IL_0042: IL_0042: ldloc.3
+  IL_0043: IL_0043: ldstr "Dir"
+  IL_0048: IL_0048: call System.Boolean System.String::op_Equality(System.String,System.String)
+  IL_004D: IL_004d: brtrue.s IL_0085
+  IL_004F: IL_004f: ldloc.3
+  IL_0050: IL_0050: ldstr "File"
+  IL_0055: IL_0055: call System.Boolean System.String::op_Equality(System.String,System.String)
+  IL_005A: IL_005a: brtrue.s IL_00b7
+  IL_005C: IL_005c: br.s IL_00c8
+  IL_005E: IL_005e: ldarg.0
+  IL_005F: IL_005f: ldloc.1
+  IL_0060: IL_0060: ldstr "name"
+  IL_0065: IL_0065: call System.String Veeam.EndPoint.CBootExFilesLocator/CBootFilesCollector::GetRequiredAttribute(Veeam.Backup.Common.COutputXmlData,System.String)
+  IL_006A: IL_006a: call Veeam.Backup.TypedPaths.WindowsAbsolutePath Veeam.EndPoint.CBootExFilesLocator/CBootFilesCollector::GetRoot(System.String)
+  IL_006F: IL_006f: stloc.2
+  IL_0070: IL_0070: ldarg.0
+  IL_0071: IL_0071: ldloc.1
+  IL_0072: IL_0072: ldloc.2
+  IL_0073: IL_0073: newobj System.Void System.Nullable`1<Veeam.Backup.TypedPaths.WindowsAbsolutePath>::.ctor(!0)
+  IL_0078: IL_0078: ldloc.2
+  IL_0079: IL_0079: newobj System.Void System.Nullable`1<Veeam.Backup.TypedPaths.WindowsAbsolutePath>::.ctor(!0)
+  IL_007E: IL_007e: call System.Void Veeam.EndPoint.CBootExFilesLocator/CBootFilesCollector::CollectChildren(Veeam.Backup.Common.COutputXmlData,System.Nullable`1<Veeam.Backup.TypedPaths.WindowsAbsolutePath>,System.Nullable`1<Veeam.Backup.TypedPaths.WindowsAbsolutePath>)
+  IL_0083: IL_0083: br.s IL_00e8
+  IL_0085: IL_0085: ldarg.0
+  IL_0086: IL_0086: ldloc.1
+  IL_0087: IL_0087: ldarg.2
+  IL_0088: IL_0088: ldloc.1
+  IL_0089: IL_0089: ldarg.3
+  IL_008A: IL_008a: call Veeam.Backup.TypedPaths.WindowsAbsolutePath Veeam.EndPoint.CBootExFilesLocator/CBootFilesCollector::RequireDir(Veeam.Backup.Common.COutputXmlData,System.Nullable`1<Veeam.Backup.TypedPaths.WindowsAbsolutePath>)
+  IL_008F: IL_008f: stloc.s V_4
+  IL_0091: IL_0091: ldloca.s V_4
+  IL_0093: IL_0093: ldc.i4.1
+  IL_0094: IL_0094: newarr Veeam.Backup.TypedPaths.WindowsRelativePath
+  IL_0099: IL_0099: dup
+  IL_009A: IL_009a: ldc.i4.0
+  IL_009B: IL_009b: ldloc.1
+  IL_009C: IL_009c: call Veeam.Backup.TypedPaths.WindowsPathSegment Veeam.EndPoint.CBootExFilesLocator/CBootFilesCollector::GetNameSegment(Veeam.Backup.Common.COutputXmlData)
+  IL_00A1: IL_00a1: call Veeam.Backup.TypedPaths.WindowsRelativePath Veeam.Backup.TypedPaths.WindowsPathSegment::op_Implicit(Veeam.Backup.TypedPaths.WindowsPathSegment)
+  IL_00A6: IL_00a6: stelem.any Veeam.Backup.TypedPaths.WindowsRelativePath
+  IL_00AB: IL_00ab: call Veeam.Backup.TypedPaths.WindowsAbsolutePath Veeam.Backup.TypedPaths.WindowsAbsolutePath::Combine(Veeam.Backup.TypedPaths.WindowsRelativePath[])
+  IL_00B0: IL_00b0: call System.Void Veeam.EndPoint.CBootExFilesLocator/CBootFilesCollector::CollectDir(Veeam.Backup.Common.COutputXmlData,System.Nullable`1<Veeam.Backup.TypedPaths.WindowsAbsolutePath>,Veeam.Backup.TypedPaths.WindowsAbsolutePath)
+  IL_00B5: IL_00b5: br.s IL_00e8
+  IL_00B7: IL_00b7: ldarg.0
+  IL_00B8: IL_00b8: ldloc.1
+  IL_00B9: IL_00b9: ldarg.2
+  IL_00BA: IL_00ba: ldloc.1
+  IL_00BB: IL_00bb: ldarg.3
+  IL_00BC: IL_00bc: call Veeam.Backup.TypedPaths.WindowsAbsolutePath Veeam.EndPoint.CBootExFilesLocator/CBootFilesCollector::RequireDir(Veeam.Backup.Common.COutputXmlData,System.Nullable`1<Veeam.Backup.TypedPaths.WindowsAbsolutePath>)
+  IL_00C1: IL_00c1: call System.Void Veeam.EndPoint.CBootExFilesLocator/CBootFilesCollector::CollectFile(Veeam.Backup.Common.COutputXmlData,System.Nullable`1<Veeam.Backup.TypedPaths.WindowsAbsolutePath>,Veeam.Backup.TypedPaths.WindowsAbsolutePath)
+  IL_00C6: IL_00c6: br.s IL_00e8
+  IL_00C8: IL_00c8: ldstr "Unknown boot files layout element <"
+  IL_00CD: IL_00cd: ldloc.1
+  IL_00CE: IL_00ce: ldfld System.Xml.XmlElement Veeam.Backup.Common.COutputXmlData::Root
+  IL_00D3: IL_00d3: callvirt System.String System.Xml.XmlNode::get_Name()
+  IL_00D8: IL_00d8: ldstr ">"
+  IL_00DD: IL_00dd: call System.String System.String::Concat(System.String,System.String,System.String)
+  IL_00E2: IL_00e2: newobj System.Void System.InvalidOperationException::.ctor(System.String)
+  IL_00E7: IL_00e7: throw
+  IL_00E8: IL_00e8: ldloc.0
+  IL_00E9: IL_00e9: callvirt System.Boolean System.Collections.IEnumerator::MoveNext()
+  IL_00EE: IL_00ee: brtrue IL_0022
+  IL_00F3: IL_00f3: leave.s IL_00ff
+  IL_00F5: IL_00f5: ldloc.0
+  IL_00F6: IL_00f6: brfalse.s IL_00fe
+  IL_00F8: IL_00f8: ldloc.0
+  IL_00F9: IL_00f9: callvirt System.Void System.IDisposable::Dispose()
+  IL_00FE: IL_00fe: endfinally
+  IL_00FF: IL_00ff: ret
+
+
+METHOD: System.Void Veeam.EndPoint.CBootExFilesLocator/CBootFilesCollector::CollectDir(Veeam.Backup.Common.COutputXmlData,System.Nullable`1<Veeam.Backup.TypedPaths.WindowsAbsolutePath>,Veeam.Backup.TypedPaths.WindowsAbsolutePath)
+  IL_0000: IL_0000: ldarg.1
+  IL_0001: IL_0001: ldstr "copy"
+  IL_0006: IL_0006: ldnull
+  IL_0007: IL_0007: callvirt System.String Veeam.Backup.Common.COutputXmlData::FindString(System.String,System.String)
+  IL_000C: IL_000c: stloc.0
+  IL_000D: IL_000d: ldloc.0
+  IL_000E: IL_000e: brfalse.s IL_001f
+  IL_0010: IL_0010: ldloc.0
+  IL_0011: IL_0011: ldstr "all"
+  IL_0016: IL_0016: call System.Boolean System.String::op_Equality(System.String,System.String)
+  IL_001B: IL_001b: brtrue.s IL_002e
+  IL_001D: IL_001d: br.s IL_0037
+  IL_001F: IL_001f: ldarg.0
+  IL_0020: IL_0020: ldarg.1
+  IL_0021: IL_0021: ldarg.2
+  IL_0022: IL_0022: ldarg.3
+  IL_0023: IL_0023: newobj System.Void System.Nullable`1<Veeam.Backup.TypedPaths.WindowsAbsolutePath>::.ctor(!0)
+  IL_0028: IL_0028: call System.Void Veeam.EndPoint.CBootExFilesLocator/CBootFilesCollector::CollectChildren(Veeam.Backup.Common.COutputXmlData,System.Nullable`1<Veeam.Backup.TypedPaths.WindowsAbsolutePath>,System.Nullable`1<Veeam.Backup.TypedPaths.WindowsAbsolutePath>)
+  IL_002D: IL_002d: ret
+  IL_002E: IL_002e: ldarg.0
+  IL_002F: IL_002f: ldarg.1
+  IL_0030: IL_0030: ldarg.3
+  IL_0031: IL_0031: call System.Void Veeam.EndPoint.CBootExFilesLocator/CBootFilesCollector::CollectAllFiles(Veeam.Backup.Common.COutputXmlData,Veeam.Backup.TypedPaths.WindowsAbsolutePath)
+  IL_0036: IL_0036: ret
+  IL_0037: IL_0037: ldloca.s V_1
+  IL_0039: IL_0039: ldc.i4.s 26
+  IL_003B: IL_003b: ldc.i4.2
+  IL_003C: IL_003c: call System.Void System.Runtime.CompilerServices.DefaultInterpolatedStringHandler::.ctor(System.Int32,System.Int32)
+  IL_0041: IL_0041: ldloca.s V_1
+  IL_0043: IL_0043: ldstr "Unknown copy mode '"
+  IL_0048: IL_0048: call System.Void System.Runtime.CompilerServices.DefaultInterpolatedStringHandler::AppendLiteral(System.String)
+  IL_004D: IL_004d: ldloca.s V_1
+  IL_004F: IL_004f: ldloc.0
+  IL_0050: IL_0050: call System.Void System.Runtime.CompilerServices.DefaultInterpolatedStringHandler::AppendFormatted(System.String)
+  IL_0055: IL_0055: ldloca.s V_1
+  IL_0057: IL_0057: ldstr "' of <"
+  IL_005C: IL_005c: call System.Void System.Runtime.CompilerServices.DefaultInterpolatedStringHandler::AppendLiteral(System.String)
+  IL_0061: IL_0061: ldloca.s V_1
+  IL_0063: IL_0063: ldarg.1
+  IL_0064: IL_0064: ldfld System.Xml.XmlElement Veeam.Backup.Common.COutputXmlData::Root
+  IL_0069: IL_0069: callvirt System.String System.Xml.XmlNode::get_Name()
+  IL_006E: IL_006e: call System.Void System.Runtime.CompilerServices.DefaultInterpolatedStringHandler::AppendFormatted(System.String)
+  IL_0073: IL_0073: ldloca.s V_1
+  IL_0075: IL_0075: ldstr ">"
+  IL_007A: IL_007a: call System.Void System.Runtime.CompilerServices.DefaultInterpolatedStringHandler::AppendLiteral(System.String)
+  IL_007F: IL_007f: ldloca.s V_1
+  IL_0081: IL_0081: call System.String System.Runtime.CompilerServices.DefaultInterpolatedStringHandler::ToStringAndClear()
+  IL_0086: IL_0086: newobj System.Void System.InvalidOperationException::.ctor(System.String)
+  IL_008B: IL_008b: throw
+
+
+METHOD: System.Void Veeam.EndPoint.CBootExFilesLocator/CBootFilesCollector::CollectAllFiles(Veeam.Backup.Common.COutputXmlData,Veeam.Backup.TypedPaths.WindowsAbsolutePath)
+  IL_0000: IL_0000: ldarg.1
+  IL_0001: IL_0001: ldstr "target"
+  IL_0006: IL_0006: call System.String Veeam.EndPoint.CBootExFilesLocator/CBootFilesCollector::GetRequiredAttribute(Veeam.Backup.Common.COutputXmlData,System.String)
+  IL_000B: IL_000b: call Veeam.EndPoint.EBootFileTarget Veeam.EndPoint.CBootExFilesLocator/CBootFilesCollector::ParseTarget(System.String)
+  IL_0010: IL_0010: stloc.0
+  IL_0011: IL_0011: ldarg.1
+  IL_0012: IL_0012: call Veeam.Backup.TypedPaths.WindowsRelativePath Veeam.EndPoint.CBootExFilesLocator/CBootFilesCollector::GetTargetRelativePath(Veeam.Backup.Common.COutputXmlData)
+  IL_0017: IL_0017: stloc.1
+  IL_0018: IL_0018: ldarg.1
+  IL_0019: IL_0019: ldstr "removeSuffix"
+  IL_001E: IL_001e: ldnull
+  IL_001F: IL_001f: callvirt System.String Veeam.Backup.Common.COutputXmlData::FindString(System.String,System.String)
+  IL_0024: IL_0024: stloc.2
+  IL_0025: IL_0025: ldarg.2
+  IL_0026: IL_0026: call Veeam.Backup.TypedPaths.WindowsPathSegment[] Veeam.EndPoint.CBootExFilesLocator/CBootFilesCollector::GetFileNames(Veeam.Backup.TypedPaths.WindowsAbsolutePath)
+  IL_002B: IL_002b: stloc.3
+  IL_002C: IL_002c: ldloc.3
+  IL_002D: IL_002d: ldlen
+  IL_002E: IL_002e: brtrue.s IL_003e
+  IL_0030: IL_0030: ldarg.0
+  IL_0031: IL_0031: ldarga.s dir
+  IL_0033: IL_0033: call System.String Veeam.Backup.TypedPaths.WindowsAbsolutePath::get_Value()
+  IL_0038: IL_0038: call System.Void Veeam.EndPoint.CBootExFilesLocator/CBootFilesCollector::AddMissing(System.String)
+  IL_003D: IL_003d: ret
+  IL_003E: IL_003e: ldloc.3
+  IL_003F: IL_003f: stloc.s V_4
+  IL_0041: IL_0041: ldc.i4.0
+  IL_0042: IL_0042: stloc.s V_5
+  IL_0044: IL_0044: br.s IL_00a4
+  IL_0046: IL_0046: ldloc.s V_4
+  IL_0048: IL_0048: ldloc.s V_5
+  IL_004A: IL_004a: ldelem.any Veeam.Backup.TypedPaths.WindowsPathSegment
+  IL_004F: IL_004f: stloc.s V_6
+  IL_0051: IL_0051: ldarg.0
+  IL_0052: IL_0052: call System.Collections.Generic.List`1<Veeam.EndPoint.CBootFile> Veeam.EndPoint.CBootExFilesLocator/CBootFilesCollector::get_BootFiles()
+  IL_0057: IL_0057: ldarga.s dir
+  IL_0059: IL_0059: ldc.i4.1
+  IL_005A: IL_005a: newarr Veeam.Backup.TypedPaths.WindowsRelativePath
+  IL_005F: IL_005f: dup
+  IL_0060: IL_0060: ldc.i4.0
+  IL_0061: IL_0061: ldloc.s V_6
+  IL_0063: IL_0063: call Veeam.Backup.TypedPaths.WindowsRelativePath Veeam.Backup.TypedPaths.WindowsPathSegment::op_Implicit(Veeam.Backup.TypedPaths.WindowsPathSegment)
+  IL_0068: IL_0068: stelem.any Veeam.Backup.TypedPaths.WindowsRelativePath
+  IL_006D: IL_006d: call Veeam.Backup.TypedPaths.WindowsAbsolutePath Veeam.Backup.TypedPaths.WindowsAbsolutePath::Combine(Veeam.Backup.TypedPaths.WindowsRelativePath[])
+  IL_0072: IL_0072: ldloc.0
+  IL_0073: IL_0073: ldloca.s V_1
+  IL_0075: IL_0075: ldc.i4.1
+  IL_0076: IL_0076: newarr Veeam.Backup.TypedPaths.WindowsRelativePath
+  IL_007B: IL_007b: dup
+  IL_007C: IL_007c: ldc.i4.0
+  IL_007D: IL_007d: ldloc.s V_6
+  IL_007F: IL_007f: ldloc.2
+  IL_0080: IL_0080: call Veeam.Backup.TypedPaths.WindowsPathSegment Veeam.EndPoint.CBootExFilesLocator/CBootFilesCollector::RemoveSuffix(Veeam.Backup.TypedPaths.WindowsPathSegment,System.String)
+  IL_0085: IL_0085: call Veeam.Backup.TypedPaths.WindowsRelativePath Veeam.Backup.TypedPaths.WindowsPathSegment::op_Implicit(Veeam.Backup.TypedPaths.WindowsPathSegment)
+  IL_008A: IL_008a: stelem.any Veeam.Backup.TypedPaths.WindowsRelativePath
+  IL_008F: IL_008f: call Veeam.Backup.TypedPaths.WindowsRelativePath Veeam.Backup.TypedPaths.WindowsRelativePath::Combine(Veeam.Backup.TypedPaths.WindowsRelativePath[])
+  IL_0094: IL_0094: newobj System.Void Veeam.EndPoint.CBootFile::.ctor(Veeam.Backup.TypedPaths.WindowsAbsolutePath,Veeam.EndPoint.EBootFileTarget,Veeam.Backup.TypedPaths.WindowsRelativePath)
+  IL_0099: IL_0099: callvirt System.Void System.Collections.Generic.List`1<Veeam.EndPoint.CBootFile>::Add(!0)
+  IL_009E: IL_009e: ldloc.s V_5
+  IL_00A0: IL_00a0: ldc.i4.1
+  IL_00A1: IL_00a1: add
+  IL_00A2: IL_00a2: stloc.s V_5
+  IL_00A4: IL_00a4: ldloc.s V_5
+  IL_00A6: IL_00a6: ldloc.s V_4
+  IL_00A8: IL_00a8: ldlen
+  IL_00A9: IL_00a9: conv.i4
+  IL_00AA: IL_00aa: blt.s IL_0046
+  IL_00AC: IL_00ac: ret
+
+
+METHOD: System.Void Veeam.EndPoint.CBootExFilesLocator/CBootFilesCollector::CollectFile(Veeam.Backup.Common.COutputXmlData,System.Nullable`1<Veeam.Backup.TypedPaths.WindowsAbsolutePath>,Veeam.Backup.TypedPaths.WindowsAbsolutePath)
+  IL_0000: IL_0000: ldarga.s dir
+  IL_0002: IL_0002: ldc.i4.1
+  IL_0003: IL_0003: newarr Veeam.Backup.TypedPaths.WindowsRelativePath
+  IL_0008: IL_0008: dup
+  IL_0009: IL_0009: ldc.i4.0
+  IL_000A: IL_000a: ldarg.1
+  IL_000B: IL_000b: call Veeam.Backup.TypedPaths.WindowsPathSegment Veeam.EndPoint.CBootExFilesLocator/CBootFilesCollector::GetNameSegment(Veeam.Backup.Common.COutputXmlData)
+  IL_0010: IL_0010: call Veeam.Backup.TypedPaths.WindowsRelativePath Veeam.Backup.TypedPaths.WindowsPathSegment::op_Implicit(Veeam.Backup.TypedPaths.WindowsPathSegment)
+  IL_0015: IL_0015: stelem.any Veeam.Backup.TypedPaths.WindowsRelativePath
+  IL_001A: IL_001a: call Veeam.Backup.TypedPaths.WindowsAbsolutePath Veeam.Backup.TypedPaths.WindowsAbsolutePath::Combine(Veeam.Backup.TypedPaths.WindowsRelativePath[])
+  IL_001F: IL_001f: stloc.0
+  IL_0020: IL_0020: ldarg.1
+  IL_0021: IL_0021: ldstr "target"
+  IL_0026: IL_0026: call System.String Veeam.EndPoint.CBootExFilesLocator/CBootFilesCollector::GetRequiredAttribute(Veeam.Backup.Common.COutputXmlData,System.String)
+  IL_002B: IL_002b: call Veeam.EndPoint.EBootFileTarget Veeam.EndPoint.CBootExFilesLocator/CBootFilesCollector::ParseTarget(System.String)
+  IL_0030: IL_0030: stloc.1
+  IL_0031: IL_0031: ldarg.1
+  IL_0032: IL_0032: ldstr "optional"
+  IL_0037: IL_0037: ldc.i4.0
+  IL_0038: IL_0038: callvirt System.Boolean Veeam.Backup.Common.COutputXmlData::FindBool(System.String,System.Boolean)
+  IL_003D: IL_003d: stloc.2
+  IL_003E: IL_003e: ldarg.1
+  IL_003F: IL_003f: ldstr "fallback"
+  IL_0044: IL_0044: ldnull
+  IL_0045: IL_0045: callvirt System.String Veeam.Backup.Common.COutputXmlData::FindString(System.String,System.String)
+  IL_004A: IL_004a: stloc.s V_4
+  IL_004C: IL_004c: ldloc.s V_4
+  IL_004E: IL_004e: brtrue.s IL_005c
+  IL_0050: IL_0050: ldloca.s V_6
+  IL_0052: IL_0052: initobj System.Nullable`1<Veeam.Backup.TypedPaths.WindowsAbsolutePath>
+  IL_0058: IL_0058: ldloc.s V_6
+  IL_005A: IL_005a: br.s IL_006a
+  IL_005C: IL_005c: ldarg.0
+  IL_005D: IL_005d: ldloc.s V_4
+  IL_005F: IL_005f: ldarg.2
+  IL_0060: IL_0060: call Veeam.Backup.TypedPaths.WindowsAbsolutePath Veeam.EndPoint.CBootExFilesLocator/CBootFilesCollector::ResolveFallback(System.String,System.Nullable`1<Veeam.Backup.TypedPaths.WindowsAbsolutePath>)
+  IL_0065: IL_0065: newobj System.Void System.Nullable`1<Veeam.Backup.TypedPaths.WindowsAbsolutePath>::.ctor(!0)
+  IL_006A: IL_006a: stloc.3
+  IL_006B: IL_006b: ldloc.0
+  IL_006C: IL_006c: ldloc.3
+  IL_006D: IL_006d: call System.Nullable`1<Veeam.Backup.TypedPaths.WindowsAbsolutePath> Veeam.EndPoint.CBootExFilesLocator/CBootFilesCollector::FindSourcePath(Veeam.Backup.TypedPaths.WindowsAbsolutePath,System.Nullable`1<Veeam.Backup.TypedPaths.WindowsAbsolutePath>)
+  IL_0072: IL_0072: stloc.s V_6
+  IL_0074: IL_0074: ldloca.s V_6
+  IL_0076: IL_0076: call System.Boolean System.Nullable`1<Veeam.Backup.TypedPaths.WindowsAbsolutePath>::get_HasValue()
+  IL_007B: IL_007b: brfalse.s IL_00a0
+  IL_007D: IL_007d: ldloca.s V_6
+  IL_007F: IL_007f: call !0 System.Nullable`1<Veeam.Backup.TypedPaths.WindowsAbsolutePath>::GetValueOrDefault()
+  IL_0084: IL_0084: stloc.s V_5
+  IL_0086: IL_0086: ldarg.0
+  IL_0087: IL_0087: call System.Collections.Generic.List`1<Veeam.EndPoint.CBootFile> Veeam.EndPoint.CBootExFilesLocator/CBootFilesCollector::get_BootFiles()
+  IL_008C: IL_008c: ldloc.s V_5
+  IL_008E: IL_008e: ldloc.1
+  IL_008F: IL_008f: ldarg.1
+  IL_0090: IL_0090: call Veeam.Backup.TypedPaths.WindowsRelativePath Veeam.EndPoint.CBootExFilesLocator/CBootFilesCollector::GetTargetRelativePath(Veeam.Backup.Common.COutputXmlData)
+  IL_0095: IL_0095: newobj System.Void Veeam.EndPoint.CBootFile::.ctor(Veeam.Backup.TypedPaths.WindowsAbsolutePath,Veeam.EndPoint.EBootFileTarget,Veeam.Backup.TypedPaths.WindowsRelativePath)
+  IL_009A: IL_009a: callvirt System.Void System.Collections.Generic.List`1<Veeam.EndPoint.CBootFile>::Add(!0)
+  IL_009F: IL_009f: ret
+  IL_00A0: IL_00a0: ldloc.2
+  IL_00A1: IL_00a1: brtrue.s IL_00b0
+  IL_00A3: IL_00a3: ldarg.0
+  IL_00A4: IL_00a4: ldloc.0
+  IL_00A5: IL_00a5: ldloc.3
+  IL_00A6: IL_00a6: call System.String Veeam.EndPoint.CBootExFilesLocator/CBootFilesCollector::GetMissingFileName(Veeam.Backup.TypedPaths.WindowsAbsolutePath,System.Nullable`1<Veeam.Backup.TypedPaths.WindowsAbsolutePath>)
+  IL_00AB: IL_00ab: call System.Void Veeam.EndPoint.CBootExFilesLocator/CBootFilesCollector::AddMissing(System.String)
+  IL_00B0: IL_00b0: ret
+
+
+METHOD: System.Boolean Veeam.EndPoint.CBootExFilesLocator/CBootFilesCollector::IsApplicable(Veeam.Backup.Common.COutputXmlData)
+  IL_0000: IL_0000: ldarg.0
+  IL_0001: IL_0001: ldarg.1
+  IL_0002: IL_0002: ldstr "when"
+  IL_0007: IL_0007: ldnull
+  IL_0008: IL_0008: callvirt System.String Veeam.Backup.Common.COutputXmlData::FindString(System.String,System.String)
+  IL_000D: IL_000d: call System.Boolean Veeam.EndPoint.CBootExFilesLocator/CBootFilesCollector::IsBootPromptApplicable(System.String)
+  IL_0012: IL_0012: brfalse.s IL_0026
+  IL_0014: IL_0014: ldarg.1
+  IL_0015: IL_0015: ldstr "arch"
+  IL_001A: IL_001a: ldnull
+  IL_001B: IL_001b: callvirt System.String Veeam.Backup.Common.COutputXmlData::FindString(System.String,System.String)
+  IL_0020: IL_0020: call System.Boolean Veeam.EndPoint.CBootExFilesLocator/CBootFilesCollector::IsArchitectureApplicable(System.String)
+  IL_0025: IL_0025: ret
+  IL_0026: IL_0026: ldc.i4.0
+  IL_0027: IL_0027: ret
+
+
+METHOD: System.Boolean Veeam.EndPoint.CBootExFilesLocator/CBootFilesCollector::IsBootPromptApplicable(System.String)
+  IL_0000: IL_0000: ldarg.1
+  IL_0001: IL_0001: brfalse.s IL_001f
+  IL_0003: IL_0003: ldarg.1
+  IL_0004: IL_0004: ldstr "BootPrompt"
+  IL_0009: IL_0009: call System.Boolean System.String::op_Equality(System.String,System.String)
+  IL_000E: IL_000e: brtrue.s IL_0023
+  IL_0010: IL_0010: ldarg.1
+  IL_0011: IL_0011: ldstr "NoBootPrompt"
+  IL_0016: IL_0016: call System.Boolean System.String::op_Equality(System.String,System.String)
+  IL_001B: IL_001b: brtrue.s IL_002f
+  IL_001D: IL_001d: br.s IL_0038
+  IL_001F: IL_001f: ldc.i4.1
+  IL_0020: IL_0020: stloc.0
+  IL_0021: IL_0021: br.s IL_004e
+  IL_0023: IL_0023: ldarg.0
+  IL_0024: IL_0024: ldfld System.Boolean Veeam.EndPoint.CBootExFilesLocator/CBootFilesCollector::_noBootPrompt
+  IL_0029: IL_0029: ldc.i4.0
+  IL_002A: IL_002a: ceq
+  IL_002C: IL_002c: stloc.0
+  IL_002D: IL_002d: br.s IL_004e
+  IL_002F: IL_002f: ldarg.0
+  IL_0030: IL_0030: ldfld System.Boolean Veeam.EndPoint.CBootExFilesLocator/CBootFilesCollector::_noBootPrompt
+  IL_0035: IL_0035: stloc.0
+  IL_0036: IL_0036: br.s IL_004e
+  IL_0038: IL_0038: ldstr "Unknown boot prompt condition '"
+  IL_003D: IL_003d: ldarg.1
+  IL_003E: IL_003e: ldstr "'"
+  IL_0043: IL_0043: call System.String System.String::Concat(System.String,System.String,System.String)
+  IL_0048: IL_0048: newobj System.Void System.InvalidOperationException::.ctor(System.String)
+  IL_004D: IL_004d: throw
+  IL_004E: IL_004e: ldloc.0
+  IL_004F: IL_004f: ret
+
+
+METHOD: System.Boolean Veeam.EndPoint.CBootExFilesLocator/CBootFilesCollector::IsArchitectureApplicable(System.String)
+  IL_0000: IL_0000: ldarg.0
+  IL_0001: IL_0001: brfalse.s IL_001f
+  IL_0003: IL_0003: ldarg.0
+  IL_0004: IL_0004: ldstr "x64"
+  IL_0009: IL_0009: call System.Boolean System.String::op_Equality(System.String,System.String)
+  IL_000E: IL_000e: brtrue.s IL_0023
+  IL_0010: IL_0010: ldarg.0
+  IL_0011: IL_0011: ldstr "x86"
+  IL_0016: IL_0016: call System.Boolean System.String::op_Equality(System.String,System.String)
+  IL_001B: IL_001b: brtrue.s IL_002b
+  IL_001D: IL_001d: br.s IL_0036
+  IL_001F: IL_001f: ldc.i4.1
+  IL_0020: IL_0020: stloc.0
+  IL_0021: IL_0021: br.s IL_004c
+  IL_0023: IL_0023: call System.Boolean System.Environment::get_Is64BitOperatingSystem()
+  IL_0028: IL_0028: stloc.0
+  IL_0029: IL_0029: br.s IL_004c
+  IL_002B: IL_002b: call System.Boolean System.Environment::get_Is64BitOperatingSystem()
+  IL_0030: IL_0030: ldc.i4.0
+  IL_0031: IL_0031: ceq
+  IL_0033: IL_0033: stloc.0
+  IL_0034: IL_0034: br.s IL_004c
+  IL_0036: IL_0036: ldstr "Unknown architecture '"
+  IL_003B: IL_003b: ldarg.0
+  IL_003C: IL_003c: ldstr "'"
+  IL_0041: IL_0041: call System.String System.String::Concat(System.String,System.String,System.String)
+  IL_0046: IL_0046: newobj System.Void System.InvalidOperationException::.ctor(System.String)
+  IL_004B: IL_004b: throw
+  IL_004C: IL_004c: ldloc.0
+  IL_004D: IL_004d: ret
+
+
+METHOD: Veeam.Backup.TypedPaths.WindowsAbsolutePath Veeam.EndPoint.CBootExFilesLocator/CBootFilesCollector::GetRoot(System.String)
+  IL_0000: IL_0000: ldarg.0
+  IL_0001: IL_0001: ldfld System.Collections.Generic.IReadOnlyDictionary`2<System.String,Veeam.Backup.TypedPaths.WindowsAbsolutePath> Veeam.EndPoint.CBootExFilesLocator/CBootFilesCollector::_roots
+  IL_0006: IL_0006: ldarg.1
+  IL_0007: IL_0007: ldloca.s V_0
+  IL_0009: IL_0009: callvirt System.Boolean System.Collections.Generic.IReadOnlyDictionary`2<System.String,Veeam.Backup.TypedPaths.WindowsAbsolutePath>::TryGetValue(!0,!1&)
+  IL_000E: IL_000e: brtrue.s IL_0026
+  IL_0010: IL_0010: ldstr "Unknown boot files root '"
+  IL_0015: IL_0015: ldarg.1
+  IL_0016: IL_0016: ldstr "'"
+  IL_001B: IL_001b: call System.String System.String::Concat(System.String,System.String,System.String)
+  IL_0020: IL_0020: newobj System.Void System.InvalidOperationException::.ctor(System.String)
+  IL_0025: IL_0025: throw
+  IL_0026: IL_0026: ldloc.0
+  IL_0027: IL_0027: ret
+
+
+METHOD: Veeam.Backup.TypedPaths.WindowsAbsolutePath Veeam.EndPoint.CBootExFilesLocator/CBootFilesCollector::ResolveFallback(System.String,System.Nullable`1<Veeam.Backup.TypedPaths.WindowsAbsolutePath>)
+  IL_0000: IL_0000: ldarg.1
+  IL_0001: IL_0001: ldc.i4.s 58
+  IL_0003: IL_0003: callvirt System.Int32 System.String::IndexOf(System.Char)
+  IL_0008: IL_0008: stloc.0
+  IL_0009: IL_0009: ldloc.0
+  IL_000A: IL_000a: ldc.i4.0
+  IL_000B: IL_000b: bge.s IL_002f
+  IL_000D: IL_000d: ldarg.2
+  IL_000E: IL_000e: call Veeam.Backup.TypedPaths.WindowsAbsolutePath Veeam.EndPoint.CBootExFilesLocator/CBootFilesCollector::RequireRoot(System.Nullable`1<Veeam.Backup.TypedPaths.WindowsAbsolutePath>)
+  IL_0013: IL_0013: stloc.2
+  IL_0014: IL_0014: ldloca.s V_2
+  IL_0016: IL_0016: ldc.i4.1
+  IL_0017: IL_0017: newarr Veeam.Backup.TypedPaths.WindowsRelativePath
+  IL_001C: IL_001c: dup
+  IL_001D: IL_001d: ldc.i4.0
+  IL_001E: IL_001e: ldarg.1
+  IL_001F: IL_001f: call Veeam.Backup.TypedPaths.WindowsRelativePath Veeam.Backup.TypedPaths.WindowsRelativePath::Create(System.String)
+  IL_0024: IL_0024: stelem.any Veeam.Backup.TypedPaths.WindowsRelativePath
+  IL_0029: IL_0029: call Veeam.Backup.TypedPaths.WindowsAbsolutePath Veeam.Backup.TypedPaths.WindowsAbsolutePath::Combine(Veeam.Backup.TypedPaths.WindowsRelativePath[])
+  IL_002E: IL_002e: ret
+  IL_002F: IL_002f: ldarg.0
+  IL_0030: IL_0030: ldarg.1
+  IL_0031: IL_0031: ldc.i4.0
+  IL_0032: IL_0032: ldloc.0
+  IL_0033: IL_0033: callvirt System.String System.String::Substring(System.Int32,System.Int32)
+  IL_0038: IL_0038: call Veeam.Backup.TypedPaths.WindowsAbsolutePath Veeam.EndPoint.CBootExFilesLocator/CBootFilesCollector::GetRoot(System.String)
+  IL_003D: IL_003d: stloc.1
+  IL_003E: IL_003e: ldloca.s V_1
+  IL_0040: IL_0040: ldc.i4.1
+  IL_0041: IL_0041: newarr Veeam.Backup.TypedPaths.WindowsRelativePath
+  IL_0046: IL_0046: dup
+  IL_0047: IL_0047: ldc.i4.0
+  IL_0048: IL_0048: ldarg.1
+  IL_0049: IL_0049: ldloc.0
+  IL_004A: IL_004a: ldc.i4.1
+  IL_004B: IL_004b: add
+  IL_004C: IL_004c: callvirt System.String System.String::Substring(System.Int32)
+  IL_0051: IL_0051: call Veeam.Backup.TypedPaths.WindowsRelativePath Veeam.Backup.TypedPaths.WindowsRelativePath::Create(System.String)
+  IL_0056: IL_0056: stelem.any Veeam.Backup.TypedPaths.WindowsRelativePath
+  IL_005B: IL_005b: call Veeam.Backup.TypedPaths.WindowsAbsolutePath Veeam.Backup.TypedPaths.WindowsAbsolutePath::Combine(Veeam.Backup.TypedPaths.WindowsRelativePath[])
+  IL_0060: IL_0060: ret
+
+
+METHOD: System.Void Veeam.EndPoint.CBootExFilesLocator/CBootFilesCollector::AddMissing(System.String)
+  IL_0000: IL_0000: ldarg.0
+  IL_0001: IL_0001: call System.Collections.Generic.List`1<System.String> Veeam.EndPoint.CBootExFilesLocator/CBootFilesCollector::get_MissingFiles()
+  IL_0006: IL_0006: ldarg.1
+  IL_0007: IL_0007: call System.StringComparer System.StringComparer::get_OrdinalIgnoreCase()
+  IL_000C: IL_000c: call System.Boolean System.Linq.Enumerable::Contains<System.String>(System.Collections.Generic.IEnumerable`1<!!0>,!!0,System.Collections.Generic.IEqualityComparer`1<!!0>)
+  IL_0011: IL_0011: brtrue.s IL_001f
+  IL_0013: IL_0013: ldarg.0
+  IL_0014: IL_0014: call System.Collections.Generic.List`1<System.String> Veeam.EndPoint.CBootExFilesLocator/CBootFilesCollector::get_MissingFiles()
+  IL_0019: IL_0019: ldarg.1
+  IL_001A: IL_001a: callvirt System.Void System.Collections.Generic.List`1<System.String>::Add(!0)
+  IL_001F: IL_001f: ret
+
+
+METHOD: System.Nullable`1<Veeam.Backup.TypedPaths.WindowsAbsolutePath> Veeam.EndPoint.CBootExFilesLocator/CBootFilesCollector::FindSourcePath(Veeam.Backup.TypedPaths.WindowsAbsolutePath,System.Nullable`1<Veeam.Backup.TypedPaths.WindowsAbsolutePath>)
+  IL_0000: IL_0000: ldarga.s sourcePath
+  IL_0002: IL_0002: call System.String Veeam.Backup.TypedPaths.WindowsAbsolutePath::get_Value()
+  IL_0007: IL_0007: call System.Boolean Veeam.Backup.Common.LongPathFile::Exists(System.String)
+  IL_000C: IL_000c: brfalse.s IL_0015
+  IL_000E: IL_000e: ldarg.0
+  IL_000F: IL_000f: newobj System.Void System.Nullable`1<Veeam.Backup.TypedPaths.WindowsAbsolutePath>::.ctor(!0)
+  IL_0014: IL_0014: ret
+  IL_0015: IL_0015: ldarga.s fallbackSourcePath
+  IL_0017: IL_0017: call System.Boolean System.Nullable`1<Veeam.Backup.TypedPaths.WindowsAbsolutePath>::get_HasValue()
+  IL_001C: IL_001c: brfalse.s IL_0034
+  IL_001E: IL_001e: ldarga.s fallbackSourcePath
+  IL_0020: IL_0020: call !0 System.Nullable`1<Veeam.Backup.TypedPaths.WindowsAbsolutePath>::GetValueOrDefault()
+  IL_0025: IL_0025: stloc.0
+  IL_0026: IL_0026: ldloca.s V_0
+  IL_0028: IL_0028: call System.String Veeam.Backup.TypedPaths.WindowsAbsolutePath::get_Value()
+  IL_002D: IL_002d: call System.Boolean Veeam.Backup.Common.LongPathFile::Exists(System.String)
+  IL_0032: IL_0032: brtrue.s IL_003e
+  IL_0034: IL_0034: ldloca.s V_1
+  IL_0036: IL_0036: initobj System.Nullable`1<Veeam.Backup.TypedPaths.WindowsAbsolutePath>
+  IL_003C: IL_003c: ldloc.1
+  IL_003D: IL_003d: ret
+  IL_003E: IL_003e: ldsfld Veeam.Backup.Common.LogScope Veeam.EndPoint.CBootExFilesLocator::_log
+  IL_0043: IL_0043: ldstr "{0} is missing, {1} is used instead"
+  IL_0048: IL_0048: ldc.i4.2
+  IL_0049: IL_0049: newarr System.Object
+  IL_004E: IL_004e: dup
+  IL_004F: IL_004f: ldc.i4.0
+  IL_0050: IL_0050: ldarga.s sourcePath
+  IL_0052: IL_0052: call System.String Veeam.Backup.TypedPaths.WindowsAbsolutePath::get_Value()
+  IL_0057: IL_0057: stelem.ref
+  IL_0058: IL_0058: dup
+  IL_0059: IL_0059: ldc.i4.1
+  IL_005A: IL_005a: ldloca.s V_0
+  IL_005C: IL_005c: call System.String Veeam.Backup.TypedPaths.WindowsAbsolutePath::get_Value()
+  IL_0061: IL_0061: stelem.ref
+  IL_0062: IL_0062: callvirt System.Void Veeam.Backup.Common.LogScope::Warning(System.String,System.Object[])
+  IL_0067: IL_0067: ldloc.0
+  IL_0068: IL_0068: newobj System.Void System.Nullable`1<Veeam.Backup.TypedPaths.WindowsAbsolutePath>::.ctor(!0)
+  IL_006D: IL_006d: ret
+
+
+METHOD: System.String Veeam.EndPoint.CBootExFilesLocator/CBootFilesCollector::GetMissingFileName(Veeam.Backup.TypedPaths.WindowsAbsolutePath,System.Nullable`1<Veeam.Backup.TypedPaths.WindowsAbsolutePath>)
+  IL_0000: IL_0000: ldarga.s fallbackSourcePath
+  IL_0002: IL_0002: call System.Boolean System.Nullable`1<Veeam.Backup.TypedPaths.WindowsAbsolutePath>::get_HasValue()
+  IL_0007: IL_0007: brfalse.s IL_0013
+  IL_0009: IL_0009: ldarga.s fallbackSourcePath
+  IL_000B: IL_000b: call !0 System.Nullable`1<Veeam.Backup.TypedPaths.WindowsAbsolutePath>::GetValueOrDefault()
+  IL_0010: IL_0010: stloc.0
+  IL_0011: IL_0011: br.s IL_001b
+  IL_0013: IL_0013: ldarga.s sourcePath
+  IL_0015: IL_0015: call System.String Veeam.Backup.TypedPaths.WindowsAbsolutePath::get_Value()
+  IL_001A: IL_001a: ret
+  IL_001B: IL_001b: ldarga.s sourcePath
+  IL_001D: IL_001d: call System.String Veeam.Backup.TypedPaths.WindowsAbsolutePath::get_Value()
+  IL_0022: IL_0022: ldstr " (or "
+  IL_0027: IL_0027: ldloca.s V_0
+  IL_0029: IL_0029: call System.String Veeam.Backup.TypedPaths.WindowsAbsolutePath::get_Value()
+  IL_002E: IL_002e: ldstr ")"
+  IL_0033: IL_0033: call System.String System.String::Concat(System.String,System.String,System.String,System.String)
+  IL_0038: IL_0038: ret
+
+
+METHOD: Veeam.Backup.TypedPaths.WindowsPathSegment[] Veeam.EndPoint.CBootExFilesLocator/CBootFilesCollector::GetFileNames(Veeam.Backup.TypedPaths.WindowsAbsolutePath)
+  IL_0000: IL_0000: ldarga.s dir
+  IL_0002: IL_0002: call System.String Veeam.Backup.TypedPaths.WindowsAbsolutePath::get_Value()
+  IL_0007: IL_0007: call System.Boolean Veeam.Backup.Common.LongPathDirectory::Exists(System.String)
+  IL_000C: IL_000c: brtrue.s IL_0014
+  IL_000E: IL_000e: call !!0[] System.Array::Empty<Veeam.Backup.TypedPaths.WindowsPathSegment>()
+  IL_0013: IL_0013: ret
+  IL_0014: IL_0014: ldarga.s dir
+  IL_0016: IL_0016: call System.String Veeam.Backup.TypedPaths.WindowsAbsolutePath::get_Value()
+  IL_001B: IL_001b: call System.Collections.Generic.IEnumerable`1<Veeam.Backup.Common.CFileSystemEnumerationResult> Veeam.Backup.Common.LongPathDirectory::EnumerateFiles(System.String)
+  IL_0020: IL_0020: ldsfld System.Func`2<Veeam.Backup.Common.CFileSystemEnumerationResult,System.String> Veeam.EndPoint.CBootExFilesLocator/CBootFilesCollector/<>c::<>9__21_0
+  IL_0025: IL_0025: dup
+  IL_0026: IL_0026: brtrue.s IL_003f
+  IL_0028: IL_0028: pop
+  IL_0029: IL_0029: ldsfld Veeam.EndPoint.CBootExFilesLocator/CBootFilesCollector/<>c Veeam.EndPoint.CBootExFilesLocator/CBootFilesCollector/<>c::<>9
+  IL_002E: IL_002e: ldftn System.String Veeam.EndPoint.CBootExFilesLocator/CBootFilesCollector/<>c::<GetFileNames>b__21_0(Veeam.Backup.Common.CFileSystemEnumerationResult)
+  IL_0034: IL_0034: newobj System.Void System.Func`2<Veeam.Backup.Common.CFileSystemEnumerationResult,System.String>::.ctor(System.Object,System.IntPtr)
+  IL_0039: IL_0039: dup
+  IL_003A: IL_003a: stsfld System.Func`2<Veeam.Backup.Common.CFileSystemEnumerationResult,System.String> Veeam.EndPoint.CBootExFilesLocator/CBootFilesCollector/<>c::<>9__21_0
+  IL_003F: IL_003f: call System.Collections.Generic.IEnumerable`1<!!1> System.Linq.Enumerable::Select<Veeam.Backup.Common.CFileSystemEnumerationResult,System.String>(System.Collections.Generic.IEnumerable`1<!!0>,System.Func`2<!!0,!!1>)
+  IL_0044: IL_0044: call System.StringComparer System.StringComparer::get_OrdinalIgnoreCase()
+  IL_0049: IL_0049: call System.Linq.IOrderedEnumerable`1<!!0> System.Linq.Enumerable::Order<System.String>(System.Collections.Generic.IEnumerable`1<!!0>,System.Collections.Generic.IComparer`1<!!0>)
+  IL_004E: IL_004e: ldsfld System.Func`2<System.String,Veeam.Backup.TypedPaths.WindowsPathSegment> Veeam.EndPoint.CBootExFilesLocator/CBootFilesCollector/<>O::<0>__Create
+  IL_0053: IL_0053: dup
+  IL_0054: IL_0054: brtrue.s IL_0069
+  IL_0056: IL_0056: pop
+  IL_0057: IL_0057: ldnull
+  IL_0058: IL_0058: ldftn Veeam.Backup.TypedPaths.WindowsPathSegment Veeam.Backup.TypedPaths.WindowsPathSegment::Create(System.String)
+  IL_005E: IL_005e: newobj System.Void System.Func`2<System.String,Veeam.Backup.TypedPaths.WindowsPathSegment>::.ctor(System.Object,System.IntPtr)
+  IL_0063: IL_0063: dup
+  IL_0064: IL_0064: stsfld System.Func`2<System.String,Veeam.Backup.TypedPaths.WindowsPathSegment> Veeam.EndPoint.CBootExFilesLocator/CBootFilesCollector/<>O::<0>__Create
+  IL_0069: IL_0069: call System.Collections.Generic.IEnumerable`1<!!1> System.Linq.Enumerable::Select<System.String,Veeam.Backup.TypedPaths.WindowsPathSegment>(System.Collections.Generic.IEnumerable`1<!!0>,System.Func`2<!!0,!!1>)
+  IL_006E: IL_006e: call !!0[] System.Linq.Enumerable::ToArray<Veeam.Backup.TypedPaths.WindowsPathSegment>(System.Collections.Generic.IEnumerable`1<!!0>)
+  IL_0073: IL_0073: ret
+
+
+METHOD: Veeam.Backup.TypedPaths.WindowsPathSegment Veeam.EndPoint.CBootExFilesLocator/CBootFilesCollector::RemoveSuffix(Veeam.Backup.TypedPaths.WindowsPathSegment,System.String)
+  IL_0000: IL_0000: ldarga.s fileName
+  IL_0002: IL_0002: call System.String Veeam.Backup.TypedPaths.WindowsPathSegment::GetNameWithoutExtension()
+  IL_0007: IL_0007: stloc.0
+  IL_0008: IL_0008: ldarg.1
+  IL_0009: IL_0009: call System.Boolean System.String::IsNullOrEmpty(System.String)
+  IL_000E: IL_000e: brtrue.s IL_001a
+  IL_0010: IL_0010: ldloc.0
+  IL_0011: IL_0011: ldarg.1
+  IL_0012: IL_0012: ldc.i4.5
+  IL_0013: IL_0013: callvirt System.Boolean System.String::EndsWith(System.String,System.StringComparison)
+  IL_0018: IL_0018: brtrue.s IL_001c
+  IL_001A: IL_001a: ldarg.0
+  IL_001B: IL_001b: ret
+  IL_001C: IL_001c: ldloc.0
+  IL_001D: IL_001d: stloc.1
+  IL_001E: IL_001e: ldarg.1
+  IL_001F: IL_001f: callvirt System.Int32 System.String::get_Length()
+  IL_0024: IL_0024: stloc.2
+  IL_0025: IL_0025: ldloc.1
+  IL_0026: IL_0026: ldc.i4.0
+  IL_0027: IL_0027: ldloc.1
+  IL_0028: IL_0028: callvirt System.Int32 System.String::get_Length()
+  IL_002D: IL_002d: ldloc.2
+  IL_002E: IL_002e: sub
+  IL_002F: IL_002f: callvirt System.String System.String::Substring(System.Int32,System.Int32)
+  IL_0034: IL_0034: ldarga.s fileName
+  IL_0036: IL_0036: call System.String Veeam.Backup.TypedPaths.WindowsPathSegment::GetExtension()
+  IL_003B: IL_003b: call System.String System.String::Concat(System.String,System.String)
+  IL_0040: IL_0040: call Veeam.Backup.TypedPaths.WindowsPathSegment Veeam.Backup.TypedPaths.WindowsPathSegment::Create(System.String)
+  IL_0045: IL_0045: ret
+
+
+METHOD: Veeam.EndPoint.EBootFileTarget Veeam.EndPoint.CBootExFilesLocator/CBootFilesCollector::ParseTarget(System.String)
+  IL_0000: IL_0000: ldarg.0
+  IL_0001: IL_0001: ldc.i4.4
+  IL_0002: IL_0002: call System.Nullable`1<!0> Veeam.Backup.Common.EnumCache`1<Veeam.EndPoint.EBootFileTarget>::TryParse(System.String,System.StringComparison)
+  IL_0007: IL_0007: stloc.0
+  IL_0008: IL_0008: ldloca.s V_0
+  IL_000A: IL_000a: call System.Boolean System.Nullable`1<Veeam.EndPoint.EBootFileTarget>::get_HasValue()
+  IL_000F: IL_000f: brtrue.s IL_0027
+  IL_0011: IL_0011: ldstr "Unknown boot file target '"
+  IL_0016: IL_0016: ldarg.0
+  IL_0017: IL_0017: ldstr "'"
+  IL_001C: IL_001c: call System.String System.String::Concat(System.String,System.String,System.String)
+  IL_0021: IL_0021: newobj System.Void System.InvalidOperationException::.ctor(System.String)
+  IL_0026: IL_0026: throw
+  IL_0027: IL_0027: ldloca.s V_0
+  IL_0029: IL_0029: call !0 System.Nullable`1<Veeam.EndPoint.EBootFileTarget>::GetValueOrDefault()
+  IL_002E: IL_002e: ret
+
+
+METHOD: Veeam.Backup.TypedPaths.WindowsPathSegment Veeam.EndPoint.CBootExFilesLocator/CBootFilesCollector::GetNameSegment(Veeam.Backup.Common.COutputXmlData)
+  IL_0000: IL_0000: ldarg.0
+  IL_0001: IL_0001: ldstr "name"
+  IL_0006: IL_0006: call System.String Veeam.EndPoint.CBootExFilesLocator/CBootFilesCollector::GetRequiredAttribute(Veeam.Backup.Common.COutputXmlData,System.String)
+  IL_000B: IL_000b: call Veeam.Backup.TypedPaths.WindowsPathSegment Veeam.Backup.TypedPaths.WindowsPathSegment::Create(System.String)
+  IL_0010: IL_0010: ret
+
+
+METHOD: Veeam.Backup.TypedPaths.WindowsRelativePath Veeam.EndPoint.CBootExFilesLocator/CBootFilesCollector::GetTargetRelativePath(Veeam.Backup.Common.COutputXmlData)
+  IL_0000: IL_0000: ldarg.0
+  IL_0001: IL_0001: ldstr "targetName"
+  IL_0006: IL_0006: ldnull
+  IL_0007: IL_0007: callvirt System.String Veeam.Backup.Common.COutputXmlData::FindString(System.String,System.String)
+  IL_000C: IL_000c: dup
+  IL_000D: IL_000d: brtrue.s IL_001b
+  IL_000F: IL_000f: pop
+  IL_0010: IL_0010: ldarg.0
+  IL_0011: IL_0011: ldstr "name"
+  IL_0016: IL_0016: call System.String Veeam.EndPoint.CBootExFilesLocator/CBootFilesCollector::GetRequiredAttribute(Veeam.Backup.Common.COutputXmlData,System.String)
+  IL_001B: IL_001b: call Veeam.Backup.TypedPaths.WindowsRelativePath Veeam.Backup.TypedPaths.WindowsRelativePath::Create(System.String)
+  IL_0020: IL_0020: ret
+
+
+METHOD: System.String Veeam.EndPoint.CBootExFilesLocator/CBootFilesCollector::GetRequiredAttribute(Veeam.Backup.Common.COutputXmlData,System.String)
+  IL_0000: IL_0000: ldarg.0
+  IL_0001: IL_0001: ldarg.1
+  IL_0002: IL_0002: ldnull
+  IL_0003: IL_0003: callvirt System.String Veeam.Backup.Common.COutputXmlData::FindString(System.String,System.String)
+  IL_0008: IL_0008: dup
+  IL_0009: IL_0009: brtrue.s IL_0061
+  IL_000B: IL_000b: pop
+  IL_000C: IL_000c: ldloca.s V_0
+  IL_000E: IL_000e: ldc.i4.s 22
+  IL_0010: IL_0010: ldc.i4.2
+  IL_0011: IL_0011: call System.Void System.Runtime.CompilerServices.DefaultInterpolatedStringHandler::.ctor(System.Int32,System.Int32)
+  IL_0016: IL_0016: ldloca.s V_0
+  IL_0018: IL_0018: ldstr "<"
+  IL_001D: IL_001d: call System.Void System.Runtime.CompilerServices.DefaultInterpolatedStringHandler::AppendLiteral(System.String)
+  IL_0022: IL_0022: ldloca.s V_0
+  IL_0024: IL_0024: ldarg.0
+  IL_0025: IL_0025: ldfld System.Xml.XmlElement Veeam.Backup.Common.COutputXmlData::Root
+  IL_002A: IL_002a: callvirt System.String System.Xml.XmlNode::get_Name()
+  IL_002F: IL_002f: call System.Void System.Runtime.CompilerServices.DefaultInterpolatedStringHandler::AppendFormatted(System.String)
+  IL_0034: IL_0034: ldloca.s V_0
+  IL_0036: IL_0036: ldstr "> has no '"
+  IL_003B: IL_003b: call System.Void System.Runtime.CompilerServices.DefaultInterpolatedStringHandler::AppendLiteral(System.String)
+  IL_0040: IL_0040: ldloca.s V_0
+  IL_0042: IL_0042: ldarg.1
+  IL_0043: IL_0043: call System.Void System.Runtime.CompilerServices.DefaultInterpolatedStringHandler::AppendFormatted(System.String)
+  IL_0048: IL_0048: ldloca.s V_0
+  IL_004A: IL_004a: ldstr "' attribute"
+  IL_004F: IL_004f: call System.Void System.Runtime.CompilerServices.DefaultInterpolatedStringHandler::AppendLiteral(System.String)
+  IL_0054: IL_0054: ldloca.s V_0
+  IL_0056: IL_0056: call System.String System.Runtime.CompilerServices.DefaultInterpolatedStringHandler::ToStringAndClear()
+  IL_005B: IL_005b: newobj System.Void System.InvalidOperationException::.ctor(System.String)
+  IL_0060: IL_0060: throw
+  IL_0061: IL_0061: ret
+
+
+METHOD: Veeam.Backup.TypedPaths.WindowsAbsolutePath Veeam.EndPoint.CBootExFilesLocator/CBootFilesCollector::RequireDir(Veeam.Backup.Common.COutputXmlData,System.Nullable`1<Veeam.Backup.TypedPaths.WindowsAbsolutePath>)
+  IL_0000: IL_0000: ldarg.1
+  IL_0001: IL_0001: stloc.0
+  IL_0002: IL_0002: ldloca.s V_0
+  IL_0004: IL_0004: call System.Boolean System.Nullable`1<Veeam.Backup.TypedPaths.WindowsAbsolutePath>::get_HasValue()
+  IL_0009: IL_0009: brtrue.s IL_002b
+  IL_000B: IL_000b: ldstr "<"
+  IL_0010: IL_0010: ldarg.0
+  IL_0011: IL_0011: ldfld System.Xml.XmlElement Veeam.Backup.Common.COutputXmlData::Root
+  IL_0016: IL_0016: callvirt System.String System.Xml.XmlNode::get_Name()
+  IL_001B: IL_001b: ldstr "> is outside of a <Root>"
+  IL_0020: IL_0020: call System.String System.String::Concat(System.String,System.String,System.String)
+  IL_0025: IL_0025: newobj System.Void System.InvalidOperationException::.ctor(System.String)
+  IL_002A: IL_002a: throw
+  IL_002B: IL_002b: ldloca.s V_0
+  IL_002D: IL_002d: call !0 System.Nullable`1<Veeam.Backup.TypedPaths.WindowsAbsolutePath>::GetValueOrDefault()
+  IL_0032: IL_0032: ret
+
+
+METHOD: Veeam.Backup.TypedPaths.WindowsAbsolutePath Veeam.EndPoint.CBootExFilesLocator/CBootFilesCollector::RequireRoot(System.Nullable`1<Veeam.Backup.TypedPaths.WindowsAbsolutePath>)
+  IL_0000: IL_0000: ldarg.0
+  IL_0001: IL_0001: stloc.0
+  IL_0002: IL_0002: ldloca.s V_0
+  IL_0004: IL_0004: call System.Boolean System.Nullable`1<Veeam.Backup.TypedPaths.WindowsAbsolutePath>::get_HasValue()
+  IL_0009: IL_0009: brtrue.s IL_0016
+  IL_000B: IL_000b: ldstr "A fallback without a root name is outside of a <Root>"
+  IL_0010: IL_0010: newobj System.Void System.InvalidOperationException::.ctor(System.String)
+  IL_0015: IL_0015: throw
+  IL_0016: IL_0016: ldloca.s V_0
+  IL_0018: IL_0018: call !0 System.Nullable`1<Veeam.Backup.TypedPaths.WindowsAbsolutePath>::GetValueOrDefault()
+  IL_001D: IL_001d: ret
+
+
+
+All collector-related definitions and references: 1
+TypeDefinition | Veeam.EndPoint.Core | Veeam.EndPoint.CBootExFilesLocator/CBootFilesCollector | C:\Program Files\Veeam\Endpoint Backup\Veeam.EndPoint.Core.dll
+
+=== SKIPPED FILES ===
+CInterop.VeeamCrypto.dll | native or invalid PE
+CInterop.VeeamLicense.dll | native or invalid PE
+CInterop.VeeamProxyClient.dll | native or invalid PE
+concrt140.dll | native or invalid PE
+e_sqlite3.dll | native or invalid PE
+Google.Apis.Auth.dll | AssemblyResolutionException: Failed to resolve assembly: 'Google.Apis.Core, Version=1.75.0.0, Culture=neutral, PublicKeyToken=4b01fa6e34db77ab'
+Google.Apis.Gmail.v1.dll | AssemblyResolutionException: Failed to resolve assembly: 'Google.Apis.Core, Version=1.75.0.0, Culture=neutral, PublicKeyToken=4b01fa6e34db77ab'
+Google.Apis.Oauth2.v2.dll | AssemblyResolutionException: Failed to resolve assembly: 'Google.Apis.Core, Version=1.74.0.0, Culture=neutral, PublicKeyToken=4b01fa6e34db77ab'
+Grpc.AspNetCore.Server.dll | AssemblyResolutionException: Failed to resolve assembly: 'Microsoft.Extensions.Logging.Abstractions, Version=10.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60'
+Grpc.Net.Client.dll | AssemblyResolutionException: Failed to resolve assembly: 'Microsoft.Extensions.Logging.Abstractions, Version=8.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60'
+Microsoft.AspNetCore.Authorization.dll | AssemblyResolutionException: Failed to resolve assembly: 'Microsoft.Extensions.Logging.Abstractions, Version=10.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60'
+Microsoft.Identity.Client.dll | AssemblyResolutionException: Failed to resolve assembly: 'System.Text.Json, Version=8.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51'
+Microsoft.Win32.TaskScheduler.dll | ResolutionException: Failed to resolve System.Security.Permissions.SecurityPermissionFlag
+msvcp140.dll | native or invalid PE
+msvcp140_1.dll | native or invalid PE
+msvcp140_2.dll | native or invalid PE
+Prism.dll | ResolutionException: Failed to resolve System.Security.Permissions.SecurityPermissionFlag
+runtimes\win-x64\native\microsoft.management.infrastructure.native.unmanaged.dll | native or invalid PE
+runtimes\win-x64\native\sni.dll | native or invalid PE
+StreamJsonRpc.dll | AssemblyResolutionException: Failed to resolve assembly: 'System.Text.Json, Version=9.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51'
+vccorlib140.dll | native or invalid PE
+vcruntime140.dll | native or invalid PE
+vcruntime140_1.dll | native or invalid PE
+Veeam.Backup.Certificates.dll | AssemblyResolutionException: Failed to resolve assembly: 'Microsoft.Extensions.Logging.Abstractions, Version=10.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60'
+Veeam.Backup.Core.Common.dll | AssemblyResolutionException: Failed to resolve assembly: 'Veeam.Backup.Common, Version=13.2.0.0, Culture=neutral, PublicKeyToken=null'
+Veeam.Backup.Core.dll | AssemblyResolutionException: Failed to resolve assembly: 'Veeam.Backup.Common, Version=13.2.0.0, Culture=neutral, PublicKeyToken=null'
+Veeam.Backup.Model.dll | AssemblyResolutionException: Failed to resolve assembly: 'Veeam.Backup.Common, Version=13.2.0.0, Culture=neutral, PublicKeyToken=null'
+Veeam.Backup.UI.Common.dll | AssemblyResolutionException: Failed to resolve assembly: 'System.Drawing.Common, Version=10.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51'
+Veeam.Endpoint.Presentation.dll | AssemblyResolutionException: Failed to resolve assembly: 'PresentationFramework, Version=10.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35'
+Veeam.EndPoint.Service.dll | AssemblyResolutionException: Failed to resolve assembly: 'Veeam.Backup.Interaction.Management, Version=13.2.0.0, Culture=neutral, PublicKeyToken=null'
+Veeam.Endpoint.Tray.dll | AssemblyResolutionException: Failed to resolve assembly: 'PresentationFramework, Version=10.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35'
+VeeamDeploymentDll.dll | native or invalid PE
+VeeamEndpointSysUtils.dll | native or invalid PE
+VeeamMPLogMsgs.dll | native or invalid PE
+VeeamShellRc.dll | native or invalid PE
+VeeamTransportDll.dll | native or invalid PE
+x64\legacy.dll | native or invalid PE
+x64\NtfsLib.dll | native or invalid PE
+x64\RansomwareStats.dll | native or invalid PE
+x64\VeeamGuestIndexerDll.dll | native or invalid PE
+x64\VeeamSearchDll.dll | native or invalid PE
+
+=== ANALYSIS COMPLETE ===

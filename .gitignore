@@ -1,7 +1,39 @@
+# Build and release artifacts
+dist/
 build/
+artifacts/
+out/
+*.zip
+*.7z
+*.nupkg
+
+# .NET build output and IDE state
+**/bin/
+**/obj/
+.vs/
+.vscode/
+.idea/
+*.suo
+*.user
+TestResults/
+coverage/
+*.trx
+
+# Python caches
 __pycache__/
-*.pyc
+*.py[cod]
+.pytest_cache/
+
+# Test/runtime output and temporary files
 hook-status-*.txt
 *.tmp
-.vs/
-*.user
+*.log
+*.bak
+
+# Historical patch notes
+STAGE*-PATCH-README.txt
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini

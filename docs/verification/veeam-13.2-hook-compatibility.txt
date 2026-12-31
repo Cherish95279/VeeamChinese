@@ -1,0 +1,92 @@
+VEEAM 13.2 HOOK STATIC COMPATIBILITY
+ROOT: C:\Program Files\Veeam\Endpoint Backup
+MODE: STATIC MONO.CECIL METADATA/IL ANALYSIS
+VEEAM ASSEMBLIES LOADED OR EXECUTED: NO
+EXPECTED VERSION: 13.2.0.151
+
+=== VERSIONED BINARIES ===
+Veeam.Endpoint.Tray.exe | version=13.2.0.151 | bytes=321664
+Veeam.EndPoint.Backup.dll | version=13.2.0.151 | bytes=775288
+Veeam.EndPoint.Recovery.exe | version=13.2.0.151 | bytes=318584
+
+=== DESKTOP RUNTIME CONFIGS ===
+Veeam.Endpoint.Tray.runtimeconfig.json | tfm=net10.0 | STARTUP_HOOKS=C:\Program Files\Veeam\Endpoint Backup\ChineseHook.dll | hookSupportDisabled=False
+Veeam.EndPoint.Backup.runtimeconfig.json | tfm=net10.0 | STARTUP_HOOKS=C:\Program Files\Veeam\Endpoint Backup\ChineseHook.dll | hookSupportDisabled=False
+Veeam.Endpoint.RecoveryMedia.runtimeconfig.json | tfm=net10.0 | STARTUP_HOOKS=C:\Program Files\Veeam\Endpoint Backup\ChineseHook.dll | hookSupportDisabled=False
+Veeam.EndPoint.FLR.runtimeconfig.json | tfm=net10.0 | STARTUP_HOOKS=C:\Program Files\Veeam\Endpoint Backup\ChineseHook.dll | hookSupportDisabled=False
+Veeam.EndPoint.Recovery.runtimeconfig.json | tfm=net10.0 | STARTUP_HOOKS=C:\Program Files\Veeam\Endpoint Backup\ChineseHook.dll | hookSupportDisabled=False
+
+=== VEEAM MANAGED ASSEMBLIES ===
+SKIPPED: VeeamDeploymentDll.dll | BadImageFormatException
+SKIPPED: VeeamEndpointSysUtils.dll | BadImageFormatException
+SKIPPED: VeeamMPLogMsgs.dll | BadImageFormatException
+SKIPPED: VeeamShellRc.dll | BadImageFormatException
+SKIPPED: VeeamTransportDll.dll | BadImageFormatException
+MANAGED VEEAM MODULES: 52
+
+=== HOOK DEPENDENCY TYPES ===
+TYPE: Veeam.Backup.UI.Schedule.ScheduleComboBox
+  assembly=Veeam.Backup.UI.Common.dll | public=True | base=Veeam.Backup.Common.DefComboBox
+TYPE: Veeam.EndPoint.Backup.UI.TimeUnitCtrl
+  assembly=Veeam.EndPoint.Backup.dll | public=True | base=System.Windows.Forms.UserControl
+  field=_cmbTimeUnits:Veeam.Backup.Common.DefComboBox | private=True
+TYPE: Veeam.EndPoint.Backup.UI.BackupModeCtrl
+  assembly=Veeam.EndPoint.Backup.dll | public=True | base=System.Windows.Forms.UserControl
+TYPE: Veeam.EndPoint.Backup.UI.BackupCtrl
+  assembly=Veeam.EndPoint.Backup.dll | public=True | base=System.Windows.Forms.UserControl
+TYPE: Veeam.EndPoint.Backup.UI.DestinationTypeCtrl
+  assembly=Veeam.EndPoint.Backup.dll | public=True | base=System.Windows.Forms.UserControl
+TYPE: Veeam.EndPoint.Backup.UI.DesktopPeriodicallyScheduleCtrl
+  assembly=Veeam.EndPoint.Backup.dll | public=True | base=System.Windows.Forms.UserControl
+  field=_cmbDailyKind:Veeam.Backup.UI.Schedule.ScheduleComboBox | private=True
+TYPE: Veeam.EndPoint.Backup.UI.StorageCtrl
+  assembly=Veeam.EndPoint.Backup.dll | public=True | base=System.Windows.Forms.UserControl
+
+=== COMBOBOX INHERITANCE ===
+Veeam.Backup.UI.Schedule.ScheduleComboBox | chain=Veeam.Backup.UI.Schedule.ScheduleComboBox -> Veeam.Backup.Common.DefComboBox -> System.Windows.Forms.ComboBox
+Veeam.Backup.Common.DefComboBox | chain=Veeam.Backup.Common.DefComboBox -> System.Windows.Forms.ComboBox
+
+=== CONSTRUCTION SITES ===
+TYPE: Veeam.Backup.UI.Schedule.ScheduleComboBox | newobjSites=14
+  Veeam.Backup.UI.Common.dll | Veeam.Backup.UI.Common.ScheduleComponents.MainScheduleDpiAware::InitializeComponent
+  Veeam.Backup.UI.Common.dll | Veeam.Backup.UI.Common.ScheduleComponents.MainScheduleDpiAware::InitializeComponent
+  Veeam.Backup.UI.Common.dll | Veeam.Backup.UI.Common.ScheduleComponents.MainScheduleDpiAware::InitializeComponent
+  Veeam.Backup.UI.Common.dll | Veeam.Backup.UI.Common.ScheduleComponents.MainScheduleDpiAware::InitializeComponent
+  Veeam.Backup.UI.Common.dll | Veeam.Backup.UI.Schedule.ScheduleDailyCtrl::InitializeComponent
+  Veeam.Backup.UI.Common.dll | Veeam.Backup.UI.Schedule.ScheduleMonthlyCtrl::InitializeComponent
+  Veeam.Backup.UI.Common.dll | Veeam.Backup.UI.Schedule.ScheduleMonthlyCtrl::InitializeComponent
+  Veeam.EndPoint.Backup.dll | Veeam.Backup.UI.BackupMaintenanceOptionsCtrl::InitializeComponent
+  Veeam.EndPoint.Backup.dll | Veeam.Backup.UI.BackupMaintenanceOptionsCtrl::InitializeComponent
+  Veeam.EndPoint.Backup.dll | Veeam.Backup.UI.BackupMaintenanceOptionsCtrl::InitializeComponent
+  Veeam.EndPoint.Backup.dll | Veeam.Backup.UI.BackupMaintenanceOptionsCtrl::InitializeComponent
+  Veeam.EndPoint.Backup.dll | Veeam.EndPoint.Backup.UI.DesktopPeriodicallyScheduleCtrl::InitializeComponent
+  Veeam.EndPoint.Backup.dll | Veeam.EndPoint.Backup.UI.ScheduledActionCtrl::InitializeComponent
+  Veeam.EndPoint.Backup.dll | Veeam.EndPoint.Backup.UI.ScheduledActionCtrl::InitializeComponent
+TYPE: Veeam.EndPoint.Backup.UI.TimeUnitCtrl | newobjSites=1
+  Veeam.EndPoint.Backup.dll | Veeam.EndPoint.Backup.UI.DesktopEventsScheduleCtrl::InitializeComponent
+TYPE: Veeam.EndPoint.Backup.UI.BackupModeCtrl | newobjSites=1
+  Veeam.EndPoint.Backup.dll | Veeam.EndPoint.Backup.UI.BackupWizard::InitializeComponent
+TYPE: Veeam.EndPoint.Backup.UI.BackupCtrl | newobjSites=1
+  Veeam.EndPoint.Backup.dll | Veeam.EndPoint.Backup.UI.JobAdvancedOptionsForm::InitializeComponent
+TYPE: Veeam.EndPoint.Backup.UI.DestinationTypeCtrl | newobjSites=1
+  Veeam.EndPoint.Backup.dll | Veeam.EndPoint.Backup.UI.BackupWizard::InitializeComponent
+TYPE: Veeam.EndPoint.Backup.UI.DesktopPeriodicallyScheduleCtrl | newobjSites=1
+  Veeam.EndPoint.Backup.dll | Veeam.EndPoint.Backup.UI.DesktopScheduleOptionsCtrl::InitializeComponent
+TYPE: Veeam.EndPoint.Backup.UI.StorageCtrl | newobjSites=1
+  Veeam.EndPoint.Backup.dll | Veeam.EndPoint.Backup.UI.JobAdvancedOptionsForm::InitializeComponent
+GENERATED HOOK: D:\PythonProjects\VeeamChinese\dist\ChineseHook.dll | sha256=EBC262E83DB972DB298B2AAA50DCDD00FB67A1AEF298FE562678F38822A460FC
+
+=== UI ENTRY POINTS ===
+Veeam.Endpoint.Tray.Program::Main | run=System.Windows.Application::Run
+Veeam.EndPoint.Backup.Program::Main | run=System.Windows.Forms.Application::Run
+
+=== CHINESE HOOK ASSEMBLY ===
+path=D:\PythonProjects\VeeamChinese\dist\ChineseHook.dll
+targetFramework=.NETCoreApp,Version=v10.0 | sha256=EBC262E83DB972DB298B2AAA50DCDD00FB67A1AEF298FE562678F38822A460FC
+
+=== RECOVERY RUNTIME CONFIG ===
+path=C:\Program Files\Veeam\Endpoint Backup\Files\x64\Veeam.EndPoint.Recovery.runtimeconfig.json
+tfm=net10.0 | includedFrameworks=Microsoft.NETCore.App, Microsoft.WindowsDesktop.App | STARTUP_HOOKS=ChineseHook
+
+
+RESULT: PASS

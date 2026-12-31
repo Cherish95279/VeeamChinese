@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.Collections.Generic;
 using System.Drawing;
 using System.IO;
@@ -40,6 +40,11 @@ internal static class ScheduleLookupRegression
                     if (!Equals(type.GetProperty("DailyKinds").GetValue(schedule, null), kind))
                         throw new InvalidOperationException("The daily schedule selection was not preserved.");
                     CheckRendering(combo, captions[index], translations[index]);
+                    combo.DrawMode = DrawMode.Normal; // simulate a vendor reinitialization
+                    hook.GetMethod("WalkForms", BindingFlags.NonPublic | BindingFlags.Static)
+                        .Invoke(null, new object[] { schedule, new HashSet<object>() });
+                    if (combo.DrawMode != DrawMode.OwnerDrawFixed)
+                        throw new InvalidOperationException("Schedule drawing was not reattached after vendor reset.");
                 }
                 Console.WriteLine("PASS: all three schedule options render Chinese and round-trip through the original control.");
             }
